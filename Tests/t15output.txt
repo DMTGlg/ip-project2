@@ -1,0 +1,47 @@
+Station Rossio is available with 1 docking stations.
+Station Alameda is available with 2 docking stations.
+Station Full is available with 1 docking stations.
+Station Rossio now has bike E1 in one of its docking stations.
+Station Full now has bike F1 in one of its docking stations.
+User Ana successfully registered with balance 0.50 euros.
+User Eva successfully registered with balance 10.00 euros.
+Invalid command.
+Station Rossio already exists.
+Station Rossio already exists.
+Invalid command.
+Station Rossio does not have available docks.
+Bike E1 already exists.
+Bike E1 already exists.
+Bike F1 already exists.
+Invalid command.
+User Ana already registered.
+User Leo not registered.
+User Leo not registered.
+Invalid command.
+Invalid amount 0.00 euros.
+User Leo not registered.
+Invalid command.
+Station Benfica not found.
+Insufficient balance.
+No bike available.
+Bike E1 unlocked.
+Station Benfica not found.
+User Eva already riding.
+Insufficient balance.
+User Leo not registered.
+Station Benfica not found.
+User Ana is not riding.
+Station Benfica not found.
+Invalid command.
+Station Full is full.
+Station Rossio has no bikes.
+Invalid command.
+Station Benfica not found.
+Invalid command.
+No trips registered.
+Bike returned. Cost: 1.00 euros.
+Alameda: 1/2 docks occupied.
+E1, 96%.
+Eva, 1, 20 minutes.
+Ana has a balance of 1.00 euros.
+Application exited.

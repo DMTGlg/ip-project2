@@ -1,0 +1,22 @@
+User Ana successfully registered with balance 10.00 euros.
+User Ze successfully registered with balance 0.00 euros.
+Ana has a balance of 10.01 euros.
+Ana has a balance of 11.00 euros.
+Invalid amount 0.00 euros.
+Invalid amount -0.01 euros.
+Invalid amount -0.05 euros.
+Invalid amount -0.99 euros.
+Invalid amount -1.00 euros.
+Invalid amount -1.50 euros.
+Invalid amount -1000.00 euros.
+Invalid amount -5000.00 euros.
+User Leo not registered.
+User Leo not registered.
+User Leo not registered.
+Ze has a balance of 0.05 euros.
+Ze has a balance of 1.00 euros.
+Ana has a balance of 13.50 euros.
+User Leo successfully registered with balance 0.00 euros.
+Leo has a balance of 0.07 euros.
+Leo has a balance of 1000.07 euros.
+Application exited.

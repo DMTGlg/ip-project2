@@ -1,0 +1,51 @@
+install Rossio 3
+install CaisDoSodre 2
+install Alameda 2
+add E1 Rossio
+add E2 CaisDoSodre
+add E9 CaisDoSodre
+station Rossio 0
+station Alameda 0
+install Rossio 5
+install Belem 0
+add E1 Alameda
+add E5 Belem
+add E5 CaisDoSodre
+station Belem 0
+register Ana 1000
+register Rui 50
+register Eva 100000
+register Ze -200
+register Ana 300
+top
+pickup Ana Rossio 10
+pickup Ana Rossio 12
+pickup Rui Rossio 12
+pickup Eva Rossio 12
+pickup Leo Rossio 12
+pickup Eva Benfica 12
+return Ana CaisDoSodre 40
+return Ana Alameda 70
+station Alameda 80
+return Ana Rossio 80
+return Ze Benfica 80
+pickup Ana CaisDoSodre 100
+return Ana Rossio 550
+station Rossio 555
+pickup Eva Rossio 555
+pickup Ana Rossio 560
+pickup Eva Rossio 560
+return Eva Rossio 600
+add E4 Rossio
+add E3 Rossio
+station Rossio 610
+pickup Eva Rossio 610
+pay Ana -500
+pay Ana 0
+pay Leo 100
+pay Ana 1500
+pay Eva 500
+top
+Exit
+help help help
+exit

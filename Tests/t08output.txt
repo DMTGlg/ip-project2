@@ -1,0 +1,55 @@
+Station Rossio is available with 10 docking stations.
+Station Alameda is available with 10 docking stations.
+Station Oriente is available with 1 docking stations.
+Station Rossio now has bike B01 in one of its docking stations.
+Station Rossio now has bike B02 in one of its docking stations.
+Station Rossio now has bike B03 in one of its docking stations.
+Station Rossio now has bike B04 in one of its docking stations.
+Station Rossio now has bike B05 in one of its docking stations.
+Station Rossio now has bike B06 in one of its docking stations.
+Station Rossio now has bike B07 in one of its docking stations.
+Station Rossio now has bike B08 in one of its docking stations.
+Station Oriente now has bike F1 in one of its docking stations.
+User Ana successfully registered with balance 10.00 euros.
+User Rui successfully registered with balance 10.00 euros.
+User Eva successfully registered with balance 10.00 euros.
+User Ze successfully registered with balance 10.00 euros.
+User Bia successfully registered with balance 10.00 euros.
+User Gil successfully registered with balance 10.00 euros.
+User Leo successfully registered with balance 10.00 euros.
+User Ivo successfully registered with balance 10.00 euros.
+Bike B01 unlocked.
+Bike B02 unlocked.
+Bike B03 unlocked.
+Bike B04 unlocked.
+Bike B05 unlocked.
+Bike B06 unlocked.
+Bike B07 unlocked.
+Bike returned. Cost: 1.00 euros.
+Bike returned. Cost: 1.00 euros.
+Bike returned. Cost: 1.00 euros.
+Bike returned. Cost: 2.00 euros.
+Bike returned. Cost: 2.00 euros.
+Bike returned. Cost: 3.00 euros.
+Station Oriente is full.
+Bike returned. Cost: 3.00 euros.
+User Ana is not riding.
+User Max not registered.
+User Max not registered.
+Station Benfica not found.
+User Ana is not riding.
+Bike B02 unlocked.
+Station Benfica not found.
+Station Oriente is full.
+Bike returned. Cost: 2.00 euros.
+Oriente: 1/1 docks occupied.
+F1, 100%.
+Ana has a balance of 9.01 euros.
+Rui has a balance of 9.01 euros.
+Eva has a balance of 9.01 euros.
+Ze has a balance of 8.01 euros.
+Bia has a balance of 8.01 euros.
+Gil has a balance of 7.01 euros.
+Leo has a balance of 7.01 euros.
+Ivo has a balance of 8.01 euros.
+Application exited.

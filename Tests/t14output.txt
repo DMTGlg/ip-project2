@@ -1,0 +1,46 @@
+Station Mini is available with 1 docking stations.
+Station Big is available with 3 docking stations.
+Station Mini now has bike M1 in one of its docking stations.
+Station Big now has bike G1 in one of its docking stations.
+Station Big now has bike G2 in one of its docking stations.
+Station Big now has bike G3 in one of its docking stations.
+User Ana successfully registered with balance 100.00 euros.
+User Rui successfully registered with balance 100.00 euros.
+User Eva successfully registered with balance 100.00 euros.
+Bike G1 unlocked.
+Station Big now has bike G4 in one of its docking stations.
+Station Big does not have available docks.
+Big: 3/3 docks occupied.
+G2, 100%.
+G3, 100%.
+G4, 100%.
+Bike M1 unlocked.
+Station Mini has no bikes.
+Bike returned. Cost: 1.00 euros.
+Station Mini is full.
+Bike G1 unlocked.
+Bike returned. Cost: 1.00 euros.
+Mini: 1/1 docks occupied.
+M1, 100%.
+Station Big is full.
+Bike G2 unlocked.
+Bike returned. Cost: 1.00 euros.
+Big: 3/3 docks occupied.
+G3, 100%.
+G4, 100%.
+G1, 92%.
+Station Big is full.
+Station Mini is full.
+Bike M1 unlocked.
+Bike returned. Cost: 1.00 euros.
+Station Big is full.
+Station Mini is full.
+Mini: 1/1 docks occupied.
+G2, 92%.
+Big: 3/3 docks occupied.
+G1, 100%.
+G3, 100%.
+G4, 100%.
+Station Mini does not have available docks.
+Station Big does not have available docks.
+Application exited.

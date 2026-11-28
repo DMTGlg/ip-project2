@@ -1,0 +1,57 @@
+Station Rossio is available with 3 docking stations.
+Station CaisDoSodre is available with 2 docking stations.
+Station Alameda is available with 2 docking stations.
+Station Rossio now has bike E1 in one of its docking stations.
+Station CaisDoSodre now has bike E2 in one of its docking stations.
+Station CaisDoSodre now has bike E9 in one of its docking stations.
+Rossio: 1/3 docks occupied.
+E1, 100%.
+Station Alameda has no bikes.
+Station Rossio already exists.
+Station Belem cannot be created with 0 docking stations.
+Bike E1 already exists.
+Station Belem not found.
+Station CaisDoSodre does not have available docks.
+Station Belem not found.
+User Ana successfully registered with balance 10.00 euros.
+User Rui successfully registered with balance 0.50 euros.
+User Eva successfully registered with balance 1000.00 euros.
+User Ze successfully registered with balance 0.00 euros.
+User Ana already registered.
+No trips registered.
+Bike E1 unlocked.
+User Ana already riding.
+Insufficient balance.
+No bike available.
+User Leo not registered.
+Station Benfica not found.
+Station CaisDoSodre is full.
+Bike returned. Cost: 2.00 euros.
+Alameda: 1/2 docks occupied.
+E1, 98%.
+User Ana is not riding.
+Station Benfica not found.
+Bike E2 unlocked.
+Bike returned. Cost: 10.00 euros.
+Rossio: 1/3 docks occupied.
+E2, 15%.
+No bike available.
+Insufficient balance.
+Bike E2 unlocked.
+Bike returned. Cost: 1.00 euros.
+Station Rossio now has bike E4 in one of its docking stations.
+Station Rossio now has bike E3 in one of its docking stations.
+Rossio: 3/3 docks occupied.
+E3, 100%.
+E4, 100%.
+E2, 22%.
+Bike E3 unlocked.
+Invalid amount -5.00 euros.
+Invalid amount 0.00 euros.
+User Leo not registered.
+Ana has a balance of 13.00 euros.
+Eva has a balance of 1004.00 euros.
+Ana, 2, 510 minutes.
+Invalid command.
+Invalid command.
+Application exited.

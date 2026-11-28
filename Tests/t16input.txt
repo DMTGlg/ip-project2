@@ -1,0 +1,94 @@
+install Rossio 3
+install Alameda 3
+install Oriente 3
+install Belem 3
+add Trek0000 Belem
+add Gira0001 Alameda
+add Cube0002 Belem
+add Orbea0003 Rossio
+add Scott0004 Belem
+add Giant0005 Oriente
+add Brompton0006 Oriente
+add Specialized0007 Alameda
+add Trek0008 Rossio
+add Gira0009 Oriente
+register Ana 6327
+register Rui 3040
+register Eva 1761
+register Ze 2926
+register Bia 50584
+register Gil 5
+register Leo 550
+register Ivo 2992
+pay Ivo 54
+pickup Ana Alameda 37
+return Ana Alameda 317
+add Cube0010 Rossio
+pickup Ana Rossio 354
+pickup Eva Nowhere5 355
+pickup Rui Alameda 362
+pickup Gil Belem 382
+top
+return Ana Rossio 503
+pickup Rui Rossio 511
+pickup Leo Rossio 517
+pickup Eva Belem 529
+return Rui Rossio 534
+pickup Gil Rossio 534
+return Leo Alameda 551
+pay Eva 2688
+return Eva Alameda 595
+pickup Ivo Rossio 609
+pickup Eva Belem 614
+pickup Ana Alameda 628
+pickup Bia Rossio 647
+station Alameda 651
+return Eva Belem 657
+return Ana Belem 665
+return Bia Rossio 680
+station Rossio 680
+pickup Eva Rossio 680
+pickup Gil Rossio 684
+return Ivo Rossio 693
+station Rossio 693
+pickup Ana Rossio 693
+pickup Ivo Alameda 697
+pay Ze 1651
+pay Rui -292
+return Ana Nowhere4 717
+register Rita 2598
+return Ivo Rossio 758
+pickup Rui Belem 768
+pickup Ghost1 Alameda 788
+station Oriente 794
+pay Rita 2417
+pickup Bia Rossio 830
+pickup Ivo Belem 844
+pickup Leo Belem 863
+Pay Ana 5
+return Eva Belem 873
+station Belem 873
+pickup Gil Belem 873
+return Bia Nowhere4 881
+return Ana Nowhere4 889
+install Benfica 4
+pickup Rui Nowhere5 898
+return Rui Benfica 898
+pickup Eva Benfica 904
+pickup Rui Oriente 912
+return Ivo Rossio 927
+return Bia Belem 930
+pickup Bia Oriente 939
+station Alameda 939
+return Eva Oriente 959
+install CaisDoSodre 3
+return Rui Rossio 976
+return Ana CaisDoSodre 1077
+station CaisDoSodre 1077
+pickup Eva CaisDoSodre 1077
+pickup Ze Belem 1082
+add Orbea0011 Belem
+pickup Ivo Belem 1096
+station CaisDoSodre 1116
+top
+exit

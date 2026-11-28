@@ -1,0 +1,21 @@
+register Ana 1000
+register Rui 50
+register Eva 100000
+register Ze -200
+register Leo 0
+register Ivo -1
+register Bia 1
+register Gil 5
+register Rita 9
+register Tom 10
+register Joao 99
+register Rosa 100
+register Rafa 101
+register Paulo 105
+register Sara 2547
+register Ana 300
+register Ana 3000
+register Ze 500
+register Ivo -1
+register Max 2000000000
+exit

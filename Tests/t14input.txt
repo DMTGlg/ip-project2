@@ -1,0 +1,35 @@
+install Mini 1
+install Big 3
+add M1 Mini
+add G1 Big
+add G2 Big
+add G3 Big
+register Ana 10000
+register Rui 10000
+register Eva 10000
+pickup Ana Big 5
+add G4 Big
+add G5 Big
+station Big 5
+pickup Rui Mini 5
+station Mini 5
+return Ana Mini 6
+return Rui Mini 6
+pickup Eva Mini 6
+return Rui Mini 6
+station Mini 6
+return Eva Big 50
+pickup Ana Big 50
+return Eva Big 50
+station Big 50
+return Ana Big 95
+return Ana Mini 95
+pickup Rui Mini 95
+return Ana Mini 95
+return Rui Big 96
+return Rui Mini 96
+station Mini 96
+station Big 96
+add G5 Mini
+add G5 Big
+exit

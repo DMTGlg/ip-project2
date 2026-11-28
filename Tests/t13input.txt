@@ -1,0 +1,42 @@
+install Rossio 10
+install Alameda 10
+install Full 1
+add B1 Rossio
+add B2 Rossio
+add B3 Rossio
+add B4 Rossio
+add B5 Rossio
+add F1 Full
+register Ana 100000
+register Rui 100000
+register Eva 100000
+register Ze 100000
+register Bia 100000
+top
+pickup Ana Rossio 0
+top
+return Ana Full 10
+top
+return Ana Alameda 30
+top
+pickup Rui Rossio 30
+return Rui Alameda 80
+top
+pickup Eva Rossio 80
+return Eva Alameda 110
+top
+pickup Ze Rossio 110
+return Ze Rossio 115
+pickup Ze Rossio 115
+return Ze Rossio 120
+top
+pickup Bia Alameda 120
+return Bia Alameda 125
+pickup Bia Alameda 125
+return Bia Alameda 130
+top
+pickup Ana Alameda 130
+top
+return Ana Alameda 1130
+top
+exit

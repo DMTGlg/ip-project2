@@ -1,0 +1,29 @@
+install Rossio 3
+install Alameda 3
+add R1 Rossio
+register Ana 100000
+register Rui 100000
+pickup Ana Rossio 0
+return Ana Alameda 410
+station Alameda 410
+pickup Rui Alameda 410
+pickup Rui Alameda 411
+station Alameda 411
+pickup Rui Alameda 412
+return Rui Alameda 417
+station Alameda 417
+pickup Ana Alameda 417
+station Alameda 418
+station Alameda 497
+station Alameda 498
+station Alameda 499
+station Alameda 10000
+pickup Ana Alameda 10000
+return Ana Rossio 10500
+station Rossio 10500
+station Rossio 10519
+pickup Rui Rossio 10519
+pickup Rui Rossio 10520
+return Rui Rossio 10525
+station Rossio 10600
+exit

@@ -1,0 +1,51 @@
+Station Rossio is available with 5 docking stations.
+Station Alameda is available with 5 docking stations.
+Station Benfica is available with 5 docking stations.
+Station Rossio now has bike Z in one of its docking stations.
+Station Rossio now has bike C in one of its docking stations.
+Station Rossio now has bike Y in one of its docking stations.
+Station Rossio now has bike A in one of its docking stations.
+Station Rossio now has bike B in one of its docking stations.
+User Ana successfully registered with balance 1000.00 euros.
+User Rui successfully registered with balance 1000.00 euros.
+User Eva successfully registered with balance 1000.00 euros.
+User Ze successfully registered with balance 1000.00 euros.
+User Bia successfully registered with balance 1000.00 euros.
+User Gil successfully registered with balance 1000.00 euros.
+Bike A unlocked.
+Rossio: 4/5 docks occupied.
+B, 100%.
+C, 100%.
+Y, 100%.
+Z, 100%.
+Bike B unlocked.
+Bike C unlocked.
+Bike returned. Cost: 7.00 euros.
+Bike returned. Cost: 3.00 euros.
+Alameda: 2/5 docks occupied.
+A, 90%.
+B, 80%.
+Bike A unlocked.
+Bike returned. Cost: 1.00 euros.
+Alameda: 2/5 docks occupied.
+B, 90%.
+A, 88%.
+Bike B unlocked.
+Bike returned. Cost: 1.00 euros.
+Bike returned. Cost: 3.00 euros.
+Alameda: 3/5 docks occupied.
+A, 100%.
+B, 100%.
+C, 80%.
+Bike A unlocked.
+Bike Y unlocked.
+Bike Z unlocked.
+Bike returned. Cost: 2.00 euros.
+Bike returned. Cost: 2.00 euros.
+Benfica: 2/5 docks occupied.
+Y, 90%.
+Z, 90%.
+Bike Y unlocked.
+Bike returned. Cost: 1.00 euros.
+Bike Z unlocked.
+Application exited.

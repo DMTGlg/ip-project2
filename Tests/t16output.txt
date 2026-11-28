@@ -1,0 +1,107 @@
+Station Rossio is available with 3 docking stations.
+Station Alameda is available with 3 docking stations.
+Station Oriente is available with 3 docking stations.
+Station Belem is available with 3 docking stations.
+Station Belem now has bike Trek0000 in one of its docking stations.
+Station Alameda now has bike Gira0001 in one of its docking stations.
+Station Belem now has bike Cube0002 in one of its docking stations.
+Station Rossio now has bike Orbea0003 in one of its docking stations.
+Station Belem now has bike Scott0004 in one of its docking stations.
+Station Oriente now has bike Giant0005 in one of its docking stations.
+Station Oriente now has bike Brompton0006 in one of its docking stations.
+Station Alameda now has bike Specialized0007 in one of its docking stations.
+Station Rossio now has bike Trek0008 in one of its docking stations.
+Station Oriente now has bike Gira0009 in one of its docking stations.
+User Ana successfully registered with balance 63.27 euros.
+User Rui successfully registered with balance 30.40 euros.
+User Eva successfully registered with balance 17.61 euros.
+User Ze successfully registered with balance 29.26 euros.
+User Bia successfully registered with balance 505.84 euros.
+User Gil successfully registered with balance 0.05 euros.
+User Leo successfully registered with balance 5.50 euros.
+User Ivo successfully registered with balance 29.92 euros.
+Ivo has a balance of 30.46 euros.
+Bike Gira0001 unlocked.
+Bike returned. Cost: 7.00 euros.
+Station Rossio now has bike Cube0010 in one of its docking stations.
+Bike Cube0010 unlocked.
+Station Nowhere5 not found.
+Bike Specialized0007 unlocked.
+Insufficient balance.
+Ana, 1, 280 minutes.
+Bike returned. Cost: 4.00 euros.
+User Rui already riding.
+Bike Orbea0003 unlocked.
+Bike Cube0002 unlocked.
+Bike returned. Cost: 4.00 euros.
+Insufficient balance.
+Bike returned. Cost: 1.00 euros.
+Eva has a balance of 44.49 euros.
+Bike returned. Cost: 2.00 euros.
+Bike Cube0010 unlocked.
+Bike Scott0004 unlocked.
+Bike Cube0002 unlocked.
+Bike Specialized0007 unlocked.
+Alameda: 2/3 docks occupied.
+Gira0001, 100%.
+Orbea0003, 100%.
+Bike returned. Cost: 1.00 euros.
+Bike returned. Cost: 1.00 euros.
+Bike returned. Cost: 1.00 euros.
+Rossio: 2/3 docks occupied.
+Trek0008, 100%.
+Specialized0007, 94%.
+Bike Trek0008 unlocked.
+Insufficient balance.
+Bike returned. Cost: 2.00 euros.
+Rossio: 2/3 docks occupied.
+Specialized0007, 100%.
+Cube0010, 84%.
+Bike Specialized0007 unlocked.
+Bike Gira0001 unlocked.
+Ze has a balance of 45.77 euros.
+Invalid amount -2.92 euros.
+Station Nowhere4 not found.
+User Rita successfully registered with balance 25.98 euros.
+Bike returned. Cost: 2.00 euros.
+Bike Cube0002 unlocked.
+User Ghost1 not registered.
+Oriente: 3/3 docks occupied.
+Brompton0006, 100%.
+Giant0005, 100%.
+Gira0009, 100%.
+Rita has a balance of 50.15 euros.
+Bike Cube0010 unlocked.
+Bike Scott0004 unlocked.
+Bike Trek0000 unlocked.
+Invalid command.
+Bike returned. Cost: 5.00 euros.
+Belem: 1/3 docks occupied.
+Trek0008, 62%.
+Insufficient balance.
+Station Nowhere4 not found.
+Station Nowhere4 not found.
+Station Benfica is available with 4 docking stations.
+Station Nowhere5 not found.
+Bike returned. Cost: 3.00 euros.
+Bike Cube0002 unlocked.
+Bike Brompton0006 unlocked.
+Bike returned. Cost: 2.00 euros.
+Bike returned. Cost: 3.00 euros.
+Bike Giant0005 unlocked.
+Alameda: 1/3 docks occupied.
+Orbea0003, 100%.
+Bike returned. Cost: 2.00 euros.
+Station CaisDoSodre is available with 3 docking stations.
+Bike returned. Cost: 2.00 euros.
+Bike returned. Cost: 9.00 euros.
+CaisDoSodre: 1/3 docks occupied.
+Specialized0007, 24%.
+Bike Specialized0007 unlocked.
+Bike Cube0010 unlocked.
+Station Belem now has bike Orbea0011 in one of its docking stations.
+Bike Orbea0011 unlocked.
+Station CaisDoSodre has no bikes.
+Ana, 4, 850 minutes.
+Eva, 4, 357 minutes.
+Application exited.

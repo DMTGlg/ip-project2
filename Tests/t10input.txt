@@ -1,0 +1,50 @@
+install Rossio 10
+install S01 1
+install S04 1
+install S05 1
+install S09 1
+install S10 1
+install S499 1
+install S500 1
+install S1000 1
+add K1 Rossio
+add K2 Rossio
+add K3 Rossio
+add K4 Rossio
+add K5 Rossio
+add K6 Rossio
+add K7 Rossio
+add K8 Rossio
+register Ana 100000
+register Rui 100000
+register Eva 100000
+register Ze 100000
+register Bia 100000
+register Gil 100000
+register Leo 100000
+register Ivo 100000
+pickup Ana Rossio 0
+pickup Rui Rossio 0
+pickup Eva Rossio 0
+pickup Ze Rossio 0
+pickup Bia Rossio 0
+pickup Gil Rossio 0
+pickup Leo Rossio 0
+pickup Ivo Rossio 0
+return Ana S01 1
+station S01 1
+return Rui S04 4
+station S04 4
+return Eva S05 5
+station S05 5
+return Ze S09 9
+station S09 9
+return Bia S10 10
+station S10 10
+return Gil S499 499
+station S499 499
+return Leo S500 500
+station S500 500
+return Ivo S1000 1000
+station S1000 1000
+exit

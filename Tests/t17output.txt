@@ -1,0 +1,2248 @@
+Station Rossio is available with 11 docking stations.
+Station Alameda is available with 9 docking stations.
+Station Oriente is available with 7 docking stations.
+Station Belem is available with 8 docking stations.
+Station Benfica is available with 7 docking stations.
+Station CaisDoSodre is available with 5 docking stations.
+Station Areeiro is available with 11 docking stations.
+Station Saldanha is available with 7 docking stations.
+Station Marques is available with 4 docking stations.
+Station Campolide is available with 3 docking stations.
+Station Alvalade is available with 6 docking stations.
+Station Lumiar is available with 9 docking stations.
+Station Chiado is available with 9 docking stations.
+Station Graca is available with 7 docking stations.
+Station Alfama is available with 11 docking stations.
+Station Estrela is available with 8 docking stations.
+Station Ajuda is available with 9 docking stations.
+Station Arroios is available with 5 docking stations.
+Station Avenidas is available with 11 docking stations.
+Station Campanha is available with 3 docking stations.
+Station Olivais is available with 5 docking stations.
+Station Parque is available with 6 docking stations.
+Station Restelo is available with 5 docking stations.
+Station Telheiras is available with 11 docking stations.
+Station Rossio1 is available with 11 docking stations.
+Station Alameda1 is available with 6 docking stations.
+Station Oriente1 is available with 8 docking stations.
+Station Belem1 is available with 11 docking stations.
+Station Benfica1 is available with 4 docking stations.
+Station CaisDoSodre1 is available with 4 docking stations.
+Station Campolide now has bike Trek0000 in one of its docking stations.
+Station Graca now has bike Gira0001 in one of its docking stations.
+Station Oriente now has bike Cube0002 in one of its docking stations.
+Station Ajuda now has bike Orbea0003 in one of its docking stations.
+Station Belem1 now has bike Scott0004 in one of its docking stations.
+Station Estrela now has bike Giant0005 in one of its docking stations.
+Station Olivais now has bike Brompton0006 in one of its docking stations.
+Station Campanha now has bike Specialized0007 in one of its docking stations.
+Station Benfica now has bike Trek0008 in one of its docking stations.
+Station Parque now has bike Gira0009 in one of its docking stations.
+Station Alameda1 now has bike Cube0010 in one of its docking stations.
+Station Graca now has bike Orbea0011 in one of its docking stations.
+Station Oriente1 now has bike Scott0012 in one of its docking stations.
+Station Ajuda now has bike Giant0013 in one of its docking stations.
+Station CaisDoSodre1 now has bike Brompton0014 in one of its docking stations.
+Station Alvalade now has bike Specialized0015 in one of its docking stations.
+Station Rossio now has bike Trek0016 in one of its docking stations.
+Station Graca now has bike Gira0017 in one of its docking stations.
+Station Lumiar now has bike Cube0018 in one of its docking stations.
+Station Avenidas now has bike Orbea0019 in one of its docking stations.
+Station Alameda now has bike Scott0020 in one of its docking stations.
+Station Benfica1 now has bike Giant0021 in one of its docking stations.
+Station Rossio1 now has bike Brompton0022 in one of its docking stations.
+Station Telheiras now has bike Specialized0023 in one of its docking stations.
+Station Lumiar now has bike Trek0024 in one of its docking stations.
+Station Alameda now has bike Gira0025 in one of its docking stations.
+Station Estrela now has bike Cube0026 in one of its docking stations.
+Station Lumiar now has bike Orbea0027 in one of its docking stations.
+Station Avenidas now has bike Scott0028 in one of its docking stations.
+Station Rossio1 now has bike Giant0029 in one of its docking stations.
+Station Rossio now has bike Brompton0030 in one of its docking stations.
+Station Belem1 now has bike Specialized0031 in one of its docking stations.
+Station Chiado now has bike Trek0032 in one of its docking stations.
+Station Saldanha now has bike Gira0033 in one of its docking stations.
+Station Belem now has bike Cube0034 in one of its docking stations.
+Station Arroios now has bike Orbea0035 in one of its docking stations.
+Station Areeiro now has bike Scott0036 in one of its docking stations.
+Station Saldanha now has bike Giant0037 in one of its docking stations.
+Station Ajuda now has bike Brompton0038 in one of its docking stations.
+Station Lumiar now has bike Specialized0039 in one of its docking stations.
+Station Alameda now has bike Trek0040 in one of its docking stations.
+Station Marques now has bike Gira0041 in one of its docking stations.
+Station Oriente now has bike Cube0042 in one of its docking stations.
+Station Alameda1 now has bike Orbea0043 in one of its docking stations.
+Station Marques now has bike Scott0044 in one of its docking stations.
+Station Areeiro now has bike Giant0045 in one of its docking stations.
+Station Telheiras now has bike Brompton0046 in one of its docking stations.
+Station Campanha now has bike Specialized0047 in one of its docking stations.
+Station Oriente1 now has bike Trek0048 in one of its docking stations.
+Station Arroios now has bike Gira0049 in one of its docking stations.
+Station Arroios now has bike Cube0050 in one of its docking stations.
+Station Arroios now has bike Orbea0051 in one of its docking stations.
+Station Benfica1 now has bike Scott0052 in one of its docking stations.
+Station Benfica now has bike Giant0053 in one of its docking stations.
+Station Marques now has bike Brompton0054 in one of its docking stations.
+Station Parque now has bike Specialized0055 in one of its docking stations.
+Station Campolide now has bike Trek0056 in one of its docking stations.
+Station CaisDoSodre1 now has bike Gira0057 in one of its docking stations.
+Station Lumiar now has bike Cube0058 in one of its docking stations.
+Station Alvalade now has bike Orbea0059 in one of its docking stations.
+Station CaisDoSodre now has bike Scott0060 in one of its docking stations.
+Station Alvalade now has bike Giant0061 in one of its docking stations.
+Station Belem now has bike Brompton0062 in one of its docking stations.
+Station CaisDoSodre1 now has bike Specialized0063 in one of its docking stations.
+Station Avenidas now has bike Trek0064 in one of its docking stations.
+Station Avenidas now has bike Gira0065 in one of its docking stations.
+Station Alameda1 now has bike Cube0066 in one of its docking stations.
+Station Marques now has bike Orbea0067 in one of its docking stations.
+Station Lumiar now has bike Scott0068 in one of its docking stations.
+Station Rossio now has bike Giant0069 in one of its docking stations.
+Station Alameda now has bike Brompton0070 in one of its docking stations.
+Station Alameda1 now has bike Specialized0071 in one of its docking stations.
+Station Chiado now has bike Trek0072 in one of its docking stations.
+Station Rossio now has bike Gira0073 in one of its docking stations.
+Station Estrela now has bike Cube0074 in one of its docking stations.
+Station Rossio1 now has bike Orbea0075 in one of its docking stations.
+Station Campolide now has bike Scott0076 in one of its docking stations.
+Station Arroios now has bike Giant0077 in one of its docking stations.
+Station Telheiras now has bike Brompton0078 in one of its docking stations.
+Station Alameda now has bike Specialized0079 in one of its docking stations.
+Station Oriente1 now has bike Trek0080 in one of its docking stations.
+Station Areeiro now has bike Gira0081 in one of its docking stations.
+Station Lumiar now has bike Cube0082 in one of its docking stations.
+Station Alvalade now has bike Orbea0083 in one of its docking stations.
+Station Oriente now has bike Scott0084 in one of its docking stations.
+Station Oriente1 now has bike Giant0085 in one of its docking stations.
+Station Alameda1 now has bike Brompton0086 in one of its docking stations.
+Station Avenidas now has bike Specialized0087 in one of its docking stations.
+Station Rossio now has bike Trek0088 in one of its docking stations.
+Station Restelo now has bike Gira0089 in one of its docking stations.
+Station Parque now has bike Cube0090 in one of its docking stations.
+Station Campanha now has bike Orbea0091 in one of its docking stations.
+Station Alameda1 now has bike Scott0092 in one of its docking stations.
+Station Benfica now has bike Giant0093 in one of its docking stations.
+Station Alfama now has bike Brompton0094 in one of its docking stations.
+Station Avenidas now has bike Specialized0095 in one of its docking stations.
+Station Benfica1 now has bike Trek0096 in one of its docking stations.
+Station Restelo now has bike Gira0097 in one of its docking stations.
+Station Alfama now has bike Cube0098 in one of its docking stations.
+Station CaisDoSodre now has bike Orbea0099 in one of its docking stations.
+Station Areeiro now has bike Scott0100 in one of its docking stations.
+Station Alvalade now has bike Giant0101 in one of its docking stations.
+Station Benfica now has bike Brompton0102 in one of its docking stations.
+Station Oriente1 now has bike Specialized0103 in one of its docking stations.
+Station Belem now has bike Trek0104 in one of its docking stations.
+Station Areeiro now has bike Gira0105 in one of its docking stations.
+Station Alameda now has bike Cube0106 in one of its docking stations.
+Station Parque now has bike Orbea0107 in one of its docking stations.
+Station Lumiar now has bike Scott0108 in one of its docking stations.
+Station Chiado now has bike Giant0109 in one of its docking stations.
+Station Chiado now has bike Brompton0110 in one of its docking stations.
+Station Alameda now has bike Specialized0111 in one of its docking stations.
+Station CaisDoSodre now has bike Trek0112 in one of its docking stations.
+Station Estrela now has bike Gira0113 in one of its docking stations.
+Station Oriente now has bike Cube0114 in one of its docking stations.
+Station Belem1 now has bike Orbea0115 in one of its docking stations.
+Station CaisDoSodre1 now has bike Scott0116 in one of its docking stations.
+Station Lumiar now has bike Giant0117 in one of its docking stations.
+Station Alvalade now has bike Brompton0118 in one of its docking stations.
+Station Benfica1 now has bike Specialized0119 in one of its docking stations.
+Station Ajuda now has bike Trek0120 in one of its docking stations.
+Station Parque now has bike Gira0121 in one of its docking stations.
+Station Oriente now has bike Cube0122 in one of its docking stations.
+Station Telheiras now has bike Orbea0123 in one of its docking stations.
+Station Oriente now has bike Scott0124 in one of its docking stations.
+Station Telheiras now has bike Giant0125 in one of its docking stations.
+Station Belem1 now has bike Brompton0126 in one of its docking stations.
+Station Saldanha now has bike Specialized0127 in one of its docking stations.
+Station Saldanha now has bike Trek0128 in one of its docking stations.
+Station Telheiras now has bike Gira0129 in one of its docking stations.
+Station Chiado now has bike Cube0130 in one of its docking stations.
+Station Rossio1 now has bike Orbea0131 in one of its docking stations.
+Station CaisDoSodre now has bike Scott0132 in one of its docking stations.
+Station Graca now has bike Giant0133 in one of its docking stations.
+Station Alameda now has bike Brompton0134 in one of its docking stations.
+Station Parque now has bike Specialized0135 in one of its docking stations.
+Station Oriente1 now has bike Trek0136 in one of its docking stations.
+Station Ajuda now has bike Gira0137 in one of its docking stations.
+Station Restelo now has bike Cube0138 in one of its docking stations.
+Station Saldanha now has bike Orbea0139 in one of its docking stations.
+Station Rossio1 now has bike Scott0140 in one of its docking stations.
+Station Avenidas now has bike Giant0141 in one of its docking stations.
+Station Telheiras now has bike Brompton0142 in one of its docking stations.
+Station Olivais now has bike Specialized0143 in one of its docking stations.
+Station Oriente now has bike Trek0144 in one of its docking stations.
+Station Restelo now has bike Gira0145 in one of its docking stations.
+Station Saldanha now has bike Cube0146 in one of its docking stations.
+Station Chiado now has bike Orbea0147 in one of its docking stations.
+Station Telheiras now has bike Scott0148 in one of its docking stations.
+Station Estrela now has bike Giant0149 in one of its docking stations.
+Station Saldanha now has bike Brompton0150 in one of its docking stations.
+Station Avenidas now has bike Specialized0151 in one of its docking stations.
+Station Rossio now has bike Trek0152 in one of its docking stations.
+Station Oriente1 now has bike Gira0153 in one of its docking stations.
+Station Restelo now has bike Cube0154 in one of its docking stations.
+Station Alameda now has bike Orbea0155 in one of its docking stations.
+Station Avenidas now has bike Scott0156 in one of its docking stations.
+Station Chiado now has bike Giant0157 in one of its docking stations.
+Station Alfama now has bike Brompton0158 in one of its docking stations.
+Station Avenidas now has bike Specialized0159 in one of its docking stations.
+Station Olivais now has bike Trek0160 in one of its docking stations.
+Station Chiado now has bike Gira0161 in one of its docking stations.
+Station Graca now has bike Cube0162 in one of its docking stations.
+Station Ajuda now has bike Orbea0163 in one of its docking stations.
+Station Rossio1 now has bike Scott0164 in one of its docking stations.
+Station Olivais now has bike Giant0165 in one of its docking stations.
+Station Oriente1 now has bike Brompton0166 in one of its docking stations.
+Station Ajuda now has bike Specialized0167 in one of its docking stations.
+Station Belem now has bike Trek0168 in one of its docking stations.
+Station Estrela now has bike Gira0169 in one of its docking stations.
+Station Belem now has bike Cube0170 in one of its docking stations.
+Station Estrela now has bike Orbea0171 in one of its docking stations.
+Station Rossio now has bike Scott0172 in one of its docking stations.
+Station CaisDoSodre now has bike Giant0173 in one of its docking stations.
+Station Avenidas now has bike Brompton0174 in one of its docking stations.
+Station Rossio1 now has bike Specialized0175 in one of its docking stations.
+Station Ajuda now has bike Trek0176 in one of its docking stations.
+Station Belem1 now has bike Gira0177 in one of its docking stations.
+Station Benfica now has bike Cube0178 in one of its docking stations.
+Station Estrela now has bike Orbea0179 in one of its docking stations.
+Station Ajuda now has bike Scott0180 in one of its docking stations.
+Station Olivais now has bike Giant0181 in one of its docking stations.
+Station Rossio1 now has bike Brompton0182 in one of its docking stations.
+Station Benfica now has bike Specialized0183 in one of its docking stations.
+Station Rossio1 now has bike Trek0184 in one of its docking stations.
+Station Rossio1 now has bike Gira0185 in one of its docking stations.
+Station Telheiras now has bike Cube0186 in one of its docking stations.
+Station Telheiras now has bike Orbea0187 in one of its docking stations.
+Station Rossio now has bike Scott0188 in one of its docking stations.
+Station Chiado now has bike Giant0189 in one of its docking stations.
+Station Graca now has bike Brompton0190 in one of its docking stations.
+Station Benfica now has bike Specialized0191 in one of its docking stations.
+Station Rossio now has bike Trek0192 in one of its docking stations.
+Station Belem1 now has bike Gira0193 in one of its docking stations.
+Station Telheiras now has bike Cube0194 in one of its docking stations.
+Station Belem1 now has bike Orbea0195 in one of its docking stations.
+Station Areeiro now has bike Scott0196 in one of its docking stations.
+Station Belem now has bike Giant0197 in one of its docking stations.
+Station Rossio now has bike Brompton0198 in one of its docking stations.
+Station Areeiro now has bike Specialized0199 in one of its docking stations.
+Station Rossio now has bike Trek0200 in one of its docking stations.
+Station Rossio1 now has bike Gira0201 in one of its docking stations.
+Station Belem now has bike Cube0202 in one of its docking stations.
+Station Belem now has bike Orbea0203 in one of its docking stations.
+Station Areeiro now has bike Scott0204 in one of its docking stations.
+Station Belem1 now has bike Giant0205 in one of its docking stations.
+Station Alfama now has bike Brompton0206 in one of its docking stations.
+Station Graca now has bike Specialized0207 in one of its docking stations.
+Station Areeiro now has bike Trek0208 in one of its docking stations.
+Station Areeiro now has bike Gira0209 in one of its docking stations.
+Station Alfama now has bike Cube0210 in one of its docking stations.
+Station Belem1 now has bike Orbea0211 in one of its docking stations.
+Station Areeiro now has bike Scott0212 in one of its docking stations.
+Station Alfama now has bike Giant0213 in one of its docking stations.
+Station Belem1 now has bike Brompton0214 in one of its docking stations.
+Station Alfama now has bike Specialized0215 in one of its docking stations.
+Station Belem1 now has bike Trek0216 in one of its docking stations.
+Station Alfama now has bike Gira0217 in one of its docking stations.
+Station Alfama now has bike Cube0218 in one of its docking stations.
+Station Alfama now has bike Orbea0219 in one of its docking stations.
+User Ana successfully registered with balance 1.00 euros.
+User Rui successfully registered with balance 39.13 euros.
+User Eva successfully registered with balance 7.74 euros.
+User Ze successfully registered with balance 0.99 euros.
+User Bia successfully registered with balance 28.20 euros.
+User Gil successfully registered with balance 39.44 euros.
+User Leo successfully registered with balance 22.50 euros.
+User Ivo successfully registered with balance 742.15 euros.
+User Rita successfully registered with balance 919.33 euros.
+User Tom successfully registered with balance 30.97 euros.
+User Joao successfully registered with balance 24.34 euros.
+User Rosa successfully registered with balance 0.97 euros.
+User Rafa successfully registered with balance 28.64 euros.
+User Sara successfully registered with balance 5.57 euros.
+User Max successfully registered with balance 12.09 euros.
+User Ines successfully registered with balance 29.30 euros.
+User Tiago successfully registered with balance 1.00 euros.
+User Marta successfully registered with balance 0.99 euros.
+User Pedro successfully registered with balance 0.00 euros.
+User Sofia successfully registered with balance 40.73 euros.
+User Nuno successfully registered with balance 463.99 euros.
+User Carla successfully registered with balance 33.83 euros.
+User Hugo successfully registered with balance 0.38 euros.
+User Lara successfully registered with balance 298.18 euros.
+User Ana1 successfully registered with balance 21.04 euros.
+User Rui1 successfully registered with balance 0.99 euros.
+User Eva1 successfully registered with balance 44.66 euros.
+User Ze1 successfully registered with balance 40.71 euros.
+User Bia1 successfully registered with balance 1.00 euros.
+User Gil1 successfully registered with balance 19.21 euros.
+User Leo1 successfully registered with balance 44.44 euros.
+User Ivo1 successfully registered with balance 15.56 euros.
+User Rita1 successfully registered with balance 0.00 euros.
+User Tom1 successfully registered with balance 746.42 euros.
+User Joao1 successfully registered with balance 7.77 euros.
+User Rosa1 successfully registered with balance 972.87 euros.
+User Rafa1 successfully registered with balance 44.46 euros.
+User Sara1 successfully registered with balance 35.49 euros.
+User Max1 successfully registered with balance 22.99 euros.
+User Ines1 successfully registered with balance 1.01 euros.
+User Tiago1 successfully registered with balance 985.45 euros.
+User Marta1 successfully registered with balance 0.83 euros.
+User Pedro1 successfully registered with balance 8.85 euros.
+User Sofia1 successfully registered with balance 0.60 euros.
+User Nuno1 successfully registered with balance 29.61 euros.
+User Carla1 successfully registered with balance 12.25 euros.
+User Hugo1 successfully registered with balance 31.73 euros.
+User Lara1 successfully registered with balance 9.68 euros.
+User Ana2 successfully registered with balance 823.44 euros.
+User Rui2 successfully registered with balance 0.00 euros.
+User Eva2 successfully registered with balance 0.13 euros.
+User Ze2 successfully registered with balance 45.08 euros.
+User Bia2 successfully registered with balance 787.62 euros.
+User Gil2 successfully registered with balance 23.18 euros.
+User Leo2 successfully registered with balance 0.12 euros.
+User Ivo2 successfully registered with balance 0.56 euros.
+User Rita2 successfully registered with balance 9.29 euros.
+User Tom2 successfully registered with balance 26.42 euros.
+User Joao2 successfully registered with balance 8.75 euros.
+User Rosa2 successfully registered with balance 0.89 euros.
+User Rafa2 successfully registered with balance 19.14 euros.
+User Sara2 successfully registered with balance 24.55 euros.
+User Max2 successfully registered with balance 230.32 euros.
+User Ines2 successfully registered with balance 60.22 euros.
+User Tiago2 successfully registered with balance 37.67 euros.
+User Marta2 successfully registered with balance 6.48 euros.
+User Pedro2 successfully registered with balance 967.26 euros.
+User Sofia2 successfully registered with balance 41.63 euros.
+User Nuno2 successfully registered with balance 458.12 euros.
+User Carla2 successfully registered with balance 26.11 euros.
+User Hugo2 successfully registered with balance 42.11 euros.
+User Lara2 successfully registered with balance 13.55 euros.
+User Ana3 successfully registered with balance 34.02 euros.
+User Rui3 successfully registered with balance 5.78 euros.
+User Eva3 successfully registered with balance 489.33 euros.
+User Ze3 successfully registered with balance 9.64 euros.
+User Bia3 successfully registered with balance 36.35 euros.
+User Gil3 successfully registered with balance 1.00 euros.
+User Leo3 successfully registered with balance 1.00 euros.
+User Ivo3 successfully registered with balance 29.01 euros.
+User Rita3 successfully registered with balance 18.83 euros.
+User Tom3 successfully registered with balance 878.92 euros.
+User Joao3 successfully registered with balance 1.01 euros.
+User Rosa3 successfully registered with balance 161.33 euros.
+User Rafa3 successfully registered with balance 12.14 euros.
+User Sara3 successfully registered with balance 628.30 euros.
+User Max3 successfully registered with balance 0.00 euros.
+User Ines3 successfully registered with balance 737.71 euros.
+User Tiago3 successfully registered with balance 43.72 euros.
+User Marta3 successfully registered with balance 41.82 euros.
+User Pedro3 successfully registered with balance 43.86 euros.
+User Sofia3 successfully registered with balance 18.24 euros.
+User Nuno3 successfully registered with balance 0.36 euros.
+User Carla3 successfully registered with balance 34.63 euros.
+User Hugo3 successfully registered with balance 23.65 euros.
+User Lara3 successfully registered with balance 40.10 euros.
+User Ana4 successfully registered with balance 23.05 euros.
+User Rui4 successfully registered with balance 0.72 euros.
+User Eva4 successfully registered with balance 5.41 euros.
+User Ze4 successfully registered with balance 23.27 euros.
+User Bia4 successfully registered with balance 30.78 euros.
+User Gil4 successfully registered with balance 442.27 euros.
+User Leo4 successfully registered with balance 22.32 euros.
+User Ivo4 successfully registered with balance 27.94 euros.
+User Rita4 successfully registered with balance 856.96 euros.
+User Tom4 successfully registered with balance 18.66 euros.
+User Joao4 successfully registered with balance 0.06 euros.
+User Rosa4 successfully registered with balance 35.34 euros.
+User Rafa4 successfully registered with balance 755.94 euros.
+User Sara4 successfully registered with balance 18.56 euros.
+User Max4 successfully registered with balance 48.50 euros.
+User Ines4 successfully registered with balance 202.26 euros.
+User Tiago4 successfully registered with balance 287.63 euros.
+User Marta4 successfully registered with balance 0.00 euros.
+User Pedro4 successfully registered with balance 22.61 euros.
+User Sofia4 successfully registered with balance 16.85 euros.
+User Nuno4 successfully registered with balance 1.00 euros.
+User Carla4 successfully registered with balance 818.68 euros.
+User Hugo4 successfully registered with balance 1.00 euros.
+User Lara4 successfully registered with balance 268.17 euros.
+User Ana5 successfully registered with balance 32.79 euros.
+User Rui5 successfully registered with balance 48.25 euros.
+User Eva5 successfully registered with balance 0.00 euros.
+User Ze5 successfully registered with balance 100.92 euros.
+User Bia5 successfully registered with balance 0.20 euros.
+User Gil5 successfully registered with balance 0.99 euros.
+User Leo5 successfully registered with balance 22.62 euros.
+User Ivo5 successfully registered with balance 10.02 euros.
+User Rita5 successfully registered with balance 79.40 euros.
+User Tom5 successfully registered with balance 0.00 euros.
+User Joao5 successfully registered with balance 362.65 euros.
+User Rosa5 successfully registered with balance 95.33 euros.
+User Rafa5 successfully registered with balance 0.08 euros.
+User Sara5 successfully registered with balance 18.87 euros.
+User Max5 successfully registered with balance 83.68 euros.
+User Ines5 successfully registered with balance 941.12 euros.
+User Tiago5 successfully registered with balance 19.05 euros.
+User Marta5 successfully registered with balance 25.31 euros.
+User Pedro5 successfully registered with balance 5.58 euros.
+User Sofia5 successfully registered with balance 0.99 euros.
+User Nuno5 successfully registered with balance 0.00 euros.
+User Carla5 successfully registered with balance 137.18 euros.
+User Hugo5 successfully registered with balance 23.69 euros.
+User Lara5 successfully registered with balance 20.61 euros.
+User Ana6 successfully registered with balance 15.99 euros.
+User Rui6 successfully registered with balance 883.38 euros.
+User Eva6 successfully registered with balance 27.23 euros.
+User Ze6 successfully registered with balance 17.94 euros.
+User Bia6 successfully registered with balance 19.97 euros.
+User Gil6 successfully registered with balance 0.00 euros.
+User Leo6 successfully registered with balance 7.57 euros.
+User Ivo6 successfully registered with balance 732.82 euros.
+User Rita6 successfully registered with balance 0.00 euros.
+User Tom6 successfully registered with balance 34.38 euros.
+User Joao6 successfully registered with balance 25.05 euros.
+User Rosa6 successfully registered with balance 11.76 euros.
+User Rafa6 successfully registered with balance 30.11 euros.
+User Sara6 successfully registered with balance 1.00 euros.
+User Max6 successfully registered with balance 70.11 euros.
+User Ines6 successfully registered with balance 0.54 euros.
+User Tiago6 successfully registered with balance 15.18 euros.
+User Marta6 successfully registered with balance 36.10 euros.
+User Pedro6 successfully registered with balance 11.86 euros.
+User Sofia6 successfully registered with balance 1.01 euros.
+User Nuno6 successfully registered with balance 22.06 euros.
+User Carla6 successfully registered with balance 1.01 euros.
+User Hugo6 successfully registered with balance 37.91 euros.
+User Lara6 successfully registered with balance 118.89 euros.
+User Ana7 successfully registered with balance 48.97 euros.
+User Rui7 successfully registered with balance 0.68 euros.
+User Eva7 successfully registered with balance 0.00 euros.
+User Ze7 successfully registered with balance 1.01 euros.
+User Bia7 successfully registered with balance 21.16 euros.
+User Gil7 successfully registered with balance 928.38 euros.
+User Leo7 successfully registered with balance 0.00 euros.
+User Ivo7 successfully registered with balance 0.73 euros.
+User Rita7 successfully registered with balance 0.00 euros.
+User Tom7 successfully registered with balance 0.34 euros.
+User Joao7 successfully registered with balance 0.99 euros.
+User Rosa7 successfully registered with balance 0.00 euros.
+User Rafa7 successfully registered with balance 160.85 euros.
+User Sara7 successfully registered with balance 968.69 euros.
+User Max7 successfully registered with balance 40.78 euros.
+User Ines7 successfully registered with balance 6.29 euros.
+User Tiago7 successfully registered with balance 42.11 euros.
+User Marta7 successfully registered with balance 0.99 euros.
+User Pedro7 successfully registered with balance 11.53 euros.
+User Sofia7 successfully registered with balance 397.47 euros.
+User Nuno7 successfully registered with balance 390.32 euros.
+User Carla7 successfully registered with balance 1.00 euros.
+User Hugo7 successfully registered with balance 874.06 euros.
+User Lara7 successfully registered with balance 5.84 euros.
+User Ana8 successfully registered with balance 41.02 euros.
+User Rui8 successfully registered with balance 1.01 euros.
+User Eva8 successfully registered with balance 33.93 euros.
+User Ze8 successfully registered with balance 30.81 euros.
+User Bia8 successfully registered with balance 113.15 euros.
+User Gil8 successfully registered with balance 27.34 euros.
+User Leo8 successfully registered with balance 0.54 euros.
+User Ivo8 successfully registered with balance 357.23 euros.
+User Rita8 successfully registered with balance 1.01 euros.
+User Tom8 successfully registered with balance 121.03 euros.
+User Joao8 successfully registered with balance 14.78 euros.
+User Rosa8 successfully registered with balance 18.05 euros.
+User Rafa8 successfully registered with balance 45.21 euros.
+User Sara8 successfully registered with balance 39.96 euros.
+User Max8 successfully registered with balance 0.55 euros.
+User Ines8 successfully registered with balance 1.01 euros.
+User Tiago8 successfully registered with balance 431.12 euros.
+User Marta8 successfully registered with balance 6.29 euros.
+User Pedro8 successfully registered with balance 0.00 euros.
+User Sofia8 successfully registered with balance 0.32 euros.
+User Nuno8 successfully registered with balance 432.14 euros.
+User Carla8 successfully registered with balance 0.99 euros.
+User Hugo8 successfully registered with balance 41.61 euros.
+User Lara8 successfully registered with balance 93.07 euros.
+User Ana9 successfully registered with balance 12.12 euros.
+User Rui9 successfully registered with balance 0.00 euros.
+User Eva9 successfully registered with balance 688.71 euros.
+User Ze9 successfully registered with balance 22.23 euros.
+User Bia9 successfully registered with balance 34.57 euros.
+User Gil9 successfully registered with balance 49.10 euros.
+User Leo9 successfully registered with balance 149.48 euros.
+User Ivo9 successfully registered with balance 0.95 euros.
+User Rita9 successfully registered with balance 43.00 euros.
+User Tom9 successfully registered with balance 17.25 euros.
+User Joao9 successfully registered with balance 836.95 euros.
+User Rosa9 successfully registered with balance 0.00 euros.
+User Rafa9 successfully registered with balance 0.60 euros.
+User Sara9 successfully registered with balance 928.19 euros.
+User Max9 successfully registered with balance 0.00 euros.
+User Ines9 successfully registered with balance 407.05 euros.
+User Tiago9 successfully registered with balance 0.71 euros.
+User Marta9 successfully registered with balance 35.87 euros.
+User Pedro9 successfully registered with balance 40.38 euros.
+User Sofia9 successfully registered with balance 1.01 euros.
+User Nuno9 successfully registered with balance 25.93 euros.
+User Carla9 successfully registered with balance 27.13 euros.
+User Hugo9 successfully registered with balance 35.96 euros.
+User Lara9 successfully registered with balance 1.01 euros.
+User Ana10 successfully registered with balance 46.41 euros.
+User Rui10 successfully registered with balance 35.63 euros.
+User Eva10 successfully registered with balance 828.92 euros.
+User Ze10 successfully registered with balance 63.87 euros.
+User Bia10 successfully registered with balance 44.81 euros.
+User Gil10 successfully registered with balance 818.78 euros.
+User Leo10 successfully registered with balance 0.98 euros.
+User Ivo10 successfully registered with balance 12.43 euros.
+User Rita10 successfully registered with balance 965.83 euros.
+User Tom10 successfully registered with balance 26.52 euros.
+User Joao10 successfully registered with balance 45.50 euros.
+User Rosa10 successfully registered with balance 5.28 euros.
+User Rafa10 successfully registered with balance 47.15 euros.
+User Sara10 successfully registered with balance 47.51 euros.
+User Max10 successfully registered with balance 913.72 euros.
+User Ines10 successfully registered with balance 442.22 euros.
+User Tiago10 successfully registered with balance 25.37 euros.
+User Marta10 successfully registered with balance 12.88 euros.
+User Pedro10 successfully registered with balance 48.67 euros.
+User Sofia10 successfully registered with balance 0.99 euros.
+Restelo: 5/5 docks occupied.
+Cube0138, 100%.
+Cube0154, 100%.
+Gira0089, 100%.
+Gira0097, 100%.
+Gira0145, 100%.
+Invalid amount 0.00 euros.
+User Nuno10 successfully registered with balance 6.59 euros.
+Insufficient balance.
+Bike Specialized0159 already exists.
+Bike Cube0002 unlocked.
+Rossio: 11/11 docks occupied.
+Brompton0030, 100%.
+Brompton0198, 100%.
+Giant0069, 100%.
+Gira0073, 100%.
+Scott0172, 100%.
+Scott0188, 100%.
+Trek0016, 100%.
+Trek0088, 100%.
+Trek0152, 100%.
+Trek0192, 100%.
+Trek0200, 100%.
+Station Telheiras is full.
+CaisDoSodre: 5/5 docks occupied.
+Giant0173, 100%.
+Orbea0099, 100%.
+Scott0060, 100%.
+Scott0132, 100%.
+Trek0112, 100%.
+Insufficient balance.
+Station Rossio1 is full.
+Bike Scott0076 unlocked.
+Bike returned. Cost: 2.00 euros.
+Bike Brompton0094 unlocked.
+Bike Brompton0110 unlocked.
+Bike returned. Cost: 1.00 euros.
+Insufficient balance.
+Station CaisDoSodre is full.
+Lara9 has a balance of 1.02 euros.
+Tom3 has a balance of 878.93 euros.
+Bike Specialized0031 already exists.
+Ze5 has a balance of 115.63 euros.
+Bike Brompton0062 unlocked.
+Bike Brompton0166 unlocked.
+Bike returned. Cost: 4.00 euros.
+Belem: 8/8 docks occupied.
+Cube0034, 100%.
+Cube0170, 100%.
+Cube0202, 100%.
+Giant0197, 100%.
+Orbea0203, 100%.
+Trek0104, 100%.
+Trek0168, 100%.
+Scott0076, 69%.
+Bike returned. Cost: 7.00 euros.
+Oriente1: 8/8 docks occupied.
+Giant0085, 100%.
+Gira0153, 100%.
+Scott0012, 100%.
+Specialized0103, 100%.
+Trek0048, 100%.
+Trek0080, 100%.
+Trek0136, 100%.
+Brompton0110, 39%.
+Eva8 has a balance of 33.94 euros.
+Bike Brompton0006 unlocked.
+Bike returned. Cost: 5.00 euros.
+Bike returned. Cost: 2.00 euros.
+Campolide: 3/3 docks occupied.
+Trek0000, 100%.
+Trek0056, 100%.
+Brompton0006, 85%.
+Bike Trek0000 unlocked.
+Invalid command.
+Bike returned. Cost: 7.00 euros.
+Bike Giant0165 unlocked.
+Bike returned. Cost: 2.00 euros.
+Olivais: 5/5 docks occupied.
+Brompton0062, 100%.
+Giant0181, 100%.
+Specialized0143, 100%.
+Trek0160, 100%.
+Giant0165, 83%.
+Bike Cube0050 unlocked.
+Station Nowhere3 not found.
+Bike Brompton0054 unlocked.
+User Carla2 already riding.
+Station Nowhere2 not found.
+Invalid amount -0.50 euros.
+Insufficient balance.
+Bike Brompton0190 unlocked.
+Station Nowhere3 not found.
+Avenidas: 11/11 docks occupied.
+Brompton0174, 100%.
+Giant0141, 100%.
+Gira0065, 100%.
+Orbea0019, 100%.
+Scott0028, 100%.
+Scott0156, 100%.
+Specialized0087, 100%.
+Specialized0095, 100%.
+Specialized0151, 100%.
+Specialized0159, 100%.
+Trek0064, 100%.
+Insufficient balance.
+Invalid command.
+Bike Brompton0062 unlocked.
+Arroios: 4/5 docks occupied.
+Giant0077, 100%.
+Gira0049, 100%.
+Orbea0035, 100%.
+Orbea0051, 100%.
+Bike returned. Cost: 4.00 euros.
+Bike Cube0162 unlocked.
+User Rosa5 already riding.
+Bike Giant0165 unlocked.
+Bike Giant0077 unlocked.
+CaisDoSodre1: 4/4 docks occupied.
+Brompton0014, 100%.
+Gira0057, 100%.
+Scott0116, 100%.
+Specialized0063, 100%.
+Bike Orbea0091 unlocked.
+User Carla10 successfully registered with balance 42.45 euros.
+User Hugo10 successfully registered with balance 21.48 euros.
+Station Areeiro1 is available with 5 docking stations.
+User Lara10 successfully registered with balance 19.47 euros.
+User Ana11 successfully registered with balance 10.56 euros.
+Station Nowhere1 not found.
+Station Benfica is full.
+Bike returned. Cost: 1.00 euros.
+Insufficient balance.
+Bike returned. Cost: 1.00 euros.
+Bike returned. Cost: 2.00 euros.
+Ivo2 has a balance of 17.51 euros.
+Bike Brompton0038 unlocked.
+Areeiro: 11/11 docks occupied.
+Giant0045, 100%.
+Gira0081, 100%.
+Gira0105, 100%.
+Gira0209, 100%.
+Scott0036, 100%.
+Scott0100, 100%.
+Scott0196, 100%.
+Scott0204, 100%.
+Scott0212, 100%.
+Specialized0199, 100%.
+Trek0208, 100%.
+Areeiro: 11/11 docks occupied.
+Giant0045, 100%.
+Gira0081, 100%.
+Gira0105, 100%.
+Gira0209, 100%.
+Scott0036, 100%.
+Scott0100, 100%.
+Scott0196, 100%.
+Scott0204, 100%.
+Scott0212, 100%.
+Specialized0199, 100%.
+Trek0208, 100%.
+Rafa has a balance of 39.49 euros.
+Station Areeiro is full.
+Bike Cube0090 unlocked.
+Bike returned. Cost: 3.00 euros.
+Graca: 7/7 docks occupied.
+Giant0133, 100%.
+Gira0001, 100%.
+Gira0017, 100%.
+Orbea0011, 100%.
+Specialized0207, 100%.
+Trek0000, 100%.
+Brompton0190, 79%.
+Bike Brompton0110 unlocked.
+Bike Brompton0070 unlocked.
+Sara9 has a balance of 928.20 euros.
+User Rui11 successfully registered with balance 41.10 euros.
+Bike Giant0189 already exists.
+Bike returned. Cost: 1.00 euros.
+Bike returned. Cost: 3.00 euros.
+Lara, 1, 309 minutes.
+Sofia6, 1, 276 minutes.
+Pedro2, 1, 190 minutes.
+Carla4, 1, 155 minutes.
+Carla2, 1, 144 minutes.
+Rita2, 1, 120 minutes.
+Tom4, 1, 107 minutes.
+Rui10, 1, 89 minutes.
+Rui3, 1, 77 minutes.
+Ivo, 1, 66 minutes.
+Gil4, 1, 55 minutes.
+Ze5, 1, 38 minutes.
+Rita10, 1, 19 minutes.
+Ana1, 1, 13 minutes.
+Hugo9, 1, 4 minutes.
+User Ghost94 not registered.
+User Sara2 already riding.
+Station Avenidas is full.
+Invalid amount -0.87 euros.
+Bike returned. Cost: 2.00 euros.
+Arroios: 5/5 docks occupied.
+Giant0077, 100%.
+Gira0049, 100%.
+Orbea0035, 100%.
+Orbea0051, 100%.
+Brompton0038, 83%.
+Bike Giant0077 unlocked.
+Station Saldanha1 is available with 12 docking stations.
+Bike returned. Cost: 1.00 euros.
+Bike returned. Cost: 3.00 euros.
+Parque: 6/6 docks occupied.
+Gira0009, 100%.
+Gira0121, 100%.
+Orbea0107, 100%.
+Specialized0055, 100%.
+Specialized0135, 100%.
+Orbea0091, 73%.
+Insufficient balance.
+User Eva11 successfully registered with balance 44.16 euros.
+Station Nowhere8 not found.
+Bike Brompton0014 unlocked.
+Bike returned. Cost: 5.00 euros.
+Benfica1: 4/4 docks occupied.
+Giant0021, 100%.
+Scott0052, 100%.
+Specialized0119, 100%.
+Trek0096, 100%.
+Station Oriente now has bike Scott0220 in one of its docking stations.
+Rosa has a balance of 11.89 euros.
+Invalid amount 0.00 euros.
+Bike returned. Cost: 3.00 euros.
+Bike returned. Cost: 2.00 euros.
+Marta6 has a balance of 36.11 euros.
+Oriente1: 8/8 docks occupied.
+Giant0085, 100%.
+Gira0153, 100%.
+Scott0012, 100%.
+Specialized0103, 100%.
+Trek0048, 100%.
+Trek0080, 100%.
+Trek0136, 100%.
+Brompton0014, 92%.
+Invalid amount 0.00 euros.
+Max4 has a balance of 77.65 euros.
+Bike returned. Cost: 6.00 euros.
+Bike Gira0041 unlocked.
+User Max1 is not riding.
+Bike returned. Cost: 16.00 euros.
+Sofia5 has a balance of 11.55 euros.
+Insufficient balance.
+Bike returned. Cost: 8.00 euros.
+Bike Gira0041 unlocked.
+Telheiras: 11/11 docks occupied.
+Brompton0046, 100%.
+Brompton0078, 100%.
+Brompton0142, 100%.
+Cube0186, 100%.
+Cube0194, 100%.
+Giant0125, 100%.
+Gira0129, 100%.
+Orbea0123, 100%.
+Orbea0187, 100%.
+Scott0148, 100%.
+Specialized0023, 100%.
+Insufficient balance.
+Restelo: 5/5 docks occupied.
+Cube0138, 100%.
+Cube0154, 100%.
+Gira0089, 100%.
+Gira0097, 100%.
+Gira0145, 100%.
+User Ze11 successfully registered with balance 17.76 euros.
+Bike Brompton0126 unlocked.
+Oriente1: 8/8 docks occupied.
+Brompton0014, 100%.
+Giant0085, 100%.
+Gira0153, 100%.
+Scott0012, 100%.
+Specialized0103, 100%.
+Trek0048, 100%.
+Trek0080, 100%.
+Trek0136, 100%.
+Bike Brompton0118 unlocked.
+Station Broken12 cannot be created with -2 docking stations.
+Bike Cube0042 unlocked.
+User Rosa10 already registered.
+Bike returned. Cost: 1.00 euros.
+Parque: 6/6 docks occupied.
+Gira0009, 100%.
+Gira0121, 100%.
+Orbea0091, 100%.
+Orbea0107, 100%.
+Specialized0055, 100%.
+Specialized0135, 100%.
+Bike Brompton0030 unlocked.
+Bike Brompton0110 unlocked.
+Bike Brompton0190 unlocked.
+Bike returned. Cost: 1.00 euros.
+Bike Brompton0126 unlocked.
+Station Saldanha1 already exists.
+Bike returned. Cost: 1.00 euros.
+Alameda1: 6/6 docks occupied.
+Brompton0086, 100%.
+Cube0010, 100%.
+Cube0066, 100%.
+Orbea0043, 100%.
+Scott0092, 100%.
+Specialized0071, 100%.
+Bike returned. Cost: 1.00 euros.
+Bike Cube0050 unlocked.
+Bike Cube0026 unlocked.
+Alameda1: 6/6 docks occupied.
+Brompton0086, 100%.
+Cube0010, 100%.
+Cube0066, 100%.
+Orbea0043, 100%.
+Scott0092, 100%.
+Specialized0071, 100%.
+Bike returned. Cost: 1.00 euros.
+Invalid command.
+Bike returned. Cost: 1.00 euros.
+Bike returned. Cost: 2.00 euros.
+User Eva10 already riding.
+Rosa5, 2, 704 minutes.
+Lara, 2, 495 minutes.
+Tom4, 2, 205 minutes.
+Lara8 has a balance of 98.48 euros.
+Bike Giant0045 unlocked.
+Bike returned. Cost: 2.00 euros.
+Bike Brompton0046 unlocked.
+User Ghost88 not registered.
+Ana4 has a balance of 29.58 euros.
+Bike Brompton0078 unlocked.
+Bike Brompton0214 unlocked.
+Benfica1: 4/4 docks occupied.
+Giant0021, 100%.
+Scott0052, 100%.
+Specialized0119, 100%.
+Trek0096, 100%.
+User Ghost30 not registered.
+User Bia11 successfully registered with balance 36.38 euros.
+Bike Giant0021 unlocked.
+Invalid command.
+Bike Brompton0126 unlocked.
+Bike returned. Cost: 1.00 euros.
+Bike returned. Cost: 1.00 euros.
+Areeiro1: 1/5 docks occupied.
+Brompton0046, 97%.
+Bike Brompton0110 unlocked.
+Station Nowhere5 not found.
+User Carla8 is not riding.
+Invalid command.
+Oriente1: 8/8 docks occupied.
+Brompton0014, 100%.
+Giant0085, 100%.
+Gira0153, 100%.
+Scott0012, 100%.
+Specialized0103, 100%.
+Trek0048, 100%.
+Trek0080, 100%.
+Trek0136, 100%.
+User Ines1 already registered.
+Bike returned. Cost: 2.00 euros.
+Benfica1: 4/4 docks occupied.
+Scott0052, 100%.
+Specialized0119, 100%.
+Trek0096, 100%.
+Giant0045, 89%.
+Station Areeiro now has bike Giant0221 in one of its docking stations.
+Areeiro1: 1/5 docks occupied.
+Brompton0046, 100%.
+User Ghost40 not registered.
+Bike returned. Cost: 1.00 euros.
+Marques: 4/4 docks occupied.
+Giant0077, 100%.
+Orbea0067, 100%.
+Scott0044, 100%.
+Brompton0126, 95%.
+Bike returned. Cost: 3.00 euros.
+Bike Cube0074 unlocked.
+Insufficient balance.
+Rosa5, 2, 704 minutes.
+Lara, 2, 495 minutes.
+Tom4, 2, 205 minutes.
+Rafa4 has a balance of 755.95 euros.
+Bike returned. Cost: 2.00 euros.
+Bike Giant0061 unlocked.
+Station Nowhere4 not found.
+Bike Cube0138 unlocked.
+Station Lumiar is full.
+Bike returned. Cost: 2.00 euros.
+Gil has a balance of 56.16 euros.
+Station Estrela now has bike Brompton0222 in one of its docking stations.
+Joao9 has a balance of 834.96 euros.
+Alfama: 11/11 docks occupied.
+Brompton0094, 100%.
+Brompton0158, 100%.
+Brompton0206, 100%.
+Cube0002, 100%.
+Cube0098, 100%.
+Cube0210, 100%.
+Cube0218, 100%.
+Giant0213, 100%.
+Gira0217, 100%.
+Orbea0219, 100%.
+Specialized0215, 100%.
+Insufficient balance.
+User Gil10 already registered.
+Bike Brompton0190 unlocked.
+Invalid command.
+Station Marques1 is available with 12 docking stations.
+Bike Giant0133 unlocked.
+Bike Brompton0166 unlocked.
+Bike Cube0018 unlocked.
+Station Benfica1 is full.
+Bike returned. Cost: 1.00 euros.
+Lumiar: 9/9 docks occupied.
+Cube0058, 100%.
+Cube0082, 100%.
+Giant0117, 100%.
+Orbea0027, 100%.
+Scott0068, 100%.
+Scott0108, 100%.
+Specialized0039, 100%.
+Trek0024, 100%.
+Brompton0166, 98%.
+Station Nowhere2 not found.
+Bike Brompton0222 unlocked.
+Station Nowhere5 not found.
+Bike returned. Cost: 2.00 euros.
+Bike returned. Cost: 2.00 euros.
+Bike Brompton0070 unlocked.
+Station Nowhere3 not found.
+Station Nowhere5 not found.
+Bike returned. Cost: 5.00 euros.
+Graca: 6/7 docks occupied.
+Gira0001, 100%.
+Gira0017, 100%.
+Orbea0011, 100%.
+Specialized0207, 100%.
+Trek0000, 100%.
+Cube0074, 62%.
+Tom9 has a balance of 17.26 euros.
+Bike Brompton0102 unlocked.
+Bike Brompton0134 unlocked.
+Areeiro1: 1/5 docks occupied.
+Brompton0046, 100%.
+Bia1 has a balance of 14.01 euros.
+Bike returned. Cost: 2.00 euros.
+Rui9 has a balance of 0.01 euros.
+User Ines3 already registered.
+Bike returned. Cost: 3.00 euros.
+Bike Cube0090 unlocked.
+Bike Brompton0046 unlocked.
+Bike Brompton0174 unlocked.
+Bike Cube0154 unlocked.
+Bike Brompton0150 unlocked.
+User Gil11 successfully registered with balance 8.69 euros.
+Station Oriente now has bike Specialized0223 in one of its docking stations.
+Bike Giant0141 unlocked.
+Station Ajuda now has bike Trek0224 in one of its docking stations.
+Bike Cube0034 unlocked.
+Station Saldanha1 now has bike Gira0225 in one of its docking stations.
+Bike Cube0074 unlocked.
+Bike returned. Cost: 10.00 euros.
+Bike Cube0178 already exists.
+Bike Brompton0038 unlocked.
+Bike Brompton0078 unlocked.
+Bike returned. Cost: 4.00 euros.
+Restelo: 5/5 docks occupied.
+Giant0061, 100%.
+Gira0089, 100%.
+Gira0097, 100%.
+Gira0145, 100%.
+Brompton0190, 65%.
+Rosa5, 2, 704 minutes.
+Lara, 2, 495 minutes.
+Tom4, 2, 205 minutes.
+Tom3, 2, 139 minutes.
+Invalid command.
+Rosa5, 2, 704 minutes.
+Lara, 2, 495 minutes.
+Tom4, 2, 205 minutes.
+Tom3, 2, 139 minutes.
+Station Campolide1 is available with 12 docking stations.
+Bike returned. Cost: 1.00 euros.
+Bike Giant0045 unlocked.
+Invalid amount -1.65 euros.
+Bike Brompton0006 unlocked.
+Bike Cube0050 unlocked.
+Hugo2 has a balance of 69.77 euros.
+Bike returned. Cost: 1.00 euros.
+Rosa5, 2, 704 minutes.
+Lara, 2, 495 minutes.
+Tom4, 2, 205 minutes.
+Tom3, 2, 139 minutes.
+Rosa6, 2, 46 minutes.
+Bike Gira0009 unlocked.
+Rosa5, 2, 704 minutes.
+Lara, 2, 495 minutes.
+Tom4, 2, 205 minutes.
+Tom3, 2, 139 minutes.
+Rosa6, 2, 46 minutes.
+Bike returned. Cost: 2.00 euros.
+Parque: 6/6 docks occupied.
+Gira0121, 100%.
+Orbea0091, 100%.
+Orbea0107, 100%.
+Specialized0055, 100%.
+Specialized0135, 100%.
+Brompton0150, 91%.
+Insufficient balance.
+Bike returned. Cost: 2.00 euros.
+User Ghost43 not registered.
+Bike returned. Cost: 1.00 euros.
+User Ghost6 not registered.
+Avenidas: 9/11 docks occupied.
+Gira0065, 100%.
+Orbea0019, 100%.
+Scott0028, 100%.
+Scott0156, 100%.
+Specialized0087, 100%.
+Specialized0095, 100%.
+Specialized0151, 100%.
+Specialized0159, 100%.
+Trek0064, 100%.
+Bike returned. Cost: 1.00 euros.
+Bike Gira0001 unlocked.
+Bike returned. Cost: 1.00 euros.
+Bike returned. Cost: 2.00 euros.
+Avenidas: 10/11 docks occupied.
+Gira0065, 100%.
+Orbea0019, 100%.
+Scott0028, 100%.
+Scott0156, 100%.
+Specialized0087, 100%.
+Specialized0095, 100%.
+Specialized0151, 100%.
+Specialized0159, 100%.
+Trek0064, 100%.
+Cube0074, 89%.
+Station Nowhere8 not found.
+Rosa5, 2, 704 minutes.
+Lara, 2, 495 minutes.
+Tom4, 2, 205 minutes.
+Tom3, 2, 139 minutes.
+Hugo9, 2, 60 minutes.
+Rosa6, 2, 46 minutes.
+Bike Giant0045 unlocked.
+Campolide: 2/3 docks occupied.
+Brompton0054, 100%.
+Trek0056, 100%.
+User Leo11 successfully registered with balance 29.54 euros.
+Invalid command.
+Bike Brompton0054 unlocked.
+Bike Brompton0078 unlocked.
+Bike returned. Cost: 8.00 euros.
+Bike Scott0052 unlocked.
+User Ivo11 successfully registered with balance 35.85 euros.
+User Eva5 is not riding.
+Station Belem now has bike Cube0226 in one of its docking stations.
+Bike returned. Cost: 3.00 euros.
+Bike returned. Cost: 2.00 euros.
+Bike returned. Cost: 2.00 euros.
+Invalid command.
+Bike returned. Cost: 2.00 euros.
+Bike Cube0074 unlocked.
+User Rafa7 already riding.
+User Ze11 already riding.
+Bike Brompton0022 unlocked.
+Bike Specialized0007 unlocked.
+Station Rossio1 now has bike Orbea0227 in one of its docking stations.
+Bike Giant0205 unlocked.
+Insufficient balance.
+Insufficient balance.
+Bike returned. Cost: 10.00 euros.
+Saldanha: 7/7 docks occupied.
+Cube0146, 100%.
+Giant0037, 100%.
+Gira0033, 100%.
+Orbea0139, 100%.
+Specialized0127, 100%.
+Trek0128, 100%.
+Brompton0214, 14%.
+Lara6 has a balance of 147.42 euros.
+Bike returned. Cost: 3.00 euros.
+Ivo6 has a balance of 750.11 euros.
+Station Broken542 cannot be created with -1 docking stations.
+Rosa5, 2, 704 minutes.
+Lara, 2, 495 minutes.
+Tom4, 2, 205 minutes.
+Tom3, 2, 139 minutes.
+Hugo9, 2, 60 minutes.
+Rosa6, 2, 46 minutes.
+Marques: 4/4 docks occupied.
+Brompton0126, 100%.
+Giant0077, 100%.
+Orbea0067, 100%.
+Scott0044, 100%.
+Rosa5, 2, 704 minutes.
+Lara, 2, 495 minutes.
+Tom4, 2, 205 minutes.
+Tom3, 2, 139 minutes.
+Hugo9, 2, 60 minutes.
+Rosa6, 2, 46 minutes.
+Bike returned. Cost: 10.00 euros.
+Saldanha1: 7/12 docks occupied.
+Brompton0046, 100%.
+Brompton0102, 100%.
+Brompton0118, 100%.
+Brompton0174, 100%.
+Cube0026, 100%.
+Cube0042, 100%.
+Gira0225, 100%.
+Bike returned. Cost: 2.00 euros.
+Insufficient balance.
+Station Marques1 now has bike Scott0228 in one of its docking stations.
+Bike Brompton0038 unlocked.
+User Ghost38 not registered.
+Bike Giant0141 unlocked.
+Insufficient balance.
+Bike returned. Cost: 2.00 euros.
+Invalid amount 0.00 euros.
+Bike Brompton0142 unlocked.
+Bike Brompton0094 unlocked.
+User Ghost79 not registered.
+Bike Brompton0078 unlocked.
+Bike returned. Cost: 6.00 euros.
+Bike returned. Cost: 3.00 euros.
+Bike Gira0177 unlocked.
+Bike Giant0021 unlocked.
+Bike returned. Cost: 3.00 euros.
+Alameda: 9/9 docks occupied.
+Cube0106, 100%.
+Gira0025, 100%.
+Gira0041, 100%.
+Orbea0155, 100%.
+Scott0020, 100%.
+Specialized0079, 100%.
+Specialized0111, 100%.
+Trek0040, 100%.
+Brompton0054, 82%.
+Bike Specialized0047 unlocked.
+Bike returned. Cost: 1.00 euros.
+Station Broken762 cannot be created with -1 docking stations.
+CaisDoSodre1: 4/4 docks occupied.
+Brompton0222, 100%.
+Gira0057, 100%.
+Scott0116, 100%.
+Specialized0063, 100%.
+Rosa5, 2, 704 minutes.
+Lara, 2, 495 minutes.
+Tom4, 2, 205 minutes.
+Tom3, 2, 139 minutes.
+Hugo9, 2, 60 minutes.
+Rosa6, 2, 46 minutes.
+Rafa2, 2, 45 minutes.
+Station Marques is full.
+Rosa5, 2, 704 minutes.
+Lara, 2, 495 minutes.
+Tom4, 2, 205 minutes.
+Tom3, 2, 139 minutes.
+Hugo9, 2, 60 minutes.
+Rosa6, 2, 46 minutes.
+Rafa2, 2, 45 minutes.
+Insufficient balance.
+Invalid command.
+Bike returned. Cost: 3.00 euros.
+Telheiras: 9/11 docks occupied.
+Cube0186, 100%.
+Cube0194, 100%.
+Giant0125, 100%.
+Gira0129, 100%.
+Orbea0123, 100%.
+Orbea0187, 100%.
+Scott0148, 100%.
+Specialized0023, 100%.
+Specialized0007, 82%.
+Bike returned. Cost: 4.00 euros.
+Station Nowhere8 not found.
+User Ghost24 not registered.
+Bike returned. Cost: 4.00 euros.
+Areeiro1: 1/5 docks occupied.
+Scott0052, 71%.
+Areeiro: 11/11 docks occupied.
+Giant0221, 100%.
+Gira0081, 100%.
+Gira0105, 100%.
+Gira0209, 100%.
+Scott0036, 100%.
+Scott0100, 100%.
+Scott0196, 100%.
+Scott0204, 100%.
+Scott0212, 100%.
+Specialized0199, 100%.
+Trek0208, 100%.
+Graca: 6/7 docks occupied.
+Cube0034, 100%.
+Cube0050, 100%.
+Gira0017, 100%.
+Orbea0011, 100%.
+Specialized0207, 100%.
+Trek0000, 100%.
+Rosa5, 2, 704 minutes.
+Lara, 2, 495 minutes.
+Tom4, 2, 205 minutes.
+Tom3, 2, 139 minutes.
+Hugo9, 2, 60 minutes.
+Rosa6, 2, 46 minutes.
+Rafa2, 2, 45 minutes.
+Insufficient balance.
+Insufficient balance.
+User Rita11 successfully registered with balance 17.11 euros.
+Bike Scott0124 already exists.
+User Ivo is not riding.
+Bike returned. Cost: 4.00 euros.
+Saldanha1: 9/12 docks occupied.
+Brompton0038, 100%.
+Brompton0046, 100%.
+Brompton0102, 100%.
+Brompton0118, 100%.
+Brompton0174, 100%.
+Cube0026, 100%.
+Cube0042, 100%.
+Gira0225, 100%.
+Cube0074, 70%.
+Bike returned. Cost: 6.00 euros.
+CaisDoSodre1: 4/4 docks occupied.
+Brompton0222, 100%.
+Gira0057, 100%.
+Scott0116, 100%.
+Specialized0063, 100%.
+Bike returned. Cost: 4.00 euros.
+Campolide1: 1/12 docks occupied.
+Brompton0094, 73%.
+Insufficient balance.
+Bike Brompton0006 unlocked.
+Station Marques1 now has bike Giant0229 in one of its docking stations.
+Bike returned. Cost: 1.00 euros.
+Alvalade: 6/6 docks occupied.
+Giant0101, 100%.
+Giant0133, 100%.
+Orbea0059, 100%.
+Orbea0083, 100%.
+Specialized0015, 100%.
+Brompton0006, 90%.
+Bike Brompton0150 unlocked.
+Restelo: 5/5 docks occupied.
+Brompton0190, 100%.
+Giant0061, 100%.
+Gira0089, 100%.
+Gira0097, 100%.
+Gira0145, 100%.
+User Tiago7 already riding.
+Chiado: 9/9 docks occupied.
+Cube0018, 100%.
+Cube0130, 100%.
+Giant0109, 100%.
+Giant0157, 100%.
+Giant0189, 100%.
+Gira0161, 100%.
+Orbea0147, 100%.
+Trek0032, 100%.
+Trek0072, 100%.
+Belem1: 8/11 docks occupied.
+Giant0045, 100%.
+Gira0193, 100%.
+Orbea0115, 100%.
+Orbea0195, 100%.
+Orbea0211, 100%.
+Scott0004, 100%.
+Specialized0031, 100%.
+Trek0216, 100%.
+Bike Brompton0070 unlocked.
+Bike Scott0052 unlocked.
+Bike returned. Cost: 9.00 euros.
+Insufficient balance.
+Station Chiado is full.
+Station Campolide already exists.
+User Ghost94 not registered.
+Bike returned. Cost: 1.00 euros.
+User Eva5 is not riding.
+Bike Cube0138 unlocked.
+Leo2 has a balance of 8.70 euros.
+Station Chiado is full.
+Tom4, 3, 355 minutes.
+Rosa6, 3, 280 minutes.
+Bike Brompton0086 unlocked.
+Alvalade: 6/6 docks occupied.
+Brompton0006, 100%.
+Giant0101, 100%.
+Giant0133, 100%.
+Orbea0059, 100%.
+Orbea0083, 100%.
+Specialized0015, 100%.
+Station Telheiras now has bike Brompton0230 in one of its docking stations.
+Bike Giant0005 unlocked.
+User Ghost13 not registered.
+Bike Cube0090 unlocked.
+Station Nowhere8 not found.
+Bike Brompton0190 unlocked.
+Nuno9 has a balance of 30.49 euros.
+Invalid command.
+User Ghost11 not registered.
+Bike Giant0005 already exists.
+Bike Brompton0070 unlocked.
+Bike returned. Cost: 2.00 euros.
+Bike returned. Cost: 1.00 euros.
+Bike returned. Cost: 1.00 euros.
+Invalid amount -1.93 euros.
+Bike returned. Cost: 1.00 euros.
+Bike Brompton0190 unlocked.
+Insufficient balance.
+Bike Cube0178 unlocked.
+Insufficient balance.
+User Tom11 successfully registered with balance 0.00 euros.
+Station Alvalade does not have available docks.
+Bike Cube0018 unlocked.
+Insufficient balance.
+Bike returned. Cost: 1.00 euros.
+Alameda1: 6/6 docks occupied.
+Cube0010, 100%.
+Cube0066, 100%.
+Orbea0043, 100%.
+Scott0092, 100%.
+Specialized0071, 100%.
+Brompton0070, 95%.
+Station Chiado now has bike Trek0232 in one of its docking stations.
+Bike returned. Cost: 6.00 euros.
+Bike Cube0130 unlocked.
+Station Belem1 now has bike Gira0233 in one of its docking stations.
+Bike Brompton0166 unlocked.
+Bike Brompton0022 unlocked.
+Ines1 has a balance of 1.02 euros.
+Ze2 has a balance of 45.09 euros.
+Marques: 4/4 docks occupied.
+Brompton0126, 100%.
+Giant0077, 100%.
+Orbea0067, 100%.
+Scott0044, 100%.
+User Ghost98 not registered.
+User Ghost49 not registered.
+Saldanha: 7/7 docks occupied.
+Brompton0214, 100%.
+Cube0146, 100%.
+Giant0037, 100%.
+Gira0033, 100%.
+Orbea0139, 100%.
+Specialized0127, 100%.
+Trek0128, 100%.
+Station Nowhere1 not found.
+User Rosa6 already riding.
+Invalid amount -1.48 euros.
+Oriente: 7/7 docks occupied.
+Cube0114, 100%.
+Cube0122, 100%.
+Scott0084, 100%.
+Scott0124, 100%.
+Scott0220, 100%.
+Specialized0223, 100%.
+Trek0144, 100%.
+Station Nowhere4 not found.
+Bike Giant0045 unlocked.
+Bike Brompton0214 unlocked.
+User Gil9 already riding.
+Tom4, 4, 381 minutes.
+Station Nowhere2 not found.
+Invalid command.
+Invalid command.
+Bike returned. Cost: 3.00 euros.
+Bike Cube0138 unlocked.
+Bike returned. Cost: 2.00 euros.
+User Nuno2 already riding.
+User Ze8 already registered.
+Alfama: 11/11 docks occupied.
+Brompton0158, 100%.
+Brompton0206, 100%.
+Cube0002, 100%.
+Cube0098, 100%.
+Cube0210, 100%.
+Cube0218, 100%.
+Giant0213, 100%.
+Gira0217, 100%.
+Orbea0219, 100%.
+Specialized0215, 100%.
+Cube0178, 94%.
+Station Campolide now has bike Cube0234 in one of its docking stations.
+Bike returned. Cost: 4.00 euros.
+Insufficient balance.
+Bike returned. Cost: 7.00 euros.
+Campanha: 1/3 docks occupied.
+Specialized0047, 43%.
+Station Oriente is full.
+Alvalade: 6/6 docks occupied.
+Brompton0006, 100%.
+Giant0101, 100%.
+Giant0133, 100%.
+Orbea0059, 100%.
+Orbea0083, 100%.
+Specialized0015, 100%.
+Station Alameda1 is full.
+Bike Brompton0030 unlocked.
+Bike Brompton0126 unlocked.
+Station Broken684 cannot be created with -1 docking stations.
+Invalid command.
+Bike Brompton0070 unlocked.
+Bike Brompton0198 unlocked.
+Station Nowhere4 not found.
+Bike Gira0121 unlocked.
+User Rafa6 already riding.
+Bike Cube0170 unlocked.
+Bike Gira0193 unlocked.
+Insufficient balance.
+Tom4, 4, 381 minutes.
+Station Ajuda is full.
+Tom4, 4, 381 minutes.
+Bike returned. Cost: 3.00 euros.
+Belem: 7/8 docks occupied.
+Cube0202, 100%.
+Cube0226, 100%.
+Giant0197, 100%.
+Orbea0203, 100%.
+Scott0076, 100%.
+Trek0104, 100%.
+Trek0168, 100%.
+Alvalade: 6/6 docks occupied.
+Brompton0006, 100%.
+Giant0101, 100%.
+Giant0133, 100%.
+Orbea0059, 100%.
+Orbea0083, 100%.
+Specialized0015, 100%.
+No bike available.
+Bike returned. Cost: 3.00 euros.
+Joao has a balance of 24.35 euros.
+Bike Brompton0014 unlocked.
+Station Alameda1 now has bike Orbea0235 in one of its docking stations.
+Invalid amount 0.00 euros.
+Bike returned. Cost: 3.00 euros.
+Benfica: 6/7 docks occupied.
+Giant0053, 100%.
+Giant0093, 100%.
+Specialized0183, 100%.
+Specialized0191, 100%.
+Trek0008, 100%.
+Brompton0166, 78%.
+Insufficient balance.
+User Joao10 is not riding.
+User Ze2 is not riding.
+Bike Giant0149 unlocked.
+Bike returned. Cost: 4.00 euros.
+Saldanha1: 10/12 docks occupied.
+Brompton0038, 100%.
+Brompton0046, 100%.
+Brompton0102, 100%.
+Brompton0118, 100%.
+Brompton0174, 100%.
+Cube0026, 100%.
+Cube0042, 100%.
+Cube0074, 100%.
+Gira0225, 100%.
+Cube0018, 72%.
+Bike Brompton0038 unlocked.
+Rossio: 9/11 docks occupied.
+Giant0069, 100%.
+Gira0073, 100%.
+Scott0172, 100%.
+Scott0188, 100%.
+Trek0016, 100%.
+Trek0088, 100%.
+Trek0152, 100%.
+Trek0192, 100%.
+Trek0200, 100%.
+Campolide: 3/3 docks occupied.
+Cube0234, 100%.
+Gira0009, 100%.
+Trek0056, 100%.
+Station Belem1 now has bike Scott0236 in one of its docking stations.
+Nuno7 has a balance of 400.73 euros.
+Bike Specialized0047 unlocked.
+Bike returned. Cost: 3.00 euros.
+Belem1: 9/11 docks occupied.
+Gira0233, 100%.
+Orbea0115, 100%.
+Orbea0195, 100%.
+Orbea0211, 100%.
+Scott0004, 100%.
+Scott0236, 100%.
+Specialized0031, 100%.
+Trek0216, 100%.
+Giant0045, 79%.
+Insufficient balance.
+Bike returned. Cost: 9.00 euros.
+Bike Giant0013 unlocked.
+User Ghost49 not registered.
+No bike available.
+Bike Cube0010 unlocked.
+Insufficient balance.
+Bike returned. Cost: 5.00 euros.
+Station Parque now has bike Giant0237 in one of its docking stations.
+Insufficient balance.
+Bike returned. Cost: 2.00 euros.
+Belem1: 10/11 docks occupied.
+Giant0045, 100%.
+Gira0233, 100%.
+Orbea0115, 100%.
+Orbea0195, 100%.
+Orbea0211, 100%.
+Scott0004, 100%.
+Scott0236, 100%.
+Specialized0031, 100%.
+Trek0216, 100%.
+Brompton0198, 84%.
+Tom9 has a balance of 17.27 euros.
+Station Chiado now has bike Brompton0238 in one of its docking stations.
+Insufficient balance.
+Bike Brompton0150 unlocked.
+Bike returned. Cost: 3.00 euros.
+Saldanha1: 9/12 docks occupied.
+Brompton0046, 100%.
+Brompton0102, 100%.
+Brompton0118, 100%.
+Brompton0174, 100%.
+Cube0018, 100%.
+Cube0026, 100%.
+Cube0042, 100%.
+Cube0074, 100%.
+Gira0225, 100%.
+Bike returned. Cost: 2.00 euros.
+Saldanha1: 10/12 docks occupied.
+Brompton0046, 100%.
+Brompton0102, 100%.
+Brompton0118, 100%.
+Brompton0174, 100%.
+Cube0018, 100%.
+Cube0026, 100%.
+Cube0042, 100%.
+Cube0074, 100%.
+Gira0225, 100%.
+Gira0121, 83%.
+Bike Giant0237 unlocked.
+Bike Brompton0222 unlocked.
+Alfama: 11/11 docks occupied.
+Brompton0158, 100%.
+Brompton0206, 100%.
+Cube0002, 100%.
+Cube0098, 100%.
+Cube0178, 100%.
+Cube0210, 100%.
+Cube0218, 100%.
+Giant0213, 100%.
+Gira0217, 100%.
+Orbea0219, 100%.
+Specialized0215, 100%.
+Alameda: 9/9 docks occupied.
+Brompton0054, 100%.
+Cube0106, 100%.
+Gira0025, 100%.
+Gira0041, 100%.
+Orbea0155, 100%.
+Scott0020, 100%.
+Specialized0079, 100%.
+Specialized0111, 100%.
+Trek0040, 100%.
+Bike Brompton0230 unlocked.
+Station Nowhere6 not found.
+Invalid amount -0.84 euros.
+Insufficient balance.
+Bike Brompton0086 unlocked.
+User Joao11 successfully registered with balance 35.68 euros.
+Bike returned. Cost: 3.00 euros.
+Bike returned. Cost: 4.00 euros.
+Belem1: 11/11 docks occupied.
+Brompton0198, 100%.
+Giant0045, 100%.
+Gira0233, 100%.
+Orbea0115, 100%.
+Orbea0195, 100%.
+Orbea0211, 100%.
+Scott0004, 100%.
+Scott0236, 100%.
+Specialized0031, 100%.
+Trek0216, 100%.
+Brompton0214, 66%.
+Bike Cube0186 unlocked.
+Gil7 has a balance of 938.07 euros.
+Station Nowhere1 not found.
+Sara4 has a balance of 18.57 euros.
+Insufficient balance.
+Invalid amount -1.00 euros.
+Rossio: 9/11 docks occupied.
+Giant0069, 100%.
+Gira0073, 100%.
+Scott0172, 100%.
+Scott0188, 100%.
+Trek0016, 100%.
+Trek0088, 100%.
+Trek0152, 100%.
+Trek0192, 100%.
+Trek0200, 100%.
+Station Nowhere7 not found.
+Bike Gira0001 unlocked.
+Bike Brompton0022 unlocked.
+User Ghost35 not registered.
+Saldanha: 7/7 docks occupied.
+Brompton0070, 100%.
+Cube0146, 100%.
+Giant0037, 100%.
+Gira0033, 100%.
+Orbea0139, 100%.
+Specialized0127, 100%.
+Trek0128, 100%.
+Bike returned. Cost: 3.00 euros.
+Station Nowhere2 not found.
+Lara, 4, 733 minutes.
+Tom4, 4, 381 minutes.
+Rosa6, 4, 377 minutes.
+Bike Brompton0062 unlocked.
+Nuno3 has a balance of 25.69 euros.
+User Ivo10 already riding.
+Bike Cube0034 unlocked.
+Bike Cube0130 unlocked.
+Station Estrela now has bike Specialized0239 in one of its docking stations.
+Insufficient balance.
+User Rosa11 successfully registered with balance 17.77 euros.
+Bike returned. Cost: 4.00 euros.
+Insufficient balance.
+Invalid amount 0.00 euros.
+Invalid amount -1.71 euros.
+User Rafa11 successfully registered with balance 21.44 euros.
+Bike returned. Cost: 2.00 euros.
+Estrela: 6/8 docks occupied.
+Gira0113, 100%.
+Gira0169, 100%.
+Orbea0171, 100%.
+Orbea0179, 100%.
+Specialized0239, 100%.
+Giant0237, 83%.
+Insufficient balance.
+User Ghost43 not registered.
+User Tom2 is not riding.
+Insufficient balance.
+Invalid amount -2.25 euros.
+Invalid amount 0.00 euros.
+Bike returned. Cost: 3.00 euros.
+Olivais: 5/5 docks occupied.
+Cube0162, 100%.
+Giant0181, 100%.
+Specialized0143, 100%.
+Trek0160, 100%.
+Brompton0150, 78%.
+Telheiras: 8/11 docks occupied.
+Cube0194, 100%.
+Giant0125, 100%.
+Gira0129, 100%.
+Orbea0123, 100%.
+Orbea0187, 100%.
+Scott0148, 100%.
+Specialized0007, 100%.
+Specialized0023, 100%.
+User Ghost98 not registered.
+Bike Brompton0038 unlocked.
+Station Restelo now has bike Trek0240 in one of its docking stations.
+Station Nowhere4 not found.
+Bike Brompton0054 unlocked.
+Station Alvalade1 is available with 12 docking stations.
+Bike returned. Cost: 13.00 euros.
+Bike Brompton0198 unlocked.
+Invalid amount -1.06 euros.
+Bike returned. Cost: 13.00 euros.
+Bike returned. Cost: 6.00 euros.
+Bike Brompton0006 unlocked.
+Bike Cube0106 unlocked.
+Bike Brompton0166 unlocked.
+Station Alvalade1 now has bike Gira0241 in one of its docking stations.
+Insufficient balance.
+Insufficient balance.
+Station Nowhere9 not found.
+Bike Cube0050 unlocked.
+Bike returned. Cost: 6.00 euros.
+Benfica1: 4/4 docks occupied.
+Scott0052, 100%.
+Specialized0119, 100%.
+Trek0096, 100%.
+Cube0170, 53%.
+Station Campolide1 now has bike Cube0242 in one of its docking stations.
+Bike returned. Cost: 5.00 euros.
+Bike Orbea0091 unlocked.
+Belem1: 10/11 docks occupied.
+Brompton0214, 100%.
+Giant0045, 100%.
+Gira0233, 100%.
+Orbea0115, 100%.
+Orbea0195, 100%.
+Orbea0211, 100%.
+Scott0004, 100%.
+Scott0236, 100%.
+Specialized0031, 100%.
+Trek0216, 100%.
+Invalid amount -0.24 euros.
+Station Telheiras now has bike Orbea0243 in one of its docking stations.
+User Sara11 successfully registered with balance 27.51 euros.
+User Sara7 already riding.
+Bike returned. Cost: 13.00 euros.
+Bike Brompton0070 unlocked.
+Insufficient balance.
+Bike Orbea0107 unlocked.
+Bike Brompton0014 unlocked.
+User Ghost54 not registered.
+Bike returned. Cost: 3.00 euros.
+Bike Brompton0214 unlocked.
+Station Lumiar1 is available with 10 docking stations.
+Bike Giant0061 unlocked.
+Marques1: 4/12 docks occupied.
+Brompton0078, 100%.
+Cube0154, 100%.
+Giant0229, 100%.
+Scott0228, 100%.
+Bike returned. Cost: 6.00 euros.
+Station Benfica now has bike Scott0244 in one of its docking stations.
+Invalid command.
+Station Rossio now has bike Giant0245 in one of its docking stations.
+Bike Giant0053 unlocked.
+Bike Brompton0126 unlocked.
+Bike Brompton0238 unlocked.
+Station Nowhere8 not found.
+Invalid command.
+Insufficient balance.
+Bike returned. Cost: 5.00 euros.
+Ze8 has a balance of 27.82 euros.
+Bike returned. Cost: 3.00 euros.
+Bike returned. Cost: 6.00 euros.
+Lumiar1: 1/10 docks occupied.
+Giant0013, 47%.
+Station Nowhere9 not found.
+Insufficient balance.
+Station Nowhere7 not found.
+User Max11 successfully registered with balance 42.12 euros.
+Station Chiado1 is available with 7 docking stations.
+Telheiras: 9/11 docks occupied.
+Cube0194, 100%.
+Giant0125, 100%.
+Gira0129, 100%.
+Orbea0123, 100%.
+Orbea0187, 100%.
+Orbea0243, 100%.
+Scott0148, 100%.
+Specialized0007, 100%.
+Specialized0023, 100%.
+Bike Cube0058 unlocked.
+Sara9 has a balance of 953.28 euros.
+Bike returned. Cost: 5.00 euros.
+Invalid command.
+Bike Brompton0190 already exists.
+User Ghost8 not registered.
+CaisDoSodre1: 4/4 docks occupied.
+Gira0057, 100%.
+Gira0193, 100%.
+Scott0116, 100%.
+Specialized0063, 100%.
+Leo7 has a balance of 6.73 euros.
+Bike returned. Cost: 3.00 euros.
+Bike Giant0109 unlocked.
+Insufficient balance.
+Bike returned. Cost: 6.00 euros.
+Invalid amount 0.00 euros.
+Station Nowhere2 not found.
+Bike Gira0025 unlocked.
+Bike returned. Cost: 9.00 euros.
+Invalid command.
+Bike Brompton0078 unlocked.
+User Ines11 successfully registered with balance 3.88 euros.
+Bike returned. Cost: 3.00 euros.
+Marques1: 4/12 docks occupied.
+Cube0154, 100%.
+Giant0229, 100%.
+Scott0228, 100%.
+Brompton0070, 76%.
+Bike Giant0005 unlocked.
+Bike returned. Cost: 4.00 euros.
+Bike Brompton0150 unlocked.
+User Ghost74 not registered.
+Bike returned. Cost: 5.00 euros.
+Ajuda: 9/9 docks occupied.
+Gira0137, 100%.
+Orbea0003, 100%.
+Orbea0163, 100%.
+Scott0180, 100%.
+Specialized0167, 100%.
+Trek0120, 100%.
+Trek0176, 100%.
+Trek0224, 100%.
+Brompton0054, 63%.
+Station Nowhere9 not found.
+Invalid command.
+User Tiago11 successfully registered with balance 42.41 euros.
+Ze10 has a balance of 63.88 euros.
+Insufficient balance.
+Bike returned. Cost: 18.00 euros.
+Benfica: 6/7 docks occupied.
+Giant0093, 100%.
+Scott0244, 100%.
+Specialized0183, 100%.
+Specialized0191, 100%.
+Trek0008, 100%.
+Giant0205, 0%.
+Bike Giant0013 unlocked.
+Bike Brompton0030 unlocked.
+Station Campolide1 already exists.
+Insufficient balance.
+Bike Specialized0047 unlocked.
+Belem1: 9/11 docks occupied.
+Giant0045, 100%.
+Gira0233, 100%.
+Orbea0115, 100%.
+Orbea0195, 100%.
+Orbea0211, 100%.
+Scott0004, 100%.
+Scott0236, 100%.
+Specialized0031, 100%.
+Trek0216, 100%.
+Invalid command.
+User Joao5 is not riding.
+Bike returned. Cost: 3.00 euros.
+Insufficient balance.
+Station Chiado1 has no bikes.
+Bike returned. Cost: 4.00 euros.
+Alvalade1: 2/12 docks occupied.
+Gira0241, 100%.
+Brompton0014, 67%.
+User Marta11 successfully registered with balance 36.46 euros.
+Bike Brompton0022 unlocked.
+Bike returned. Cost: 3.00 euros.
+Bike returned. Cost: 3.00 euros.
+Graca: 6/7 docks occupied.
+Cube0050, 100%.
+Gira0017, 100%.
+Orbea0011, 100%.
+Specialized0207, 100%.
+Trek0000, 100%.
+Brompton0126, 74%.
+Insufficient balance.
+User Ines4 already riding.
+Invalid amount -1.59 euros.
+Station Graca1 is available with 12 docking stations.
+Insufficient balance.
+Bike Cube0066 unlocked.
+Tom4, 5, 494 minutes.
+Bike Gira0041 unlocked.
+Station Lumiar1 has no bikes.
+Areeiro: 11/11 docks occupied.
+Giant0221, 100%.
+Gira0081, 100%.
+Gira0105, 100%.
+Gira0209, 100%.
+Scott0036, 100%.
+Scott0100, 100%.
+Scott0196, 100%.
+Scott0204, 100%.
+Scott0212, 100%.
+Specialized0199, 100%.
+Trek0208, 100%.
+Insufficient balance.
+Station Nowhere1 not found.
+User Pedro11 successfully registered with balance 14.56 euros.
+User Rui3 already riding.
+Insufficient balance.
+Station Nowhere7 not found.
+Bike returned. Cost: 4.00 euros.
+Bike returned. Cost: 2.00 euros.
+Campolide1: 4/12 docks occupied.
+Brompton0094, 100%.
+Cube0090, 100%.
+Cube0242, 100%.
+Brompton0150, 86%.
+Bike returned. Cost: 5.00 euros.
+Parque: 5/6 docks occupied.
+Giant0021, 100%.
+Giant0149, 100%.
+Specialized0055, 100%.
+Specialized0135, 100%.
+Giant0061, 62%.
+Bike Brompton0070 unlocked.
+Bike returned. Cost: 7.00 euros.
+Campanha: 2/3 docks occupied.
+Giant0141, 100%.
+Cube0130, 39%.
+User Sara5 already registered.
+Insufficient balance.
+Bike Cube0154 unlocked.
+Bike Cube0082 unlocked.
+Bike returned. Cost: 2.00 euros.
+Bike Brompton0222 unlocked.
+Bike Giant0237 unlocked.
+Bike returned. Cost: 7.00 euros.
+Bike returned. Cost: 1.00 euros.
+Marques: 4/4 docks occupied.
+Giant0077, 100%.
+Orbea0067, 100%.
+Scott0044, 100%.
+Gira0041, 92%.
+Bike returned. Cost: 3.00 euros.
+Belem1: 10/11 docks occupied.
+Giant0045, 100%.
+Gira0233, 100%.
+Orbea0115, 100%.
+Orbea0195, 100%.
+Orbea0211, 100%.
+Scott0004, 100%.
+Scott0236, 100%.
+Specialized0031, 100%.
+Trek0216, 100%.
+Giant0109, 75%.
+Bike Brompton0126 unlocked.
+Bike Gira0057 unlocked.
+Bike returned. Cost: 2.00 euros.
+Graca1: 1/12 docks occupied.
+Cube0066, 90%.
+Bike returned. Cost: 2.00 euros.
+Alameda: 6/9 docks occupied.
+Orbea0155, 100%.
+Scott0020, 100%.
+Specialized0079, 100%.
+Specialized0111, 100%.
+Trek0040, 100%.
+Giant0013, 83%.
+Bike returned. Cost: 8.00 euros.
+Benfica: 7/7 docks occupied.
+Giant0093, 100%.
+Scott0244, 100%.
+Specialized0183, 100%.
+Specialized0191, 100%.
+Trek0008, 100%.
+Giant0205, 87%.
+Gira0001, 29%.
+Insufficient balance.
+Bike Giant0045 unlocked.
+Bike Cube0170 unlocked.
+Bike Giant0021 unlocked.
+User Sofia11 successfully registered with balance 42.89 euros.
+Bike returned. Cost: 3.00 euros.
+Estrela: 7/8 docks occupied.
+Gira0113, 100%.
+Gira0169, 100%.
+Orbea0091, 100%.
+Orbea0171, 100%.
+Orbea0179, 100%.
+Specialized0239, 100%.
+Giant0005, 76%.
+Bike Gira0113 unlocked.
+Bike returned. Cost: 2.00 euros.
+Campanha: 3/3 docks occupied.
+Giant0141, 100%.
+Brompton0022, 84%.
+Cube0130, 81%.
+Bike returned. Cost: 1.00 euros.
+Estrela: 7/8 docks occupied.
+Gira0169, 100%.
+Orbea0091, 100%.
+Orbea0171, 100%.
+Orbea0179, 100%.
+Specialized0239, 100%.
+Brompton0126, 95%.
+Giant0005, 82%.
+Tom4, 5, 494 minutes.
+Bike returned. Cost: 10.00 euros.
+User Nuno11 successfully registered with balance 0.00 euros.
+User Ivo already riding.
+Bike Giant0157 unlocked.
+User Rosa2 already registered.
+Alvalade: 5/6 docks occupied.
+Giant0101, 100%.
+Giant0133, 100%.
+Orbea0059, 100%.
+Orbea0083, 100%.
+Specialized0015, 100%.
+User Carla11 successfully registered with balance 23.68 euros.
+Insufficient balance.
+Bike Cube0066 unlocked.
+Bike returned. Cost: 1.00 euros.
+Restelo: 5/5 docks occupied.
+Gira0089, 100%.
+Gira0097, 100%.
+Gira0145, 100%.
+Trek0240, 100%.
+Cube0170, 93%.
+Bike Brompton0158 unlocked.
+Station Lumiar1 has no bikes.
+Bike returned. Cost: 2.00 euros.
+Bike Brompton0126 unlocked.
+Bike Giant0109 unlocked.
+Bike returned. Cost: 11.00 euros.
+Olivais: 5/5 docks occupied.
+Cube0162, 100%.
+Giant0181, 100%.
+Specialized0143, 100%.
+Trek0160, 100%.
+Cube0010, 4%.
+Ana4 has a balance of 56.28 euros.
+Bike Brompton0046 unlocked.
+Rosa6 has a balance of 18.80 euros.
+Bike returned. Cost: 8.00 euros.
+Insufficient balance.
+Bike Brompton0238 unlocked.
+Insufficient balance.
+Bike Cube0114 unlocked.
+Station Areeiro is full.
+Marta9 has a balance of 45.25 euros.
+Ines3 has a balance of 737.72 euros.
+Bike Brompton0206 unlocked.
+Bike Gira0193 unlocked.
+Bike returned. Cost: 3.00 euros.
+Rui8 has a balance of 1.02 euros.
+Station Nowhere3 not found.
+Bike Scott0052 unlocked.
+Bike returned. Cost: 5.00 euros.
+Bike returned. Cost: 16.00 euros.
+Bike Cube0122 unlocked.
+Bike Brompton0038 unlocked.
+Bike returned. Cost: 11.00 euros.
+No bike available.
+Bike Giant0077 unlocked.
+Bike Scott0116 unlocked.
+Bike Brompton0094 unlocked.
+Bike Brompton0054 unlocked.
+Rosa11 has a balance of 35.08 euros.
+Insufficient balance.
+Bike returned. Cost: 2.00 euros.
+Lumiar1: 2/10 docks occupied.
+Cube0066, 87%.
+Brompton0078, 79%.
+Bike Cube0066 unlocked.
+Rosa3 has a balance of 170.67 euros.
+Estrela: 7/8 docks occupied.
+Cube0154, 100%.
+Giant0005, 100%.
+Gira0169, 100%.
+Orbea0091, 100%.
+Orbea0171, 100%.
+Orbea0179, 100%.
+Specialized0239, 100%.
+Bike Giant0189 unlocked.
+Bike Brompton0078 unlocked.
+User Ghost96 not registered.
+Rita7 has a balance of 24.17 euros.
+Marques: 3/4 docks occupied.
+Gira0041, 100%.
+Orbea0067, 100%.
+Scott0044, 100%.
+Insufficient balance.
+Station Nowhere3 not found.
+User Tiago5 is not riding.
+Insufficient balance.
+Bike returned. Cost: 4.00 euros.
+Areeiro1: 2/5 docks occupied.
+Brompton0222, 70%.
+Brompton0230, 49%.
+Alvalade: 5/6 docks occupied.
+Giant0101, 100%.
+Giant0133, 100%.
+Orbea0059, 100%.
+Orbea0083, 100%.
+Specialized0015, 100%.
+Bike Giant0013 unlocked.
+Invalid amount -2.87 euros.
+Graca: 5/7 docks occupied.
+Cube0050, 100%.
+Gira0017, 100%.
+Orbea0011, 100%.
+Specialized0207, 100%.
+Trek0000, 100%.
+User Marta10 already riding.
+Bike Giant0165 unlocked.
+Bike Brompton0022 unlocked.
+Insufficient balance.
+Station Nowhere3 not found.
+User Hugo11 successfully registered with balance 41.74 euros.
+Station Alfama1 is available with 11 docking stations.
+Station Nowhere4 not found.
+Bike Giant0061 unlocked.
+Bike Brompton0198 unlocked.
+Bike Brompton0110 unlocked.
+Invalid amount -0.69 euros.
+User Rosa3 already riding.
+Sara2 has a balance of 23.56 euros.
+Oriente: 6/7 docks occupied.
+Scott0084, 100%.
+Scott0124, 100%.
+Scott0220, 100%.
+Specialized0223, 100%.
+Trek0144, 100%.
+Brompton0190, 82%.
+Station Campanha now has bike Brompton0246 in one of its docking stations.
+Bike returned. Cost: 3.00 euros.
+Bike returned. Cost: 3.00 euros.
+Bike returned. Cost: 12.00 euros.
+Bike returned. Cost: 4.00 euros.
+Bike Brompton0102 unlocked.
+Insufficient balance.
+User Lara11 successfully registered with balance 13.20 euros.
+Bike Giant0117 unlocked.
+Bike Giant0021 unlocked.
+Bike Cube0106 unlocked.
+Insufficient balance.
+Bike Cube0050 unlocked.
+Bike returned. Cost: 3.00 euros.
+Graca: 5/7 docks occupied.
+Gira0017, 100%.
+Orbea0011, 100%.
+Specialized0207, 100%.
+Trek0000, 100%.
+Cube0114, 74%.
+Bike Gira0017 unlocked.
+Bike returned. Cost: 3.00 euros.
+Station Nowhere8 not found.
+No bike available.
+Restelo: 5/5 docks occupied.
+Cube0170, 100%.
+Gira0089, 100%.
+Gira0097, 100%.
+Gira0145, 100%.
+Trek0240, 100%.
+Bike returned. Cost: 3.00 euros.
+CaisDoSodre1: 4/4 docks occupied.
+Brompton0086, 100%.
+Giant0237, 100%.
+Specialized0063, 100%.
+Scott0052, 73%.
+Insufficient balance.
+Bike returned. Cost: 5.00 euros.
+Bike returned. Cost: 3.00 euros.
+Bike returned. Cost: 3.00 euros.
+Bike Gira0233 unlocked.
+Station Chiado1 now has bike Specialized0247 in one of its docking stations.
+Station Nowhere7 not found.
+Bike Orbea0155 unlocked.
+Tom4, 6, 646 minutes.
+Tom4, 6, 646 minutes.
+Insufficient balance.
+Bike returned. Cost: 4.00 euros.
+Alvalade: 6/6 docks occupied.
+Giant0101, 100%.
+Giant0133, 100%.
+Orbea0059, 100%.
+Orbea0083, 100%.
+Specialized0015, 100%.
+Giant0077, 71%.
+Bike Giant0101 unlocked.
+Station Nowhere3 not found.
+Station Nowhere1 not found.
+Bike Brompton0246 unlocked.
+User Ghost66 not registered.
+Bike Cube0114 unlocked.
+Insufficient balance.
+Bike returned. Cost: 5.00 euros.
+Bike returned. Cost: 5.00 euros.
+Parque: 5/6 docks occupied.
+Brompton0126, 100%.
+Giant0149, 100%.
+Specialized0055, 100%.
+Specialized0135, 100%.
+Giant0157, 56%.
+Tom11 has a balance of 5.57 euros.
+Bike Brompton0150 unlocked.
+Tom4, 6, 646 minutes.
+Bike returned. Cost: 4.00 euros.
+Bike Brompton0118 unlocked.
+Insufficient balance.
+Bike returned. Cost: 6.00 euros.
+Bike Giant0085 unlocked.
+Bike returned. Cost: 18.00 euros.
+Bike returned. Cost: 3.00 euros.
+Alameda1: 6/6 docks occupied.
+Cube0186, 100%.
+Orbea0043, 100%.
+Orbea0235, 100%.
+Scott0092, 100%.
+Specialized0071, 100%.
+Brompton0022, 76%.
+Bike Gira0177 unlocked.
+Bike returned. Cost: 4.00 euros.
+Bike Giant0173 unlocked.
+User Sara4 already riding.
+Invalid amount -0.72 euros.
+Bike Brompton0190 unlocked.
+Rossio1: 11/11 docks occupied.
+Brompton0182, 100%.
+Giant0029, 100%.
+Gira0185, 100%.
+Gira0201, 100%.
+Orbea0075, 100%.
+Orbea0131, 100%.
+Orbea0227, 100%.
+Scott0140, 100%.
+Scott0164, 100%.
+Specialized0175, 100%.
+Trek0184, 100%.
+Bike returned. Cost: 5.00 euros.
+Parque: 6/6 docks occupied.
+Brompton0126, 100%.
+Giant0149, 100%.
+Specialized0055, 100%.
+Specialized0135, 100%.
+Giant0157, 92%.
+Brompton0054, 63%.
+Bike returned. Cost: 9.00 euros.
+Bike Giant0077 unlocked.
+Bike returned. Cost: 3.00 euros.
+Bike Brompton0158 unlocked.
+Bike Orbea0011 unlocked.
+Benfica: 7/7 docks occupied.
+Giant0093, 100%.
+Giant0205, 100%.
+Gira0001, 100%.
+Scott0244, 100%.
+Specialized0183, 100%.
+Specialized0191, 100%.
+Trek0008, 100%.
+Tom4, 6, 646 minutes.
+Station Alvalade now has bike Trek0248 in one of its docking stations.
+Station Saldanha is full.
+Bike returned. Cost: 5.00 euros.
+Bike Cube0066 unlocked.
+Invalid amount -0.07 euros.
+Bike Brompton0222 unlocked.
+Bike returned. Cost: 6.00 euros.
+Alfama1: 1/11 docks occupied.
+Brompton0046, 51%.
+User Nuno3 already riding.
+Tom4, 6, 646 minutes.
+Bike Cube0130 unlocked.
+Station Nowhere5 not found.
+User Sofia5 is not riding.
+Sara8 has a balance of 61.13 euros.
+Bike returned. Cost: 8.00 euros.
+Bike Gira0041 unlocked.
+Tom4, 6, 646 minutes.
+Application exited.

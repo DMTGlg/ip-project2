@@ -1,0 +1,39 @@
+install Rossio 3
+install Alameda 2
+install Oriente 1
+add E2 Rossio
+add E1 Rossio
+add E3 Rossio
+add A1 Alameda
+register Ana 100
+register Rui 99
+register Eva 5000
+register Ze -50
+register Bia 101
+register Gil 1000
+pickup Ana Rossio 10
+pickup Ana Rossio 11
+pickup Ana Alameda 11
+pickup Ana Rossio 11
+pickup Rui Rossio 12
+pickup Ze Rossio 12
+pickup Leo Rossio 12
+pickup Leo Benfica 12
+pickup Eva Benfica 12
+pickup Ana Benfica 12
+pickup Rui Benfica 12
+pickup Eva Oriente 13
+pickup Ana Oriente 13
+pickup Rui Oriente 13
+pickup Eva Rossio 14
+pickup Bia Rossio 14
+pickup Gil Rossio 14
+station Rossio 15
+add E1 Oriente
+add E4 Rossio
+station Rossio 15
+pay Rui 1
+pickup Rui Rossio 20
+pickup Gil Alameda 20
+station Alameda 20
+exit
