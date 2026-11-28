@@ -21,8 +21,14 @@ public class Main {
         System.out.printf(EXIT_MSG);
     }
 
-    private static void procInstCmd() {
-
+    /**
+     * Processes install command
+     * @param in
+     */
+    private static void procInstCmd(Scanner in) {
+        String newStationName = in.next();
+        int newStationCapacity = in.nextInt();
+        StationController.createStation(newStationName, newStationCapacity);
     }
 
     private static void procAddCmd() {
@@ -72,7 +78,7 @@ public class Main {
             cmd = in.next();
             switch(cmd) {
                 case EXIT_CMD -> procExitCmd();
-                case INSTALL_CMD -> procInstCmd();
+                case INSTALL_CMD -> procInstCmd(in);
                 case ADD_CMD -> procAddCmd();
                 case REGISTER_CMD -> procRegCmd();
                 case PICKUP_CMD -> procPickCmd();
@@ -88,6 +94,7 @@ public class Main {
 
     public static void main(String[] args) {
         Scanner in = new Scanner(System.in);
+        StationController.initStations();
         procCommands(in);
         in.close();
     }
