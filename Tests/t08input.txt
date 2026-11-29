@@ -1,0 +1,54 @@
+install Rossio 10
+install Alameda 10
+install Oriente 1
+add B01 Rossio
+add B02 Rossio
+add B03 Rossio
+add B04 Rossio
+add B05 Rossio
+add B06 Rossio
+add B07 Rossio
+add B08 Rossio
+add F1 Oriente
+register Ana 1000
+register Rui 1000
+register Eva 1000
+register Ze 1000
+register Bia 1000
+register Gil 1000
+register Leo 1000
+register Ivo 1000
+pickup Ana Rossio 0
+pickup Rui Rossio 0
+pickup Eva Rossio 0
+pickup Ze Rossio 0
+pickup Bia Rossio 0
+pickup Gil Rossio 0
+pickup Leo Rossio 0
+return Ana Alameda 1
+return Rui Rossio 44
+return Eva Alameda 45
+return Ze Alameda 46
+return Bia Alameda 90
+return Gil Alameda 91
+return Leo Oriente 100
+return Leo Alameda 135
+return Ana Alameda 140
+return Max Alameda 140
+return Max Benfica 140
+return Ana Benfica 140
+return Ana Oriente 140
+pickup Ivo Rossio 150
+return Ivo Benfica 160
+return Ivo Oriente 160
+return Ivo Rossio 196
+station Oriente 196
+pay Ana 1
+pay Rui 1
+pay Eva 1
+pay Ze 1
+pay Bia 1
+pay Gil 1
+pay Leo 1
+pay Ivo 1
+exit

@@ -1,0 +1,21 @@
+User Ana successfully registered with balance 10.00 euros.
+User Rui successfully registered with balance 0.50 euros.
+User Eva successfully registered with balance 1000.00 euros.
+User Ze successfully registered with balance 0.00 euros.
+User Leo successfully registered with balance 0.00 euros.
+User Ivo successfully registered with balance 0.00 euros.
+User Bia successfully registered with balance 0.01 euros.
+User Gil successfully registered with balance 0.05 euros.
+User Rita successfully registered with balance 0.09 euros.
+User Tom successfully registered with balance 0.10 euros.
+User Joao successfully registered with balance 0.99 euros.
+User Rosa successfully registered with balance 1.00 euros.
+User Rafa successfully registered with balance 1.01 euros.
+User Paulo successfully registered with balance 1.05 euros.
+User Sara successfully registered with balance 25.47 euros.
+User Ana already registered.
+User Ana already registered.
+User Ze already registered.
+User Ivo already registered.
+User Max successfully registered with balance 20000000.00 euros.
+Application exited.

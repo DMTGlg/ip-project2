@@ -1,0 +1,2402 @@
+install Rossio 5
+install Alameda 20
+install Oriente 7
+install Belem 20
+install Benfica 10
+install CaisDoSodre 16
+install Areeiro 15
+install Saldanha 20
+install Marques 13
+install Campolide 8
+install Alvalade 12
+install Lumiar 7
+install Chiado 12
+install Graca 17
+install Alfama 14
+install Estrela 12
+install Ajuda 7
+install Arroios 14
+install Avenidas 13
+install Campanha 4
+install Olivais 10
+install Parque 6
+install Restelo 10
+install Telheiras 7
+install Rossio1 18
+install Alameda1 16
+install Oriente1 6
+install Belem1 7
+install Benfica1 17
+install CaisDoSodre1 4
+install Areeiro1 7
+install Saldanha1 17
+install Marques1 16
+install Campolide1 18
+install Alvalade1 13
+install Lumiar1 20
+install Chiado1 9
+install Graca1 17
+install Alfama1 11
+install Estrela1 7
+install Ajuda1 10
+install Arroios1 16
+install Avenidas1 10
+install Campanha1 8
+install Olivais1 8
+install Parque1 19
+install Restelo1 7
+install Telheiras1 18
+install Rossio2 4
+install Alameda2 18
+install Oriente2 19
+install Belem2 7
+install Benfica2 20
+install CaisDoSodre2 19
+install Areeiro2 20
+install Saldanha2 19
+install Marques2 15
+install Campolide2 17
+install Alvalade2 9
+install Lumiar2 4
+install Chiado2 11
+install Graca2 6
+install Alfama2 4
+install Estrela2 18
+install Ajuda2 16
+install Arroios2 18
+install Avenidas2 7
+install Campanha2 12
+install Olivais2 8
+install Parque2 19
+install Restelo2 13
+install Telheiras2 18
+install Rossio3 16
+install Alameda3 13
+install Oriente3 9
+install Belem3 18
+install Benfica3 18
+install CaisDoSodre3 13
+install Areeiro3 13
+install Saldanha3 5
+install Marques3 6
+install Campolide3 10
+install Alvalade3 13
+install Lumiar3 17
+install Chiado3 7
+install Graca3 18
+install Alfama3 6
+install Estrela3 18
+install Ajuda3 20
+install Arroios3 18
+install Avenidas3 4
+install Campanha3 9
+install Olivais3 17
+install Parque3 12
+install Restelo3 6
+install Telheiras3 6
+install Rossio4 8
+install Alameda4 9
+install Oriente4 17
+install Belem4 13
+add Trek0000 Lumiar2
+add Gira0001 Alfama
+add Cube0002 Alameda1
+add Orbea0003 Saldanha3
+add Scott0004 Chiado2
+add Giant0005 Estrela3
+add Brompton0006 Marques
+add Specialized0007 Areeiro2
+add Trek0008 Lumiar3
+add Gira0009 Campolide3
+add Cube0010 Campanha
+add Orbea0011 Alameda
+add Scott0012 Alameda2
+add Giant0013 Saldanha3
+add Brompton0014 Lumiar3
+add Specialized0015 Graca1
+add Trek0016 Campolide3
+add Gira0017 CaisDoSodre
+add Cube0018 Rossio3
+add Orbea0019 Parque2
+add Scott0020 Belem3
+add Giant0021 Parque1
+add Brompton0022 Marques1
+add Specialized0023 Oriente1
+add Trek0024 Campolide1
+add Gira0025 Arroios2
+add Cube0026 Ajuda1
+add Orbea0027 Saldanha
+add Scott0028 Belem
+add Giant0029 Belem4
+add Brompton0030 Lumiar1
+add Specialized0031 Lumiar3
+add Trek0032 Oriente1
+add Gira0033 Marques
+add Cube0034 Alameda1
+add Orbea0035 Graca1
+add Scott0036 Campanha2
+add Giant0037 Lumiar2
+add Brompton0038 Rossio4
+add Specialized0039 Ajuda2
+add Trek0040 Arroios
+add Gira0041 Arroios1
+add Cube0042 Arroios2
+add Orbea0043 Campolide1
+add Scott0044 Telheiras2
+add Giant0045 Campanha3
+add Brompton0046 Olivais3
+add Specialized0047 Restelo3
+add Trek0048 Estrela1
+add Gira0049 Alvalade3
+add Cube0050 Telheiras3
+add Orbea0051 Estrela3
+add Scott0052 Campanha2
+add Giant0053 Chiado1
+add Brompton0054 Alvalade3
+add Specialized0055 Ajuda2
+add Trek0056 Rossio3
+add Gira0057 Areeiro2
+add Cube0058 Graca2
+add Orbea0059 Saldanha
+add Scott0060 Benfica1
+add Giant0061 Campanha
+add Brompton0062 CaisDoSodre
+add Specialized0063 Alvalade2
+add Trek0064 Alfama
+add Gira0065 Arroios2
+add Cube0066 Belem3
+add Orbea0067 Chiado
+add Scott0068 Campolide1
+add Giant0069 Campanha3
+add Brompton0070 Lumiar2
+add Specialized0071 Arroios3
+add Trek0072 Rossio2
+add Gira0073 Estrela3
+add Cube0074 Arroios1
+add Orbea0075 Avenidas1
+add Scott0076 Telheiras1
+add Giant0077 Telheiras
+add Brompton0078 Marques2
+add Specialized0079 Avenidas1
+add Trek0080 Olivais3
+add Gira0081 Chiado
+add Cube0082 Campolide3
+add Orbea0083 Graca3
+add Scott0084 Chiado3
+add Giant0085 Campanha2
+add Brompton0086 Campolide2
+add Specialized0087 Benfica2
+add Trek0088 Saldanha3
+add Gira0089 CaisDoSodre
+add Cube0090 Restelo1
+add Orbea0091 Lumiar
+add Scott0092 Ajuda1
+add Giant0093 Saldanha2
+add Brompton0094 Restelo1
+add Specialized0095 Alvalade2
+add Trek0096 Belem3
+add Gira0097 Parque3
+add Cube0098 Restelo1
+add Orbea0099 CaisDoSodre
+add Scott0100 Graca1
+add Giant0101 Campolide1
+add Brompton0102 Lumiar1
+add Specialized0103 Lumiar
+add Trek0104 Benfica1
+add Gira0105 Oriente2
+add Cube0106 Benfica
+add Orbea0107 Parque
+add Scott0108 Parque
+add Giant0109 Chiado2
+add Brompton0110 Chiado3
+add Specialized0111 Campanha3
+add Trek0112 Restelo2
+add Gira0113 Graca
+add Cube0114 Avenidas3
+add Orbea0115 Benfica3
+add Scott0116 Arroios2
+add Giant0117 Lumiar
+add Brompton0118 Benfica
+add Specialized0119 Belem3
+add Trek0120 Saldanha2
+add Gira0121 CaisDoSodre
+add Cube0122 Campanha3
+add Orbea0123 Estrela3
+add Scott0124 Arroios
+add Giant0125 Areeiro3
+add Brompton0126 Arroios1
+add Specialized0127 Saldanha1
+add Trek0128 Parque2
+add Gira0129 Parque3
+add Cube0130 Parque2
+add Orbea0131 Benfica
+add Scott0132 Lumiar1
+add Giant0133 Rossio1
+add Brompton0134 Avenidas
+add Specialized0135 Saldanha1
+add Trek0136 Graca1
+add Gira0137 Estrela
+add Cube0138 Belem3
+add Orbea0139 Marques2
+add Scott0140 Ajuda
+add Giant0141 Campolide
+add Brompton0142 Ajuda3
+add Specialized0143 Campolide2
+add Trek0144 Estrela1
+add Gira0145 Restelo2
+add Cube0146 Belem2
+add Orbea0147 Oriente3
+add Scott0148 Benfica1
+add Giant0149 Parque1
+add Brompton0150 Restelo3
+add Specialized0151 Graca
+add Trek0152 Alfama3
+add Gira0153 Areeiro1
+add Cube0154 Campolide1
+add Orbea0155 Arroios
+add Scott0156 Olivais1
+add Giant0157 Alvalade2
+add Brompton0158 Telheiras2
+add Specialized0159 Benfica1
+add Trek0160 Telheiras2
+add Gira0161 Campolide2
+add Cube0162 Alfama1
+add Orbea0163 Saldanha
+add Scott0164 Oriente3
+add Giant0165 Marques2
+add Brompton0166 Estrela
+add Specialized0167 Rossio1
+add Trek0168 Areeiro3
+add Gira0169 Marques
+add Cube0170 Estrela2
+add Orbea0171 Ajuda
+add Scott0172 Alameda2
+add Giant0173 Avenidas2
+add Brompton0174 Lumiar1
+add Specialized0175 Alfama2
+add Trek0176 Olivais1
+add Gira0177 Campolide2
+add Cube0178 Areeiro
+add Orbea0179 Campanha2
+add Scott0180 Areeiro2
+add Giant0181 Belem
+add Brompton0182 Alameda3
+add Specialized0183 Benfica1
+add Trek0184 Chiado3
+add Gira0185 Estrela1
+add Cube0186 Telheiras2
+add Orbea0187 Saldanha1
+add Scott0188 Graca
+add Giant0189 Belem2
+add Brompton0190 CaisDoSodre2
+add Specialized0191 Campolide3
+add Trek0192 Arroios
+add Gira0193 Ajuda3
+add Cube0194 Olivais2
+add Orbea0195 CaisDoSodre1
+add Scott0196 Campanha
+add Giant0197 Alvalade2
+add Brompton0198 Telheiras
+add Specialized0199 Campanha3
+add Trek0200 CaisDoSodre3
+add Gira0201 Graca2
+add Cube0202 Lumiar
+add Orbea0203 Lumiar1
+add Scott0204 Rossio4
+add Giant0205 Belem2
+add Brompton0206 Marques2
+add Specialized0207 Belem3
+add Trek0208 Marques
+add Gira0209 Alameda3
+add Cube0210 Alfama3
+add Orbea0211 Rossio
+add Scott0212 Restelo3
+add Giant0213 Areeiro1
+add Brompton0214 Alvalade
+add Specialized0215 Alvalade1
+add Trek0216 Saldanha1
+add Gira0217 Alfama2
+add Cube0218 Olivais
+add Orbea0219 Restelo3
+add Scott0220 Avenidas2
+add Giant0221 Oriente2
+add Brompton0222 Campolide1
+add Specialized0223 Lumiar2
+add Trek0224 Areeiro2
+add Gira0225 Oriente
+add Cube0226 Arroios
+add Orbea0227 Chiado
+add Scott0228 Restelo
+add Giant0229 Areeiro2
+add Brompton0230 Oriente
+add Specialized0231 Alvalade1
+add Trek0232 Saldanha3
+add Gira0233 Estrela2
+add Cube0234 CaisDoSodre3
+add Orbea0235 Avenidas1
+add Scott0236 Saldanha1
+add Giant0237 Estrela1
+add Brompton0238 Telheiras
+add Specialized0239 Campolide
+add Trek0240 Restelo2
+add Gira0241 Alfama1
+add Cube0242 Belem
+add Orbea0243 Estrela
+add Scott0244 Campolide
+add Giant0245 Areeiro
+add Brompton0246 Alfama3
+add Specialized0247 Lumiar
+add Trek0248 Parque2
+add Gira0249 Alvalade2
+add Cube0250 Marques
+add Orbea0251 Benfica
+add Scott0252 Lumiar
+add Giant0253 Rossio2
+add Brompton0254 Arroios3
+add Specialized0255 Estrela2
+add Trek0256 Estrela1
+add Gira0257 Telheiras1
+add Cube0258 Campanha1
+add Orbea0259 Lumiar1
+add Scott0260 Campanha
+add Giant0261 Estrela
+add Brompton0262 Saldanha3
+add Specialized0263 Saldanha
+add Trek0264 CaisDoSodre
+add Gira0265 Telheiras1
+add Cube0266 Rossio1
+add Orbea0267 Alfama
+add Scott0268 Chiado3
+add Giant0269 Olivais1
+add Brompton0270 Ajuda2
+add Specialized0271 Restelo1
+add Trek0272 Campolide1
+add Gira0273 Restelo3
+add Cube0274 Lumiar3
+add Orbea0275 Graca2
+add Scott0276 Graca
+add Giant0277 Telheiras2
+add Brompton0278 Chiado3
+add Specialized0279 Belem3
+add Trek0280 Belem1
+add Gira0281 Benfica
+add Cube0282 Areeiro3
+add Orbea0283 Restelo
+add Scott0284 Lumiar1
+add Giant0285 Belem4
+add Brompton0286 Belem3
+add Specialized0287 Oriente2
+add Trek0288 Arroios1
+add Gira0289 Oriente
+add Cube0290 Belem1
+add Orbea0291 Restelo2
+add Scott0292 Ajuda2
+add Giant0293 Campolide
+add Brompton0294 Belem
+add Specialized0295 Telheiras3
+add Trek0296 Ajuda2
+add Gira0297 Areeiro1
+add Cube0298 Ajuda3
+add Orbea0299 Areeiro3
+add Scott0300 Telheiras
+add Giant0301 Rossio1
+add Brompton0302 Restelo
+add Specialized0303 Chiado3
+add Trek0304 Oriente2
+add Gira0305 Restelo
+add Cube0306 Restelo3
+add Orbea0307 Restelo2
+add Scott0308 Marques
+add Giant0309 Alameda1
+add Brompton0310 Campolide1
+add Specialized0311 Graca
+add Trek0312 Restelo
+add Gira0313 Graca3
+add Cube0314 Ajuda2
+add Orbea0315 Parque2
+add Scott0316 Avenidas2
+add Giant0317 Areeiro2
+add Brompton0318 Belem1
+add Specialized0319 Restelo2
+add Trek0320 Campolide
+add Gira0321 Areeiro3
+add Cube0322 Parque2
+add Orbea0323 Marques2
+add Scott0324 Parque1
+add Giant0325 Marques3
+add Brompton0326 Alameda1
+add Specialized0327 Arroios1
+add Trek0328 Olivais2
+add Gira0329 Olivais
+add Cube0330 Lumiar3
+add Orbea0331 Estrela3
+add Scott0332 CaisDoSodre3
+add Giant0333 Alameda1
+add Brompton0334 Alameda
+add Specialized0335 CaisDoSodre
+add Trek0336 Campanha3
+add Gira0337 Alvalade1
+add Cube0338 Ajuda1
+add Orbea0339 Olivais3
+add Scott0340 Saldanha2
+add Giant0341 Graca2
+add Brompton0342 Rossio1
+add Specialized0343 Campanha3
+add Trek0344 Olivais3
+add Gira0345 Restelo2
+add Cube0346 Marques
+add Orbea0347 Campanha3
+add Scott0348 Lumiar3
+add Giant0349 Benfica2
+add Brompton0350 Avenidas2
+add Specialized0351 Belem
+add Trek0352 Oriente3
+add Gira0353 Alvalade3
+add Cube0354 Alfama3
+add Orbea0355 Arroios3
+add Scott0356 Alvalade2
+add Giant0357 Benfica3
+add Brompton0358 Campolide1
+add Specialized0359 Olivais2
+add Trek0360 Ajuda3
+add Gira0361 Oriente3
+add Cube0362 Chiado1
+add Orbea0363 Alvalade2
+add Scott0364 Oriente2
+add Giant0365 Belem3
+add Brompton0366 Arroios1
+add Specialized0367 Chiado
+add Trek0368 Estrela2
+add Gira0369 Ajuda
+add Cube0370 Telheiras2
+add Orbea0371 Restelo2
+add Scott0372 Belem2
+add Giant0373 Olivais
+add Brompton0374 Areeiro
+add Specialized0375 Olivais3
+add Trek0376 Belem2
+add Gira0377 Areeiro3
+add Cube0378 Benfica1
+add Orbea0379 Saldanha1
+add Scott0380 Chiado
+add Giant0381 Belem4
+add Brompton0382 Alvalade
+add Specialized0383 Parque1
+add Trek0384 Ajuda3
+add Gira0385 Avenidas
+add Cube0386 Estrela2
+add Orbea0387 Belem2
+add Scott0388 Rossio2
+add Giant0389 Lumiar3
+add Brompton0390 Graca
+add Specialized0391 Campanha2
+add Trek0392 CaisDoSodre3
+add Gira0393 Estrela2
+add Cube0394 CaisDoSodre
+add Orbea0395 Avenidas
+add Scott0396 Rossio3
+add Giant0397 Oriente
+add Brompton0398 Estrela3
+add Specialized0399 Estrela2
+add Trek0400 Parque
+add Gira0401 Campanha1
+add Cube0402 Ajuda2
+add Orbea0403 Campolide2
+add Scott0404 Olivais
+add Giant0405 Chiado1
+add Brompton0406 Ajuda
+add Specialized0407 Graca1
+add Trek0408 Campanha1
+add Gira0409 Ajuda1
+add Cube0410 Olivais2
+add Orbea0411 Ajuda2
+add Scott0412 Oriente2
+add Giant0413 Alfama1
+add Brompton0414 Campolide3
+add Specialized0415 Benfica2
+add Trek0416 Oriente2
+add Gira0417 Ajuda3
+add Cube0418 Oriente
+add Orbea0419 Areeiro1
+add Scott0420 Rossio3
+add Giant0421 Belem4
+add Brompton0422 Oriente1
+add Specialized0423 Telheiras1
+add Trek0424 Restelo
+add Gira0425 Alameda1
+add Cube0426 Alameda
+add Orbea0427 Ajuda
+add Scott0428 Ajuda3
+add Giant0429 Campolide3
+add Brompton0430 Benfica
+add Specialized0431 Belem4
+add Trek0432 Alfama1
+add Gira0433 Campolide
+add Cube0434 Parque1
+add Orbea0435 Parque2
+add Scott0436 Rossio4
+add Giant0437 Olivais1
+add Brompton0438 Estrela2
+add Specialized0439 Chiado3
+add Trek0440 Rossio2
+add Gira0441 Telheiras2
+add Cube0442 CaisDoSodre2
+add Orbea0443 Areeiro2
+add Scott0444 Graca2
+add Giant0445 Ajuda2
+add Brompton0446 Marques
+add Specialized0447 Marques
+add Trek0448 CaisDoSodre3
+add Gira0449 Restelo1
+add Cube0450 Telheiras1
+add Orbea0451 Olivais
+add Scott0452 Oriente1
+add Giant0453 Graca1
+add Brompton0454 Olivais
+add Specialized0455 Telheiras1
+add Trek0456 Lumiar1
+add Gira0457 Parque2
+add Cube0458 Oriente2
+add Orbea0459 Avenidas2
+add Scott0460 Olivais1
+add Giant0461 Rossio1
+add Brompton0462 Avenidas1
+add Specialized0463 Restelo1
+add Trek0464 CaisDoSodre3
+add Gira0465 Campanha2
+add Cube0466 Benfica
+add Orbea0467 Marques2
+add Scott0468 Alfama2
+add Giant0469 Chiado1
+add Brompton0470 Alfama3
+add Specialized0471 Olivais2
+add Trek0472 Ajuda3
+add Gira0473 Alvalade
+add Cube0474 Alvalade2
+add Orbea0475 Alvalade
+add Scott0476 Avenidas1
+add Giant0477 Avenidas2
+add Brompton0478 Benfica
+add Specialized0479 Parque2
+add Trek0480 Arroios
+add Gira0481 Lumiar3
+add Cube0482 CaisDoSodre3
+add Orbea0483 Benfica1
+add Scott0484 Telheiras1
+add Giant0485 Arroios
+add Brompton0486 Alameda3
+add Specialized0487 Lumiar3
+add Trek0488 CaisDoSodre2
+add Gira0489 Alvalade2
+add Cube0490 Alvalade1
+add Orbea0491 Olivais3
+add Scott0492 Arroios1
+add Giant0493 Telheiras
+add Brompton0494 Oriente3
+add Specialized0495 Rossio4
+add Trek0496 Rossio3
+add Gira0497 Marques1
+add Cube0498 Avenidas2
+add Orbea0499 Campanha3
+register Ana 27486
+register Rui 3091
+register Eva 101
+register Ze 1619
+register Bia 9365
+register Gil 2746
+register Leo 4643
+register Ivo 2864
+register Rita 4587
+register Tom 3444
+register Joao 101
+register Rosa 94640
+register Rafa 43
+register Sara -427
+register Max -327
+register Ines 101
+register Tiago 620
+register Marta 86990
+register Pedro 99
+register Sofia 77675
+register Nuno 100
+register Carla 4050
+register Hugo 4084
+register Lara 4371
+register Ana1 4166
+register Rui1 4807
+register Eva1 62616
+register Ze1 -137
+register Bia1 29
+register Gil1 4810
+register Leo1 1648
+register Ivo1 4443
+register Rita1 1200
+register Tom1 6
+register Joao1 4477
+register Rosa1 -59
+register Rafa1 -446
+register Sara1 2975
+register Max1 1418
+register Ines1 4837
+register Tiago1 36
+register Marta1 58908
+register Pedro1 29862
+register Sofia1 42172
+register Nuno1 2908
+register Carla1 98594
+register Hugo1 2093
+register Lara1 55377
+register Ana2 1943
+register Rui2 4229
+register Eva2 4533
+register Ze2 3519
+register Bia2 3755
+register Gil2 89151
+register Leo2 2073
+register Ivo2 3119
+register Rita2 37648
+register Tom2 82762
+register Joao2 3155
+register Rosa2 33513
+register Rafa2 3379
+register Sara2 3201
+register Max2 -194
+register Ines2 59626
+register Tiago2 -442
+register Marta2 12908
+register Pedro2 3815
+register Sofia2 27990
+register Nuno2 49677
+register Carla2 7207
+register Hugo2 2289
+register Lara2 89446
+register Ana3 4900
+register Rui3 2282
+register Eva3 1616
+register Ze3 4045
+register Bia3 -74
+register Gil3 101
+register Leo3 101
+register Ivo3 27
+register Rita3 2731
+register Tom3 64599
+register Joao3 -392
+register Rosa3 4058
+register Rafa3 4836
+register Sara3 4483
+register Max3 -281
+register Ines3 3890
+register Tiago3 1468
+register Marta3 100
+register Pedro3 65050
+register Sofia3 99
+register Nuno3 1385
+register Carla3 3596
+register Hugo3 4231
+register Lara3 42
+register Ana4 29752
+register Rui4 98058
+register Eva4 4513
+register Ze4 79550
+register Bia4 3581
+register Gil4 3296
+register Leo4 23168
+register Ivo4 -122
+register Rita4 2727
+register Tom4 1440
+register Joao4 44133
+register Rosa4 46033
+register Rafa4 20827
+register Sara4 633
+register Max4 4504
+register Ines4 26221
+register Tiago4 2673
+register Marta4 516
+register Pedro4 1253
+register Sofia4 3397
+register Nuno4 -398
+register Carla4 42084
+register Hugo4 2244
+register Lara4 2515
+register Ana5 66662
+register Rui5 101
+register Eva5 89392
+register Ze5 1667
+register Bia5 42964
+register Gil5 2302
+register Leo5 99
+register Ivo5 4797
+register Rita5 8
+register Tom5 6698
+register Joao5 1826
+register Rosa5 2225
+register Rafa5 2625
+register Sara5 -401
+register Max5 4693
+register Ines5 100
+register Tiago5 2601
+register Marta5 13181
+register Pedro5 2238
+register Sofia5 68258
+register Nuno5 3405
+register Carla5 99
+register Hugo5 99
+register Lara5 3282
+register Ana6 56229
+register Rui6 60
+register Eva6 4062
+register Ze6 8
+register Bia6 73759
+register Gil6 25722
+register Leo6 4447
+register Ivo6 2001
+register Rita6 88126
+register Tom6 4057
+register Joao6 5245
+register Rosa6 2626
+register Rafa6 19661
+register Sara6 1
+register Max6 1594
+register Ines6 101
+register Tiago6 881
+register Marta6 2776
+register Pedro6 3914
+register Sofia6 2220
+register Nuno6 37636
+register Carla6 -499
+register Hugo6 3142
+register Lara6 656
+register Ana7 3
+register Rui7 7172
+register Eva7 47253
+register Ze7 100
+register Bia7 2305
+register Gil7 816
+register Leo7 35
+register Ivo7 68018
+register Rita7 3
+register Tom7 -45
+register Joao7 6558
+register Rosa7 799
+register Rafa7 24385
+register Sara7 3950
+register Max7 3726
+register Ines7 4113
+register Tiago7 -134
+register Marta7 778
+register Pedro7 2272
+register Sofia7 3619
+register Nuno7 18
+register Carla7 719
+register Hugo7 -174
+register Lara7 4143
+register Ana8 1057
+register Rui8 922
+register Eva8 1231
+register Ze8 1272
+register Bia8 4314
+register Gil8 3613
+register Leo8 78
+register Ivo8 11
+register Rita8 -413
+register Tom8 76199
+register Joao8 1184
+register Rosa8 1670
+register Rafa8 4974
+register Sara8 -271
+register Max8 2595
+register Ines8 -221
+register Tiago8 2134
+register Marta8 20722
+register Pedro8 101
+register Sofia8 17392
+register Nuno8 2118
+register Carla8 1404
+register Hugo8 73082
+register Lara8 99
+register Ana9 1638
+register Rui9 77587
+register Eva9 26142
+register Ze9 101
+register Bia9 80181
+register Gil9 4258
+register Leo9 97119
+register Ivo9 30745
+register Rita9 83963
+register Tom9 -292
+register Joao9 3913
+register Rosa9 1731
+register Rafa9 100
+register Sara9 34
+register Max9 4108
+register Ines9 101
+register Tiago9 2028
+register Marta9 75599
+register Pedro9 42
+register Sofia9 2050
+register Nuno9 3129
+register Carla9 1304
+register Hugo9 4425
+register Lara9 25875
+register Ana10 4560
+register Rui10 2362
+register Eva10 4626
+register Ze10 4661
+register Bia10 3980
+register Gil10 3169
+register Leo10 4286
+register Ivo10 -22
+register Rita10 3145
+register Tom10 1728
+register Joao10 100
+register Rosa10 2525
+register Rafa10 2464
+register Sara10 2630
+register Max10 1905
+register Ines10 -278
+register Tiago10 19007
+register Marta10 89
+register Pedro10 89687
+register Sofia10 4992
+register Nuno10 -289
+register Carla10 2145
+register Hugo10 2904
+register Lara10 4714
+register Ana11 2025
+register Rui11 89038
+register Eva11 2593
+register Ze11 99
+register Bia11 2573
+register Gil11 894
+register Leo11 3416
+register Ivo11 2694
+register Rita11 2734
+register Tom11 1676
+register Joao11 4904
+register Rosa11 1794
+register Rafa11 50900
+register Sara11 2657
+register Max11 986
+register Ines11 1697
+register Tiago11 55703
+register Marta11 99
+register Pedro11 4422
+register Sofia11 56039
+register Nuno11 2154
+register Carla11 1636
+register Hugo11 4178
+register Lara11 64624
+register Ana12 98811
+register Rui12 2866
+register Eva12 25023
+register Ze12 2846
+register Bia12 64599
+register Gil12 -276
+register Leo12 3751
+register Ivo12 41791
+register Rita12 848
+register Tom12 89923
+register Joao12 101
+register Rosa12 1618
+register Rafa12 1731
+register Sara12 99
+register Max12 44
+register Ines12 1498
+register Tiago12 1677
+register Marta12 60505
+register Pedro12 -198
+register Sofia12 1820
+register Nuno12 -44
+register Carla12 4306
+register Hugo12 100
+register Lara12 3488
+register Ana13 -365
+register Rui13 22797
+register Eva13 -398
+register Ze13 4744
+register Bia13 2255
+register Gil13 6
+register Leo13 3521
+register Ivo13 100
+register Rita13 -308
+register Tom13 74014
+register Joao13 -50
+register Rosa13 1494
+register Rafa13 4508
+register Sara13 3816
+register Max13 66
+register Ines13 3806
+register Tiago13 75313
+register Marta13 24452
+register Pedro13 4534
+register Sofia13 2252
+register Nuno13 4109
+register Carla13 1622
+register Hugo13 94
+register Lara13 4075
+register Ana14 1382
+register Rui14 51
+register Eva14 1694
+register Ze14 -328
+register Bia14 4639
+register Gil14 91
+register Leo14 1076
+register Ivo14 17159
+register Rita14 20288
+register Tom14 2449
+register Joao14 3235
+register Rosa14 36494
+register Rafa14 1301
+register Sara14 -205
+register Max14 71210
+register Ines14 3586
+register Tiago14 99
+register Marta14 1702
+register Pedro14 2122
+register Sofia14 41
+register Nuno14 4782
+register Carla14 4118
+register Hugo14 1332
+register Lara14 2564
+register Ana15 1380
+register Rui15 3672
+register Eva15 9538
+register Ze15 2338
+register Bia15 3928
+register Gil15 1368
+register Leo15 4797
+register Ivo15 2796
+register Rita15 1564
+register Tom15 99
+register Joao15 2655
+register Rosa15 101
+register Rafa15 34033
+register Sara15 42623
+register Max15 -421
+register Ines15 95824
+register Tiago15 3676
+register Marta15 3
+register Pedro15 1122
+register Sofia15 97394
+register Nuno15 2070
+register Carla15 3363
+register Hugo15 33
+register Lara15 95636
+register Ana16 786
+register Rui16 71657
+register Eva16 62796
+register Ze16 1265
+register Bia16 2766
+register Gil16 6079
+register Leo16 680
+register Ivo16 642
+register Rita16 3591
+register Tom16 3956
+register Joao16 3515
+register Rosa16 -288
+register Rafa16 1430
+register Sara16 2050
+register Max16 4513
+register Ines16 3285
+register Tiago16 72
+register Marta16 57968
+register Pedro16 3222
+register Sofia16 24316
+register Nuno16 50777
+register Carla16 4974
+register Hugo16 26067
+register Lara16 34672
+register Ana17 4720
+register Rui17 1017
+register Eva17 -292
+register Ze17 772
+register Bia17 44129
+register Gil17 100
+register Leo17 4538
+register Ivo17 -492
+register Rita17 35986
+register Tom17 2662
+register Joao17 4833
+register Rosa17 57097
+register Rafa17 859
+register Sara17 88
+register Max17 16375
+register Ines17 1612
+register Tiago17 2091
+register Marta17 12717
+register Pedro17 -65
+register Sofia17 4388
+register Nuno17 1968
+register Carla17 4466
+register Hugo17 11088
+register Lara17 3907
+register Ana18 100
+register Rui18 721
+register Eva18 82798
+register Ze18 58473
+register Bia18 1293
+register Gil18 99
+register Leo18 4539
+register Ivo18 4403
+register Rita18 101
+register Tom18 762
+register Joao18 -381
+register Rosa18 -53
+register Rafa18 99580
+register Sara18 1470
+register Max18 3067
+register Ines18 4917
+register Tiago18 4436
+register Marta18 65
+register Pedro18 41941
+register Sofia18 2677
+register Nuno18 82190
+register Carla18 85531
+register Hugo18 57
+register Lara18 53755
+register Ana19 4662
+register Rui19 30825
+register Eva19 6901
+register Ze19 3366
+register Bia19 1730
+register Gil19 101
+register Leo19 88127
+register Ivo19 99
+register Rita19 1096
+register Tom19 1553
+register Joao19 100
+register Rosa19 3034
+register Rafa19 61605
+register Sara19 3845
+register Max19 100
+register Ines19 4889
+register Tiago19 17268
+register Marta19 5978
+register Pedro19 35
+register Sofia19 1264
+register Nuno19 2579
+register Carla19 3235
+register Hugo19 4966
+register Lara19 29
+register Ana20 24
+register Rui20 654
+register Eva20 3160
+register Ze20 55
+register Bia20 2429
+register Gil20 99
+register Leo20 95630
+register Ivo20 100
+register Rita20 20295
+register Tom20 99
+register Joao20 889
+register Rosa20 27614
+register Rafa20 101
+register Sara20 99
+register Max20 3458
+register Ines20 1633
+register Tiago20 4871
+register Marta20 2756
+register Pedro20 3428
+register Sofia20 99
+register Nuno20 3615
+register Carla20 4044
+register Hugo20 1324
+register Lara20 1404
+register Ana21 78941
+register Rui21 100
+register Eva21 1182
+register Ze21 2398
+register Bia21 1206
+register Gil21 3686
+register Leo21 101
+register Ivo21 10
+register Rita21 54236
+register Tom21 3576
+register Joao21 80
+register Rosa21 1562
+register Rafa21 99
+register Sara21 -102
+register Max21 1275
+register Ines21 2315
+register Tiago21 4327
+register Marta21 -98
+register Pedro21 1342
+register Sofia21 21
+register Nuno21 -108
+register Carla21 3502
+register Hugo21 99
+register Lara21 1450
+register Ana22 1473
+register Rui22 1468
+register Eva22 40843
+register Ze22 38882
+register Bia22 100
+register Gil22 3999
+register Leo22 3205
+register Ivo22 11119
+register Rita22 4625
+register Tom22 52046
+register Joao22 3244
+register Rosa22 32218
+register Rafa22 99
+register Sara22 726
+register Max22 94
+register Ines22 3007
+register Tiago22 47908
+register Marta22 32712
+register Pedro22 950
+register Sofia22 85687
+register Nuno22 39752
+register Carla22 3
+register Hugo22 3333
+register Lara22 1201
+register Ana23 1398
+register Rui23 -480
+register Eva23 60599
+register Ze23 690
+register Bia23 3098
+register Gil23 -271
+register Leo23 2589
+register Ivo23 87
+register Rita23 99
+register Tom23 -253
+register Joao23 2056
+register Rosa23 4584
+register Rafa23 49
+register Sara23 1949
+register Max23 -65
+register Ines23 35603
+register Tiago23 1336
+register Marta23 47
+register Pedro23 4525
+register Sofia23 101
+register Nuno23 3638
+register Carla23 1550
+register Hugo23 3445
+register Lara23 4084
+register Ana24 3845
+register Rui24 -308
+register Eva24 2114
+register Ze24 2280
+register Bia24 99
+register Gil24 4615
+register Leo24 52313
+register Ivo24 3715
+register Rita24 1871
+register Tom24 2093
+register Joao24 4615
+register Rosa24 3346
+register Rafa24 -9
+register Sara24 12850
+register Max24 3910
+register Ines24 55
+register Tiago24 892
+register Marta24 1845
+register Pedro24 4365
+register Sofia24 -413
+register Nuno24 9409
+register Carla24 101
+register Hugo24 97489
+register Lara24 4001
+register Ana25 100
+register Rui25 99
+register Eva25 24
+register Ze25 1657
+register Bia25 101
+register Gil25 2584
+register Leo25 100
+register Ivo25 21
+register Rita25 4480
+register Tom25 40886
+register Joao25 70276
+register Rosa25 25569
+register Rafa25 3064
+register Sara25 101
+register Max25 -288
+register Ines25 4838
+register Tiago25 2532
+register Marta25 3376
+register Pedro25 101
+register Sofia25 2530
+register Nuno25 96
+register Carla25 3802
+register Hugo25 603
+register Lara25 1098
+register Ana26 2275
+register Rui26 1815
+register Eva26 4209
+register Ze26 2602
+register Bia26 56646
+register Gil26 68
+register Leo26 4978
+register Ivo26 2753
+register Rita26 -335
+register Tom26 2248
+register Joao26 20498
+register Rosa26 -349
+register Rafa26 1306
+register Sara26 4616
+register Max26 4201
+register Ines26 1968
+register Tiago26 4238
+register Marta26 -347
+register Pedro26 -416
+register Sofia26 86928
+register Nuno26 16953
+register Carla26 1402
+register Hugo26 1857
+register Lara26 1143
+register Ana27 2089
+register Rui27 5
+register Eva27 72442
+register Ze27 89598
+register Bia27 2335
+register Gil27 1793
+register Leo27 99691
+register Ivo27 3152
+register Rita27 3327
+register Tom27 1185
+register Joao27 27768
+register Rosa27 80799
+register Rafa27 99572
+register Sara27 3077
+register Max27 3591
+register Ines27 728
+register Tiago27 4467
+register Marta27 9
+register Pedro27 4326
+register Sofia27 35688
+register Nuno27 -32
+register Carla27 -419
+register Hugo27 53725
+register Lara27 4344
+register Ana28 11530
+register Rui28 4516
+register Eva28 1761
+register Ze28 21
+register Bia28 86414
+register Gil28 4408
+register Leo28 4149
+register Ivo28 85561
+register Rita28 82489
+register Tom28 83932
+register Joao28 4527
+register Rosa28 66615
+register Rafa28 1402
+register Sara28 11496
+register Max28 101
+register Ines28 2145
+register Tiago28 3130
+register Marta28 41440
+register Pedro28 4350
+register Sofia28 64019
+register Nuno28 1326
+register Carla28 45341
+register Hugo28 -215
+register Lara28 2468
+register Ana29 3937
+register Rui29 99
+register Eva29 -428
+register Ze29 65280
+register Bia29 57732
+register Gil29 99
+register Leo29 3680
+register Ivo29 82
+register Rita29 99
+register Tom29 78376
+register Joao29 2293
+register Rosa29 3992
+register Rafa29 69788
+register Sara29 72211
+register Max29 756
+register Ines29 80752
+register Tiago29 2032
+register Marta29 -360
+register Pedro29 12645
+register Sofia29 69217
+register Nuno29 -5
+register Carla29 56722
+register Hugo29 101
+register Lara29 759
+register Ana30 101
+register Rui30 -41
+register Eva30 -224
+register Ze30 1314
+register Bia30 3705
+register Gil30 4876
+register Leo30 2572
+register Ivo30 -177
+register Rita30 4679
+register Tom30 3428
+register Joao30 -61
+register Rosa30 1352
+register Rafa30 2831
+register Sara30 19263
+register Max30 83559
+register Ines30 99
+register Tiago30 -435
+register Marta30 3656
+register Pedro30 2922
+register Sofia30 44
+register Nuno30 2928
+register Carla30 43401
+register Hugo30 4514
+register Lara30 2766
+register Ana31 25213
+register Rui31 71866
+register Eva31 47997
+register Ze31 87561
+register Bia31 2926
+register Gil31 3321
+register Leo31 74
+register Ivo31 19609
+register Rita31 18655
+register Tom31 4150
+register Joao31 98384
+register Rosa31 101
+register Rafa31 4168
+register Sara31 4478
+register Max31 4544
+register Ines31 2903
+register Tiago31 100
+register Marta31 2891
+register Pedro31 4226
+register Sofia31 1345
+register Nuno31 67
+register Carla31 1
+register Hugo31 3452
+register Lara31 23
+register Ana32 4949
+register Rui32 41049
+register Eva32 99
+register Ze32 64734
+register Bia32 1942
+register Gil32 2595
+register Leo32 3662
+register Ivo32 20543
+register Rita32 999
+register Tom32 77
+register Joao32 3286
+register Rosa32 99
+register Rafa32 4228
+register Sara32 81391
+register Max32 909
+register Ines32 3152
+register Tiago32 2575
+register Marta32 974
+register Pedro32 99
+register Sofia32 67886
+register Nuno32 1059
+register Carla32 84
+register Hugo32 2199
+register Lara32 3850
+register Ana33 3948
+register Rui33 3666
+register Eva33 100
+register Ze33 101
+register Bia33 2418
+register Gil33 8693
+register Leo33 4081
+register Ivo33 100
+register Rita33 21565
+register Tom33 69967
+register Joao33 28687
+register Rosa33 953
+register Rafa33 3372
+register Sara33 100
+register Max33 2330
+register Ines33 81
+register Tiago33 2538
+register Marta33 41450
+register Pedro33 1498
+register Sofia33 14080
+register Nuno33 2490
+register Carla33 41678
+register Hugo33 -397
+register Lara33 3237
+register Ana34 88706
+register Rui34 2285
+register Eva34 1203
+register Ze34 68
+register Bia34 1787
+register Gil34 4727
+register Leo34 98
+register Ivo34 2218
+register Rita34 1933
+register Tom34 100
+register Joao34 24747
+register Rosa34 88110
+register Rafa34 99
+register Sara34 17507
+register Max34 3984
+register Ines34 4635
+register Tiago34 -365
+register Marta34 3139
+register Pedro34 101
+register Sofia34 57639
+register Nuno34 3375
+register Carla34 2229
+register Hugo34 1476
+register Lara34 4995
+register Ana35 1472
+register Rui35 46108
+register Eva35 2178
+register Ze35 98203
+register Bia35 3230
+register Gil35 1285
+register Leo35 33755
+register Ivo35 93084
+register Rita35 34258
+register Tom35 4560
+register Joao35 825
+register Rosa35 87500
+register Rafa35 3130
+register Sara35 10480
+register Max35 -309
+register Ines35 -205
+register Tiago35 4179
+register Marta35 2209
+register Pedro35 4208
+register Sofia35 40944
+register Nuno35 1301
+register Carla35 -321
+register Hugo35 101
+register Lara35 4594
+register Ana36 -143
+register Rui36 4779
+register Eva36 2959
+register Ze36 57
+register Bia36 1219
+register Gil36 5150
+register Leo36 4849
+register Ivo36 100
+register Rita36 3172
+register Tom36 66328
+register Joao36 3563
+register Rosa36 935
+register Rafa36 58727
+register Sara36 38324
+register Max36 4710
+register Ines36 -435
+register Tiago36 70600
+register Marta36 780
+register Pedro36 25939
+register Sofia36 3270
+register Nuno36 25796
+register Carla36 31875
+register Hugo36 63533
+register Lara36 90186
+register Ana37 82878
+register Rui37 88433
+register Eva37 9
+register Ze37 2263
+register Bia37 2282
+register Gil37 -298
+register Leo37 7447
+register Ivo37 879
+register Rita37 1581
+register Tom37 4355
+register Joao37 2252
+register Rosa37 3514
+register Rafa37 -362
+register Sara37 72
+register Max37 93216
+register Ines37 888
+register Tiago37 2723
+register Marta37 1975
+register Pedro37 4727
+register Sofia37 1258
+register Nuno37 36
+register Carla37 -391
+register Hugo37 40011
+register Lara37 53530
+register Ana38 101
+register Rui38 -256
+register Eva38 1859
+register Ze38 3599
+register Bia38 68393
+register Gil38 -257
+register Leo38 2299
+register Ivo38 2460
+register Rita38 68864
+register Tom38 617
+register Joao38 -253
+register Rosa38 1918
+register Rafa38 -104
+register Sara38 3888
+register Max38 -28
+register Ines38 70724
+register Tiago38 4736
+register Marta38 3586
+register Pedro38 1338
+register Sofia38 1699
+register Nuno38 24
+register Carla38 2425
+register Hugo38 79674
+register Lara38 1618
+register Ana39 2095
+register Rui39 4082
+register Eva39 48004
+register Ze39 4424
+register Bia39 1018
+register Gil39 1631
+register Leo39 4732
+register Ivo39 1038
+register Rita39 10534
+register Tom39 26293
+register Joao39 1989
+register Rosa39 83
+register Rafa39 -262
+register Sara39 848
+register Max39 2249
+register Ines39 13
+register Tiago39 1007
+register Marta39 91865
+register Pedro39 1706
+register Sofia39 94060
+register Nuno39 2711
+register Carla39 45839
+register Hugo39 99
+register Lara39 37365
+register Ana40 4149
+register Rui40 3114
+register Eva40 3628
+register Ze40 1491
+register Bia40 4763
+register Gil40 6845
+register Leo40 101
+register Ivo40 3086
+register Rita40 69271
+register Tom40 1220
+register Joao40 14111
+register Rosa40 78265
+register Rafa40 2338
+register Sara40 28
+register Max40 -44
+register Ines40 1529
+register Tiago40 3016
+register Marta40 4685
+register Pedro40 3978
+register Sofia40 45689
+register Nuno40 1190
+register Carla40 3094
+register Hugo40 1355
+register Lara40 99
+register Ana41 3230
+register Rui41 95
+register Eva41 3482
+register Ze41 92949
+register Bia41 2808
+register Gil41 4072
+register Leo41 63
+register Ivo41 101
+register Rita41 101
+register Tom41 1936
+register Joao41 3418
+register Rosa41 4026
+register Rafa41 4801
+register Sara41 3360
+register Max41 1120
+register Ines41 4409
+register Tiago41 -297
+register Marta41 78
+register Pedro41 99
+register Sofia41 2641
+register Nuno41 2114
+register Carla41 8928
+register Hugo41 1619
+register Lara41 4023
+register Ana42 3108
+register Rui42 -85
+register Eva42 94661
+register Ze42 2678
+register Bia42 3573
+register Gil42 65
+register Leo42 2128
+register Ivo42 13596
+register Rita42 78
+register Tom42 1759
+register Joao42 4596
+register Rosa42 40125
+register Rafa42 16527
+register Sara42 3001
+register Max42 38920
+register Ines42 99
+register Tiago42 -84
+register Marta42 4928
+register Pedro42 4191
+register Sofia42 99
+register Nuno42 84796
+register Carla42 99
+register Hugo42 4434
+register Lara42 905
+register Ana43 2921
+register Rui43 3818
+register Eva43 620
+register Ze43 2932
+register Bia43 8532
+register Gil43 100
+register Leo43 78676
+register Ivo43 2158
+register Rita43 682
+register Tom43 101
+register Joao43 3650
+register Rosa43 46234
+register Rafa43 4191
+register Sara43 1512
+register Max43 4894
+register Ines43 568
+register Tiago43 74875
+register Marta43 2524
+register Pedro43 -466
+register Sofia43 82298
+register Nuno43 100
+register Carla43 1669
+register Hugo43 3703
+register Lara43 37166
+register Ana44 58329
+register Rui44 72684
+register Eva44 72432
+register Ze44 -264
+register Bia44 603
+register Gil44 75
+register Leo44 2126
+register Ivo44 3262
+register Rita44 42880
+register Tom44 4557
+register Joao44 97589
+register Rosa44 25
+register Rafa44 -154
+register Sara44 93463
+register Max44 28999
+register Ines44 99
+register Tiago44 96299
+register Marta44 4898
+register Pedro44 692
+register Sofia44 4172
+register Nuno44 4708
+register Carla44 4279
+register Hugo44 63416
+register Lara44 3028
+register Ana45 4802
+register Rui45 100
+register Eva45 23
+register Ze45 -105
+register Bia45 824
+register Gil45 2776
+register Leo45 -186
+register Ivo45 4393
+register Rita45 4428
+register Tom45 -405
+register Joao45 2816
+register Rosa45 101
+register Rafa45 21580
+register Sara45 70798
+register Max45 3045
+register Ines45 1799
+register Tiago45 85188
+register Marta45 926
+register Pedro45 4788
+register Sofia45 3579
+pickup Marta44 Graca1 3
+return Marta44 CaisDoSodre1 127
+station Saldanha3 129
+pickup Joao3 Belem1 131
+pickup Sara45 Campanha3 132
+pickup Rosa38 Alvalade3 132
+return Sara45 Nowhere1 133
+station Belem1 134
+return Leo34 Rossio 134
+return Sara45 Areeiro3 146
+register Rosa14 -133
+pickup Carla2 Oriente4 149
+pickup Carla8 Restelo 150
+Exit
+return Carla8 Lumiar3 162
+pickup Tom35 Rossio3 164
+pickup Sara15 Alfama3 166
+return Tom35 Restelo1 169
+pickup Rui19 Restelo1 169
+return Rui19 Nowhere7 170
+register Nuno45 735
+pickup Rafa1 Arroios2 172
+pickup Lara35 Oriente 174
+pickup Gil6 Marques 176
+pickup Eva45 Restelo3 178
+pickup Gil26 Benfica1 178
+add Scott0500 Arroios
+pay Gil42 0
+station Alvalade2 183
+return Lara35 CaisDoSodre3 183
+station Oriente 184
+pickup Rafa14 Parque3 186
+pickup Ivo21 Nowhere6 186
+pay Ivo20 1
+return Sara15 Marques 187
+pay Rafa20 2462
+station Alameda 189
+add Extra416 Nowhere1
+register Carla45 -5
+return Rosa38 Avenidas 192
+pickup Rosa8 Olivais3 192
+station Parque3 193
+pickup Tom45 Saldanha1 195
+install Benfica4 14
+pickup Tom11 Lumiar2 196
+pay Rui45 2672
+return Rui19 Arroios3 202
+pickup Rosa16 Arroios3 202
+return Gil6 Oriente3 216
+pickup Gil8 Areeiro2 218
+add Cube0106 Chiado2
+pickup Tom22 Rossio 221
+return Rosa8 Marques3 228
+pickup Rosa39 Graca3 228
+return Rafa14 Saldanha2 285
+station Saldanha2 285
+pickup Tom39 Alfama3 286
+return Ghost74 Oriente2 287
+pickup Hugo13 Ajuda3 289
+register Carla24 4252
+station Lumiar2 290
+return Tom11 Benfica2 290
+top
+station Graca 290
+pickup Rita42 Olivais3 291
+pickup Lara26 Parque2 292
+pickup Bia39 Arroios3 294
+Pay Ana 5
+return Gil8 Areeiro 296
+station Alvalade 296
+pay Eva33 -44
+pickup Rosa21 Restelo 296
+return Lara26 Marques3 305
+pickup Tiago32 Marques3 305
+pickup Ivo24 Oriente3 307
+pickup Eva27 Restelo3 307
+pickup Rita45 Campolide3 309
+return Bia39 Telheiras 325
+pickup Tiago43 Chiado 326
+pickup Sofia12 CaisDoSodre3 327
+pickup Sofia12 Graca1 328
+register Ana33 2485
+return Tiago32 Oriente2 355
+pickup Rosa35 Oriente2 355
+return Rita45 Oriente1 368
+station Oriente1 368
+pickup Tiago4 Marques 368
+return Ivo24 Areeiro3 370
+station Areeiro3 370
+pickup Bia27 Rossio1 371
+pickup Max36 Saldanha 372
+station Restelo1 374
+pickup Ghost33 Saldanha1 376
+return Rosa4 Estrela 377
+station Ajuda2 379
+return Bia27 CaisDoSodre3 379
+pickup Ze5 Campolide3 381
+pay Pedro30 1032
+pickup Carla42 Alameda3 383
+return Ze5 Restelo1 388
+pickup Ivo37 CaisDoSodre1 390
+return Tiago4 Lumiar 397
+return Rosa35 Parque2 414
+station Parque2 414
+return Max36 Rossio 507
+pickup Bia1 Rossio 507
+pickup Ivo37 Marques 507
+pickup Max23 Parque1 507
+return Sofia12 Campolide1 510
+station Campolide1 510
+pickup Tom25 Campolide1 510
+pickup Tom39 Telheiras 512
+pickup Rita38 Marques3 514
+pickup Bia Rossio2 514
+pickup Tiago20 Olivais1 514
+return Tom25 CaisDoSodre2 533
+station Olivais3 533
+pay Sara14 0
+station Saldanha1 535
+pickup Rita22 Marques1 536
+return Eva27 Nowhere5 538
+pickup Rosa31 Belem 539
+pickup Max27 Rossio4 541
+pay Joao4 -131
+return Bia Belem1 542
+station Belem1 542
+return Ivo37 Nowhere2 543
+return Max27 Alvalade 545
+pickup Sara24 Graca1 545
+return Rita22 Graca3 547
+station Graca3 547
+return Rosa21 Alameda2 563
+pickup Sofia8 Oriente3 563
+pickup Leo Marques 565
+top
+return Sara24 CaisDoSodre3 567
+pickup Tom43 Alvalade 568
+pickup Ines6 Nowhere3 570
+return Sofia8 Avenidas1 573
+station Avenidas1 573
+pickup Gil30 Avenidas1 573
+return Eva27 Ajuda2 575
+pickup Tom17 Ajuda2 575
+return Tom17 Avenidas1 598
+pay Sara43 1
+add Specialized0399 Alameda
+add Giant0501 Chiado2
+pay Hugo42 -125
+pickup Joao7 Estrela3 603
+pay Marta31 2093
+pay Rita9 825
+pickup Tiago28 Parque3 605
+pickup Marta4 Alfama 607
+top
+return Tom43 Ajuda2 611
+pickup Tiago20 Lumiar 612
+pickup Pedro23 Lumiar3 614
+return Joao7 Graca 616
+pickup Joao25 Graca 616
+return Tiago43 Areeiro3 616
+pickup Carla13 Olivais 617
+station Graca 617
+return Tiago28 Estrela2 619
+pickup Sofia41 Estrela2 619
+add Extra634 Nowhere9
+pickup Lara37 Chiado 621
+add Gira0225 Rossio1
+return Carla13 CaisDoSodre 622
+pay Nuno22 1413
+return Joao25 Benfica3 625
+pickup Eva8 Benfica3 625
+pickup Rosa21 Campanha2 625
+return Sofia41 CaisDoSodre2 629
+Top
+pickup Eva Chiado 631
+return Pedro23 Marques 655
+station Marques 655
+pickup Carla16 Benfica1 657
+pickup Rui16 Campanha1 659
+pickup Marta19 Avenidas3 661
+station Alfama3 663
+top
+pay Sofia41 1366
+return Eva8 CaisDoSodre2 687
+pickup Leo30 CaisDoSodre3 688
+install Alameda3 6
+return Eva Nowhere9 690
+top
+return Rita38 Nowhere5 690
+pickup Pedro3 Areeiro1 692
+pickup Leo45 Ajuda2 694
+pickup Ivo25 Campolide1 696
+top
+station Avenidas1 699
+ADD X Y
+top
+return Leo Saldanha3 702
+return Leo Saldanha2 703
+pickup Hugo43 Saldanha2 703
+pay Max18 1
+pickup Tiago17 Nowhere2 706
+ADD X Y
+return Marta19 Alfama2 709
+pickup Leo2 Alfama 711
+return Pedro3 Alvalade3 720
+pickup Sara14 CaisDoSodre 722
+station Telheiras3 722
+return Rosa21 Benfica2 725
+pickup Hugo10 Benfica2 725
+install Arroios3 4
+pickup Carla30 Alameda3 727
+pay Marta29 1
+return Rita38 Parque1 733
+return Carla16 Graca 748
+station Graca 748
+return Rosa31 Alvalade3 760
+pickup Hugo10 Benfica3 761
+return Tom39 Campolide2 768
+register Sara44 4238
+pay Leo28 2262
+pickup Marta21 Parque1 772
+pickup Leo16 Avenidas2 774
+pickup Gil34 Alfama1 776
+station Alfama1 777
+pickup Ana6 Marques1 778
+pickup Ines12 CaisDoSodre2 780
+pickup Hugo4 Chiado 781
+return Hugo43 Olivais3 783
+pickup Eva35 Olivais3 783
+pickup Rita9 Graca1 785
+pay Max40 2356
+pickup Ines8 Lumiar2 788
+return Leo30 Avenidas 790
+pickup Eva30 Avenidas 790
+pickup Eva7 Chiado2 790
+pickup Hugo36 Parque2 792
+pickup Joao45 Arroios2 793
+station Nowhere5 795
+pickup Pedro24 Oriente2 796
+add Brompton0502 Belem1
+register Rafa22 682
+station Graca1 799
+station Alfama 801
+top
+station Rossio3 801
+pickup Tiago26 Oriente3 802
+top
+pickup Sofia38 Alfama1 803
+return Ines12 Belem 805
+pickup Bia12 Rossio2 807
+return Eva7 Campolide3 809
+station Ajuda2 809
+return Carla30 Saldanha1 810
+pickup Ana11 Saldanha1 810
+add Specialized0503 Rossio3
+station Oriente2 811
+pay Ines13 2628
+pickup Nuno26 Marques3 814
+pickup Eva1 Areeiro 815
+return Hugo4 Rossio4 816
+pickup Nuno28 Alameda3 818
+register Hugo45 3540
+pickup Nuno7 Ajuda2 820
+pay Rafa41 558
+return Rita9 Graca2 823
+station Graca2 823
+pickup Tiago16 Graca2 823
+pay Lara40 1
+return Gil34 Graca1 826
+pickup Joao8 Graca1 826
+station Ajuda2 827
+pay Eva4 1329
+pickup Ze2 Alvalade3 830
+pickup Joao35 Arroios1 831
+pickup Carla1 Telheiras1 832
+return Eva Estrela3 834
+pickup Carla43 Estrela3 834
+pay Hugo41 0
+return Lara37 Alvalade3 835
+pickup Sofia32 Alfama3 835
+add Trek0504 Telheiras1
+pickup Leo20 Rossio3 838
+return Tiago26 Benfica4 839
+pickup Bia45 Benfica4 839
+station Alameda3 839
+pickup Tiago16 Oriente3 841
+pickup Hugo24 Rossio3 842
+station Avenidas2 843
+return Hugo36 Lumiar3 845
+station Lumiar3 845
+return Nuno28 Arroios 847
+add Brompton0486 Estrela3
+top
+station Marques 849
+return Tom22 CaisDoSodre1 851
+return Joao35 Arroios2 851
+pickup Bia33 Marques2 851
+station Campanha 851
+pay Ana11 1641
+pickup Pedro8 Restelo2 855
+return Carla1 Alvalade3 856
+station Alvalade3 856
+pickup Rosa28 Alvalade3 856
+pickup Bia24 Restelo3 856
+pickup Lara32 Alameda1 858
+pickup Tom12 Nowhere4 859
+station Alvalade1 860
+pickup Rosa5 Nowhere8 861
+pickup Ze43 Restelo2 862
+Pay Ana 5
+pickup Max24 Telheiras3 865
+pickup Ines11 Oriente1 867
+install Belem3 4
+return Ze2 Nowhere3 870
+register Lara45 4603
+pay Hugo15 109
+pickup Eva12 CaisDoSodre 872
+return Leo2 Saldanha2 873
+station Saldanha2 873
+pickup Hugo34 Saldanha2 873
+station Olivais3 874
+return Marta4 Benfica 874
+station Benfica 874
+station Restelo3 874
+pickup Tiago18 Ajuda2 876
+pickup Gil Nowhere8 878
+pickup Rita21 Rossio1 880
+return Rosa28 Nowhere1 882
+pickup Ghost56 Chiado 883
+pickup Rafa16 Lumiar2 884
+pickup Ghost28 Restelo2 884
+return Ze2 Belem3 886
+pay Leo20 2392
+return Ivo37 Campanha1 887
+station Campanha1 887
+pickup Marta19 Campanha1 887
+install Campanha 2
+pickup Nuno2 Olivais3 888
+pickup Pedro26 Belem3 890
+pickup Sara7 Lumiar3 892
+pickup Lara10 Lumiar1 892
+pay Sara10 -258
+pickup Tom17 Graca2 894
+station CaisDoSodre2 894
+return Rosa28 Alfama3 896
+return Lara32 Areeiro1 896
+station Areeiro1 896
+return Leo16 Saldanha3 898
+station Oriente1 900
+pickup Sara25 Avenidas1 900
+pickup Rafa25 Estrela3 901
+pickup Rafa38 Olivais2 901
+return Leo16 Saldanha1 901
+station Saldanha1 901
+return Pedro24 Olivais1 903
+pickup Ana44 Olivais1 903
+station Areeiro2 903
+pickup Sofia21 Alvalade 904
+list
+return Max24 Alfama1 905
+register Pedro24 3666
+return Rita21 Nowhere9 906
+station Estrela2 907
+top
+pay Hugo3 1
+pickup Joao24 Belem2 913
+return Rita21 Olivais 914
+pickup Rui36 Olivais 914
+pickup Gil36 Oriente1 914
+return Eva12 CaisDoSodre2 915
+pickup Tom37 Nowhere8 916
+return Hugo34 Campolide 918
+pay Ze32 0
+return Sara7 Saldanha2 919
+station Saldanha2 919
+return Tiago20 Campolide2 921
+pickup Eva25 Alfama1 923
+pickup Max14 Belem3 923
+pay Rafa3 -135
+return Pedro8 Belem3 924
+return Nuno26 Graca 926
+station Graca 926
+pay Marta44 0
+pickup Sara16 Arroios2 928
+pickup Tiago39 Rossio3 928
+pickup Sofia15 CaisDoSodre 928
+station Alameda 929
+pickup Ines41 Restelo1 931
+station Rossio 932
+pickup Carla42 CaisDoSodre 932
+station Saldanha 934
+pay Pedro43 801
+add Extra721 Nowhere9
+return Sara25 Parque 939
+station Parque 939
+pickup Tom7 Parque1 941
+pickup Sofia25 Areeiro2 941
+station Oriente1 942
+top
+pay Gil28 1
+pickup Hugo42 Saldanha2 947
+station Graca 949
+register Ana46 1700
+pickup Marta20 Alfama 953
+pickup Joao21 Avenidas 954
+pickup Rafa20 Campolide3 954
+return Gil36 Graca3 955
+station Graca3 955
+return Ze43 Restelo1 957
+pay Gil12 -32
+return Rui36 Arroios2 960
+pickup Rafa13 Campanha3 962
+return Nuno2 Lumiar3 962
+pickup Hugo45 Lumiar3 962
+station Marques3 964
+pickup Bia22 Areeiro1 966
+PICKUP Ana Rossio 1
+add Gira0505 Campolide
+pickup Ivo26 Oriente2 970
+pickup Rosa18 Nowhere5 970
+pickup Ivo22 Nowhere7 972
+pickup Rafa34 Belem2 974
+pickup Nuno16 Restelo3 975
+return Leo20 Campolide1 976
+station Campolide1 976
+pickup Marta39 Belem2 976
+pickup Leo26 Oriente3 978
+return Tiago18 Parque3 980
+station Parque3 980
+pay Pedro40 0
+station Marques 984
+register Rui46 841
+pickup Leo23 Alfama3 985
+station Parque 987
+register Eva46 4339
+pickup Gil24 Rossio4 987
+pay Joao30 2774
+pickup Joao21 Olivais 989
+pickup Ivo11 Chiado3 989
+pay Rosa12 275
+return Max14 Chiado2 990
+pickup Sara22 Chiado2 990
+pickup Carla32 Chiado2 991
+pickup Gil24 Belem4 993
+pay Marta24 -34
+pickup Eva29 Graca2 996
+install CaisDoSodre4 19
+pickup Ze10 Belem2 998
+return Tiago39 Alfama 999
+return Ghost21 Ajuda3 999
+add Cube0506 Oriente2
+pay Nuno28 1
+return Ines41 Estrela2 1002
+return Ana44 Alameda 1004
+return Ines11 Lumiar3 1004
+station Lumiar3 1004
+return Rafa16 Graca3 1004
+station Arroios 1005
+return Gil30 Lumiar3 1005
+station Lumiar3 1005
+pickup Ana13 Lumiar3 1006
+return Sofia38 Rossio1 1006
+add Orbea0507 Telheiras2
+pickup Ana33 Benfica2 1008
+pickup Tom6 Saldanha1 1008
+return Ghost97 Campanha1 1008
+station Alameda4 1010
+add Extra838 Nowhere7
+pickup Rui25 Lumiar 1013
+return Marta39 Alfama3 1014
+return Bia33 Olivais1 1015
+add Extra187 Nowhere1
+return Sara22 Avenidas 1016
+pickup Rosa31 Avenidas 1016
+station Telheiras2 1018
+pickup Eva2 Parque 1018
+pickup Marta15 Restelo 1018
+pickup Rosa5 Marques 1020
+return Gil24 Saldanha2 1020
+pickup Rui12 Saldanha2 1020
+pay Joao20 0
+station Graca1 1021
+station Saldanha3 1022
+pickup Rita29 Graca 1024
+return Rafa20 Parque2 1025
+pickup Carla23 Lumiar3 1025
+pickup Nuno39 Chiado 1027
+pickup Hugo33 Graca 1027
+pickup Ghost67 Oriente4 1027
+register Ze46 4389
+pickup Pedro22 Parque3 1029
+pickup Joao33 Oriente 1031
+pickup Max20 Chiado3 1033
+pickup Ghost98 Restelo2 1035
+return Ze10 Campanha1 1035
+pickup Eva41 Campanha1 1035
+register Ines25 3240
+return Ghost35 Alfama2 1037
+return Hugo45 Ajuda2 1038
+pickup Rui35 Telheiras1 1039
+pickup Carla3 Restelo1 1041
+add Scott0508 CaisDoSodre3
+return Hugo42 Olivais1 1043
+station Olivais1 1043
+register Carla20 2920
+return Eva2 Lumiar3 1044
+station Lumiar3 1044
+return Leo26 Avenidas1 1046
+station Avenidas1 1046
+pickup Hugo4 Olivais3 1047
+add Giant0509 Benfica1
+station Campolide1 1049
+add Extra16 Nowhere1
+pickup Nuno27 Rossio3 1052
+return Eva1 Avenidas2 1054
+station Avenidas2 1054
+pickup Sara14 Avenidas2 1054
+pickup Bia25 Olivais 1054
+return Rafa13 Parque 1054
+install Areeiro4 16
+ADD X Y
+return Leo23 Marques3 1056
+station Marques3 1056
+return Bia25 Nowhere7 1058
+return Sofia25 Oriente3 1059
+add Extra516 Nowhere1
+return Rafa25 Estrela3 1060
+station Estrela3 1060
+pickup Ghost45 Benfica3 1062
+pickup Rui5 Arroios 1064
+return Eva41 Rossio4 1066
+pay Rui37 836
+pickup Lara16 Arroios2 1068
+pay Tiago4 1
+return Joao8 Parque 1071
+pickup Rafa36 Restelo1 1071
+return Hugo4 Campanha2 1071
+station Campanha2 1071
+return Ivo26 Marques3 1072
+station Marques3 1072
+return Ana6 Olivais3 1073
+pickup Ivo36 Olivais3 1073
+pickup Max45 Chiado3 1075
+return Tom17 Graca1 1076
+pickup Ivo32 Graca1 1076
+pickup Marta6 Telheiras 1076
+install Broken281 -4
+station Saldanha 1077
+station Lumiar1 1078
+pickup Eva37 Benfica2 1080
+return Rui35 CaisDoSodre2 1081
+add Brompton0510 CaisDoSodre
+pickup Pedro26 Alfama2 1083
+pickup Sara22 Alameda1 1083
+pickup Carla20 Alfama1 1085
+return Bia25 Parque3 1085
+station Parque3 1085
+return Hugo24 Belem3 1085
+pay Pedro24 0
+pickup Bia23 Olivais1 1086
+pickup Rita38 Graca1 1086
+pay Max8 -125
+pickup Rafa43 Avenidas1 1088
+pickup Tiago35 Olivais 1089
+pickup Ana4 Telheiras 1091
+station Ajuda2 1091
+return Ana11 CaisDoSodre3 1093
+pickup Leo43 Alameda 1094
+pay Ze15 1
+return Marta19 CaisDoSodre4 1095
+pickup Ana7 CaisDoSodre4 1095
+pickup Rafa18 Parque 1097
+pickup Rita16 Telheiras2 1097
+pickup Bia41 Oriente2 1097
+add Specialized0511 Rossio3
+station Lumiar2 1097
+pay Ivo35 -60
+pickup Rosa34 Saldanha1 1098
+top
+return Bia23 Estrela1 1100
+station Estrela1 1100
+pickup Carla16 Estrela1 1100
+return Max45 Alvalade3 1101
+station Alvalade3 1101
+pickup Rita24 Alvalade3 1101
+top
+pickup Ines10 Lumiar1 1102
+pay Hugo7 -245
+pickup Hugo24 Olivais 1103
+pay Nuno5 1
+return Rui5 Alvalade1 1104
+pickup Joao5 Alvalade1 1104
+return Pedro22 Ajuda1 1105
+station Ajuda1 1105
+pickup Tiago45 Restelo 1106
+return Ivo36 Campolide1 1108
+return Lara16 Telheiras1 1108
+station Telheiras1 1108
+pickup Ze8 Telheiras1 1108
+return Carla20 Telheiras2 1110
+station Telheiras2 1110
+pickup Sofia24 Arroios 1110
+add Trek0512 Ajuda2
+station Belem1 1113
+station Rossio1 1114
+return Ana4 Areeiro2 1114
+pickup Joao6 CaisDoSodre4 1115
+return Rosa34 Rossio1 1116
+return Tiago45 Ajuda3 1118
+station Ajuda3 1118
+pickup Leo37 Ajuda3 1118
+register Rosa11 423
+return Ghost60 Parque2 1122
+return Rita38 Nowhere9 1122
+return Joao33 Graca2 1122
+station Graca2 1122
+register Bia46 110
+return Ghost71 Olivais2 1123
+pickup Pedro26 Saldanha2 1124
+pickup Ze13 CaisDoSodre1 1125
+register Ivo22 2487
+pickup Tom20 Chiado1 1129
+return Hugo24 Benfica1 1130
+return Sara16 Parque 1130
+station Parque 1130
+pickup Ze31 Parque 1130
+return Carla16 Parque3 1131
+station Parque3 1131
+station Nowhere8 1133
+top
+return Rosa5 Olivais2 1134
+pickup Gil11 Olivais2 1134
+return Max20 Restelo 1135
+return Rita16 Alfama3 1137
+return Ghost75 Olivais1 1139
+pickup Ivo5 Graca 1139
+station Estrela 1141
+station Rossio1 1141
+pickup Rita42 Parque3 1142
+return Ze13 Oriente2 1143
+return Tom6 Parque3 1144
+station Parque3 1144
+pickup Ines7 Rossio2 1146
+return Rita32 Oriente3 1148
+pay Leo10 1113
+return Gil11 Oriente2 1150
+return Joao5 Restelo2 1151
+pickup Max45 Restelo2 1151
+pay Pedro43 1
+return Nuno11 CaisDoSodre4 1152
+add Extra675 Nowhere1
+pickup Nuno12 Estrela 1155
+pickup Marta28 Avenidas 1155
+pickup Pedro5 Chiado1 1157
+return Rafa18 Areeiro2 1158
+return Ivo5 Belem2 1160
+station Alameda 1160
+pickup Leo1 Lumiar 1160
+pickup Sofia23 Campanha1 1160
+station Restelo2 1161
+return Marta6 Campanha1 1161
+station Campanha1 1161
+pickup Max10 Campanha1 1161
+pickup Max19 Alvalade 1162
+pay Ines18 1487
+return Joao6 Graca3 1164
+station Graca3 1164
+pickup Marta23 CaisDoSodre3 1164
+top
+station Nowhere6 1167
+add Gira0513 Rossio3
+pickup Hugo26 Chiado3 1171
+add Scott0156 Alameda2
+pickup Pedro17 Telheiras 1172
+register Gil46 3921
+pickup Sara15 CaisDoSodre3 1174
+return Bia41 Nowhere1 1174
+pickup Sofia24 Estrela1 1176
+pickup Ze5 Estrela2 1176
+return Rita24 Marques 1178
+pickup Sofia22 Ajuda 1178
+pay Sofia13 1912
+pickup Ghost79 Oriente3 1180
+return Rita38 Campolide1 1181
+station Campolide1 1181
+pay Rafa27 2726
+return Carla43 Campanha2 1181
+station Campanha2 1181
+install Saldanha4 17
+pickup Ivo43 Parque2 1184
+top
+return Eva22 Chiado1 1185
+return Ghost35 Campanha 1186
+pickup Leo23 Ajuda3 1188
+pickup Gil38 Alfama1 1189
+return Ghost88 Ajuda 1189
+return Rui12 Chiado2 1189
+return Sofia23 Telheiras3 1189
+Pay Ana 5
+pickup Rita42 Belem1 1190
+top
+exit

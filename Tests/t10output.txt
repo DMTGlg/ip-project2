@@ -1,0 +1,58 @@
+Station Rossio is available with 10 docking stations.
+Station S01 is available with 1 docking stations.
+Station S04 is available with 1 docking stations.
+Station S05 is available with 1 docking stations.
+Station S09 is available with 1 docking stations.
+Station S10 is available with 1 docking stations.
+Station S499 is available with 1 docking stations.
+Station S500 is available with 1 docking stations.
+Station S1000 is available with 1 docking stations.
+Station Rossio now has bike K1 in one of its docking stations.
+Station Rossio now has bike K2 in one of its docking stations.
+Station Rossio now has bike K3 in one of its docking stations.
+Station Rossio now has bike K4 in one of its docking stations.
+Station Rossio now has bike K5 in one of its docking stations.
+Station Rossio now has bike K6 in one of its docking stations.
+Station Rossio now has bike K7 in one of its docking stations.
+Station Rossio now has bike K8 in one of its docking stations.
+User Ana successfully registered with balance 1000.00 euros.
+User Rui successfully registered with balance 1000.00 euros.
+User Eva successfully registered with balance 1000.00 euros.
+User Ze successfully registered with balance 1000.00 euros.
+User Bia successfully registered with balance 1000.00 euros.
+User Gil successfully registered with balance 1000.00 euros.
+User Leo successfully registered with balance 1000.00 euros.
+User Ivo successfully registered with balance 1000.00 euros.
+Bike K1 unlocked.
+Bike K2 unlocked.
+Bike K3 unlocked.
+Bike K4 unlocked.
+Bike K5 unlocked.
+Bike K6 unlocked.
+Bike K7 unlocked.
+Bike K8 unlocked.
+Bike returned. Cost: 1.00 euros.
+S01: 1/1 docks occupied.
+K1, 100%.
+Bike returned. Cost: 1.00 euros.
+S04: 1/1 docks occupied.
+K2, 100%.
+Bike returned. Cost: 1.00 euros.
+S05: 1/1 docks occupied.
+K3, 99%.
+Bike returned. Cost: 1.00 euros.
+S09: 1/1 docks occupied.
+K4, 99%.
+Bike returned. Cost: 1.00 euros.
+S10: 1/1 docks occupied.
+K5, 98%.
+Bike returned. Cost: 12.00 euros.
+S499: 1/1 docks occupied.
+K6, 1%.
+Bike returned. Cost: 12.00 euros.
+S500: 1/1 docks occupied.
+K7, 0%.
+Bike returned. Cost: 23.00 euros.
+S1000: 1/1 docks occupied.
+K8, 0%.
+Application exited.

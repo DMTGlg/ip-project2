@@ -1,0 +1,40 @@
+Station Rossio is available with 3 docking stations.
+Station Alameda is available with 3 docking stations.
+Station Rossio now has bike R1 in one of its docking stations.
+User Ana successfully registered with balance 1000.00 euros.
+User Rui successfully registered with balance 1000.00 euros.
+Bike R1 unlocked.
+Bike returned. Cost: 10.00 euros.
+Alameda: 1/3 docks occupied.
+R1, 18%.
+No bike available.
+No bike available.
+Alameda: 1/3 docks occupied.
+R1, 19%.
+Bike R1 unlocked.
+Bike returned. Cost: 1.00 euros.
+Alameda: 1/3 docks occupied.
+R1, 19%.
+No bike available.
+Alameda: 1/3 docks occupied.
+R1, 20%.
+Alameda: 1/3 docks occupied.
+R1, 99%.
+Alameda: 1/3 docks occupied.
+R1, 100%.
+Alameda: 1/3 docks occupied.
+R1, 100%.
+Alameda: 1/3 docks occupied.
+R1, 100%.
+Bike R1 unlocked.
+Bike returned. Cost: 12.00 euros.
+Rossio: 1/3 docks occupied.
+R1, 0%.
+Rossio: 1/3 docks occupied.
+R1, 19%.
+No bike available.
+Bike R1 unlocked.
+Bike returned. Cost: 1.00 euros.
+Rossio: 1/3 docks occupied.
+R1, 94%.
+Application exited.

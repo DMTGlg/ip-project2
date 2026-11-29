@@ -1,0 +1,34 @@
+install Rossio 5
+install Alameda 5
+add B1 Rossio
+add B2 Rossio
+add B3 Rossio
+register Ana 100
+register Rui 195
+register Eva 150
+pickup Ana Rossio 0
+return Ana Alameda 45
+pickup Ana Alameda 50
+pay Ana 99
+pickup Ana Alameda 50
+pay Ana 1
+pickup Ana Alameda 51
+pickup Rui Rossio 51
+return Rui Rossio 141
+pay Rui 1
+pay Rui 4
+pay Rui 99
+pickup Rui Rossio 150
+pickup Eva Rossio 150
+return Eva Rossio 600
+pay Eva 100
+pay Eva 645
+pay Eva 100
+pay Eva 104
+pickup Eva Rossio 610
+pay Eva 1
+pickup Eva Rossio 610
+return Ana Rossio 700
+pay Ana 1300
+pay Ana 50
+exit

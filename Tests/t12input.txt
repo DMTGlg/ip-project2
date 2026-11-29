@@ -1,0 +1,38 @@
+install Rossio 5
+install Alameda 5
+install Benfica 5
+add Z Rossio
+add C Rossio
+add Y Rossio
+add A Rossio
+add B Rossio
+register Ana 100000
+register Rui 100000
+register Eva 100000
+register Ze 100000
+register Bia 100000
+register Gil 100000
+pickup Ana Rossio 0
+station Rossio 0
+pickup Rui Rossio 250
+pickup Eva Rossio 300
+return Ana Alameda 300
+return Rui Alameda 350
+station Alameda 350
+pickup Ze Alameda 350
+return Ze Alameda 360
+station Alameda 360
+pickup Ana Alameda 360
+return Ana Alameda 365
+return Eva Alameda 400
+station Alameda 400
+pickup Ana Alameda 400
+pickup Bia Rossio 400
+pickup Gil Rossio 400
+return Gil Benfica 450
+return Bia Benfica 450
+station Benfica 450
+pickup Ze Benfica 450
+return Ze Benfica 455
+pickup Rui Benfica 455
+exit

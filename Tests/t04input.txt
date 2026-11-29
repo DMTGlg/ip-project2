@@ -1,0 +1,23 @@
+install Rossio 5
+install Alameda 2
+install Oriente 1
+station Rossio 0
+station Rossio 0
+station Benfica 0
+add E9 Rossio
+add E10 Rossio
+add E1 Rossio
+station Rossio 0
+add BikeA Rossio
+add Bike Rossio
+station Rossio 0
+add Specialized04 Alameda
+station Alameda 3
+add 1Trek Alameda
+station Alameda 5
+station Oriente 5
+add X Oriente
+station Oriente 7
+station Rossio 7
+station Alameda 1000
+exit

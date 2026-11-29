@@ -1,0 +1,46 @@
+install Rossio 1
+install Alameda 2
+install Full 1
+add E1 Rossio
+add F1 Full
+register Ana 50
+register Eva 1000
+Install Rossio 5
+install Rossio 0
+install Rossio -3
+ADD E2 Rossio
+add E2 Rossio
+add E1 Benfica
+add E1 Rossio
+add F1 Full
+REGISTER Leo 100
+register Ana -5
+pay Leo -5
+pay Leo 0
+Pay Ana 100
+pay Ana 0
+pickup Leo Benfica 10
+Pickup Eva Rossio 10
+pickup Ana Benfica 10
+pickup Ana Alameda 10
+pickup Eva Alameda 10
+pickup Eva Rossio 10
+pickup Eva Benfica 11
+pickup Eva Alameda 11
+pickup Ana Rossio 11
+return Leo Benfica 20
+return Ana Benfica 20
+return Ana Full 20
+return Eva Benfica 20
+RETURN Eva Alameda 20
+return Eva Full 20
+station Rossio 20
+STATION Rossio 20
+station Benfica 20
+Top
+top
+return Eva Alameda 30
+station Alameda 30
+top
+pay Ana 50
+exit

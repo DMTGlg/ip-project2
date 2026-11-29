@@ -1,0 +1,22 @@
+register Ana 1000
+register Ze -200
+pay Ana 1
+pay Ana 99
+pay Ana 0
+pay Ana -1
+pay Ana -5
+pay Ana -99
+pay Ana -100
+pay Ana -150
+pay Ana -100000
+pay Ana -500000
+pay Leo 100
+pay Leo -100
+pay Leo 0
+pay Ze 5
+pay Ze 95
+pay Ana 250
+register Leo 0
+pay Leo 7
+pay Leo 100000
+exit

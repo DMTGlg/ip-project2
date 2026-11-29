@@ -1,0 +1,42 @@
+Station Rossio is available with 5 docking stations.
+Station Alameda is available with 2 docking stations.
+Station Oriente is available with 1 docking stations.
+Station Rossio has no bikes.
+Station Rossio has no bikes.
+Station Benfica not found.
+Station Rossio now has bike E9 in one of its docking stations.
+Station Rossio now has bike E10 in one of its docking stations.
+Station Rossio now has bike E1 in one of its docking stations.
+Rossio: 3/5 docks occupied.
+E1, 100%.
+E10, 100%.
+E9, 100%.
+Station Rossio now has bike BikeA in one of its docking stations.
+Station Rossio now has bike Bike in one of its docking stations.
+Rossio: 5/5 docks occupied.
+Bike, 100%.
+BikeA, 100%.
+E1, 100%.
+E10, 100%.
+E9, 100%.
+Station Alameda now has bike Specialized04 in one of its docking stations.
+Alameda: 1/2 docks occupied.
+Specialized04, 100%.
+Station Alameda now has bike 1Trek in one of its docking stations.
+Alameda: 2/2 docks occupied.
+1Trek, 100%.
+Specialized04, 100%.
+Station Oriente has no bikes.
+Station Oriente now has bike X in one of its docking stations.
+Oriente: 1/1 docks occupied.
+X, 100%.
+Rossio: 5/5 docks occupied.
+Bike, 100%.
+BikeA, 100%.
+E1, 100%.
+E10, 100%.
+E9, 100%.
+Alameda: 2/2 docks occupied.
+1Trek, 100%.
+Specialized04, 100%.
+Application exited.

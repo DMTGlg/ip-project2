@@ -1,0 +1,49 @@
+Station Rossio is available with 10 docking stations.
+Station Alameda is available with 10 docking stations.
+Station Full is available with 1 docking stations.
+Station Rossio now has bike B1 in one of its docking stations.
+Station Rossio now has bike B2 in one of its docking stations.
+Station Rossio now has bike B3 in one of its docking stations.
+Station Rossio now has bike B4 in one of its docking stations.
+Station Rossio now has bike B5 in one of its docking stations.
+Station Full now has bike F1 in one of its docking stations.
+User Ana successfully registered with balance 1000.00 euros.
+User Rui successfully registered with balance 1000.00 euros.
+User Eva successfully registered with balance 1000.00 euros.
+User Ze successfully registered with balance 1000.00 euros.
+User Bia successfully registered with balance 1000.00 euros.
+No trips registered.
+Bike B1 unlocked.
+No trips registered.
+Station Full is full.
+No trips registered.
+Bike returned. Cost: 1.00 euros.
+Ana, 1, 30 minutes.
+Bike B2 unlocked.
+Bike returned. Cost: 2.00 euros.
+Rui, 1, 50 minutes.
+Ana, 1, 30 minutes.
+Bike B3 unlocked.
+Bike returned. Cost: 1.00 euros.
+Rui, 1, 50 minutes.
+Ana, 1, 30 minutes.
+Eva, 1, 30 minutes.
+Bike B4 unlocked.
+Bike returned. Cost: 1.00 euros.
+Bike B5 unlocked.
+Bike returned. Cost: 1.00 euros.
+Ze, 2, 10 minutes.
+Bike B1 unlocked.
+Bike returned. Cost: 1.00 euros.
+Bike B2 unlocked.
+Bike returned. Cost: 1.00 euros.
+Bia, 2, 10 minutes.
+Ze, 2, 10 minutes.
+Bike B1 unlocked.
+Bia, 2, 10 minutes.
+Ze, 2, 10 minutes.
+Bike returned. Cost: 23.00 euros.
+Ana, 2, 1030 minutes.
+Bia, 2, 10 minutes.
+Ze, 2, 10 minutes.
+Application exited.
