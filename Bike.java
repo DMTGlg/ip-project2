@@ -4,6 +4,10 @@ public class Bike {
     private int batteryPercentage;
     private boolean isParked;
 
+    public Bike(String bikeId){
+        
+    }
+
     public int getBattery(){
         return batteryPercentage;
     }    
