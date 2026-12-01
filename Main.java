@@ -31,8 +31,14 @@ public class Main {
         StationController.createStation(newStationName, newStationCapacity);
     }
 
-    private static void procAddCmd() {
-
+    /**
+     * Processes add command
+     * @param in
+     */
+    private static void procAddCmd(Scanner in) {
+        String newBikeId = in.next();
+        String stationName = in.next();
+        StationController.addBike(newBikeId, stationName);
     }
 
     private static void procRegCmd() {
@@ -79,8 +85,8 @@ public class Main {
             switch(cmd) {
                 case EXIT_CMD -> procExitCmd();
                 case INSTALL_CMD -> procInstCmd(in);
-                case ADD_CMD -> procAddCmd();
-                case REGISTER_CMD -> procRegCmd();
+                case ADD_CMD -> procAddCmd(in);
+                case REGISTER_CMD -> procRegCmd(in);
                 case PICKUP_CMD -> procPickCmd();
                 case RETURN_CMD -> procRetCmd();
                 case STATION_CMD -> procStatCmd();
