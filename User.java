@@ -7,10 +7,16 @@ public class User {
         balance = ammount;
     }
 
+    /**
+     * returns the name of the user
+     */
     public String getName(){
         return name;
     }
 
+    /**
+     * Returns the balance in euros(double format)
+     */
     public double getBalance() {
         return Computations.convertCentsToEur(balance);
     }

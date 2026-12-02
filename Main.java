@@ -41,6 +41,10 @@ public class Main {
         StationController.addBikeToStation(newBikeId, stationName);
     }
 
+    /**
+     * Processes register command
+     * @param in
+     */
     private static void procRegCmd(Scanner in) {
         String newUserName = in.next();
         int newUserBalance = in.nextInt();
