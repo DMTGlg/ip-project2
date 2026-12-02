@@ -38,7 +38,7 @@ public class Main {
     private static void procAddCmd(Scanner in) {
         String newBikeId = in.next();
         String stationName = in.next();
-        StationController.addBike(newBikeId, stationName);
+        StationController.addBikeToStation(newBikeId, stationName);
     }
 
     private static void procRegCmd() {
