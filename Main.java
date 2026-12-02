@@ -41,8 +41,10 @@ public class Main {
         StationController.addBikeToStation(newBikeId, stationName);
     }
 
-    private static void procRegCmd() {
-
+    private static void procRegCmd(Scanner in) {
+        String newUserName = in.next();
+        int newUserBalance = in.nextInt();
+        AccountManager.createUser(newUserName, newUserBalance);
     }
 
     private static void procPickCmd() {
@@ -101,6 +103,7 @@ public class Main {
     public static void main(String[] args) {
         Scanner in = new Scanner(System.in);
         StationController.initStations();
+        AccountManager.initUsers();
         procCommands(in);
         in.close();
     }
