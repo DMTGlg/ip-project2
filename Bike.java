@@ -11,10 +11,6 @@ public class Bike {
         this.isParked = false;
     }
 
-    public Bike(String bikeId){
-        
-    }
-
     public int getBattery(){
         return batteryPercentage;
     }
@@ -22,4 +18,10 @@ public class Bike {
     public String getBikeId() {
         return bikeId;
     }
+
+    public boolean getIsParked(){
+        return  isParked;
+    }
+
+    
 }
