@@ -38,11 +38,17 @@ public class Main {
     private static void procAddCmd(Scanner in) {
         String newBikeId = in.next();
         String stationName = in.next();
-        StationController.addBike(newBikeId, stationName);
+        StationController.addBikeToStation(newBikeId, stationName);
     }
 
-    private static void procRegCmd() {
-
+    /**
+     * Processes register command
+     * @param in
+     */
+    private static void procRegCmd(Scanner in) {
+        String newUserName = in.next();
+        int newUserBalance = in.nextInt();
+        AccountManager.createUser(newUserName, newUserBalance);
     }
 
     private static void procPickCmd() {
@@ -101,6 +107,7 @@ public class Main {
     public static void main(String[] args) {
         Scanner in = new Scanner(System.in);
         StationController.initStations();
+        AccountManager.initUsers();
         procCommands(in);
         in.close();
     }

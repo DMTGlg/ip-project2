@@ -2,21 +2,22 @@ public class User {
     private String name;
     private int balance;
 
-    public User(String uName){
-        name = uName;
-        balance = 0;
-    }
-
-    public User(String uName, int ammount){
+    public User(String uName, int ammount) {
         name = uName;
         balance = ammount;
     }
 
+    /**
+     * returns the name of the user
+     */
     public String getName(){
         return name;
     }
 
-    public int getBalance(){
-        return balance;
+    /**
+     * Returns the balance in euros(double format)
+     */
+    public double getBalance() {
+        return Computations.convertCentsToEur(balance);
     }
 }
